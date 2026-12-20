@@ -1,0 +1,16 @@
+200000 0Gyr_AGN BH/bojo=2.646% residual=0.897 dex M200=8.661e+08 sensitivity=0.401
+200000 0Gyr_noAGN BH/bojo=5.027% residual=1.106 dex M200=2.382e+09 sensitivity=0.901
+200000 0.25Gyr_AGN BH/bojo=2.556% residual=0.877 dex M200=8.384e+08 sensitivity=0.398
+200000 0.25Gyr_noAGN BH/bojo=4.897% residual=1.089 dex M200=2.311e+09 sensitivity=0.899
+200000 0.75Gyr_AGN BH/bojo=2.263% residual=0.797 dex M200=7.548e+08 sensitivity=0.395
+200000 0.75Gyr_noAGN BH/bojo=4.581% residual=1.059 dex M200=2.103e+09 sensitivity=0.900
+200000 3Gyr_AGN BH/bojo=1.154% residual=0.462 dex M200=4.047e+08 sensitivity=0.371
+200000 3Gyr_noAGN BH/bojo=2.788% residual=0.848 dex M200=1.221e+09 sensitivity=0.903
+100000 0Gyr_AGN BH/bojo=2.622% residual=0.885 dex M200=8.565e+08 sensitivity=0.402
+100000 0Gyr_noAGN BH/bojo=5.179% residual=1.124 dex M200=2.375e+09 sensitivity=0.900
+100000 0.25Gyr_AGN BH/bojo=2.540% residual=0.858 dex M200=8.289e+08 sensitivity=0.400
+100000 0.25Gyr_noAGN BH/bojo=5.089% residual=1.115 dex M200=2.303e+09 sensitivity=0.899
+100000 0.75Gyr_AGN BH/bojo=2.300% residual=0.806 dex M200=7.489e+08 sensitivity=0.396
+100000 0.75Gyr_noAGN BH/bojo=4.480% residual=1.076 dex M200=2.097e+09 sensitivity=0.900
+100000 3Gyr_AGN BH/bojo=1.131% residual=0.479 dex M200=4.073e+08 sensitivity=0.380
+100000 3Gyr_noAGN BH/bojo=2.623% residual=0.832 dex M200=1.203e+09 sensitivity=0.900

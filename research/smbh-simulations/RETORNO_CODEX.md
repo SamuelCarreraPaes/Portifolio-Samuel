@@ -106,3 +106,44 @@ não foi empregado nas conclusões novas. Correção desse contador é pendente.
 A tese do termostato tem suporte no modelo numérico reproduzido. O elo geométrico
 tem suporte condicional à parametrização, não validação observacional. O
 piloto H1 não discrimina as hipóteses e a massa estelar segue enviesada.
+
+
+# Continuação C2/C3 — 20/12/2026
+
+Base da execução: a05d979eaa6121f79e07efb2447b5ab602547d25. A inspeção atual localizou o bundle e quatro PDFs de manuscritos em diretórios irmãos da pasta de pesquisa; corrige-se a afirmação anterior de indisponibilidade. Nenhum foi publicado ou aplicado sobre a branch validada.
+
+## C2 — fonte galáctica e disco separados
+
+Protocolo prévio: 06_self_regulation/PROTOCOLO_RESERVATORIOS.md. Código multi_reservoir.py; JSON e log multi_reservoir. Dois passos, 300 galáxias, dez cenários. Testes de orçamento elementar e equivalência aos controles legados passaram; a estabilidade (<0,1 dex nas métricas especificadas) passou nos dez cenários.
+
+| Cenário (dt=100 mil anos) | BH/bojo (%) | M200 (Msol) | Resíduo KH13 bojo (dex) | Sensibilidade |
+|---|---:|---:|---:|---:|
+| legacy | 2.499 | 2.0668e+08 | 0.907 | 0.221 |
+| legacy_no_agn | 4.563 | 1.4702e+09 | 1.108 | 0.920 |
+| fountain | 2.622 | 8.5654e+08 | 0.885 | 0.402 |
+| fast_return | 2.668 | 1.4133e+09 | 0.848 | 0.655 |
+| slow_return | 2.550 | 5.0748e+08 | 0.899 | 0.301 |
+| launch_3sigma | 3.619 | 1.3938e+09 | 0.975 | 0.575 |
+| launch_6sigma | 3.786 | 8.2495e+08 | 1.036 | 0.364 |
+| fountain_disk | 2.622 | 8.5654e+08 | 0.885 | 0.402 |
+| no_agn_fountain_disk | 5.179 | 2.3746e+09 | 1.124 | 0.900 |
+| sn_only_fountain | 2.516 | 2.3611e+08 | 0.908 | 0.129 |
+
+Nenhum cenário atende aos dois critérios observacionais. O modelo fountain_disk preserva o termostato (sensibilidade 0.402 contra 0.900 no controle pareado), mas a normalização cresce além da banda de referência e o resíduo BH/bojo permanece positivo. A inclusão do disco reduz a razão BH/estrelas totais para 0.999%, porém a razão BH/bojo é 2.622%, igual à do fountain sem disco. Não é correção. A velocidade de escape do modelo simplificado é 4.868 sigma; o caso 6 sigma escapa, 1 e 3 sigma são ligados. A constância vesc/sigma resulta da relação halo–sigma e escala radial impostas; não constitui validação da física de escape. As leis de retorno e potenciais são aproximações.
+
+## C3 — pré-montagem do bojo
+
+Protocolo complementar registrado antes de sua execução em 06_self_regulation/PROTOCOLO_PRE_MONTAGEM.md. Código preassembly_test.py, JSON e log correspondentes. O caso zero reproduz C2; 300 galáxias, dois passos e quatro atrasos com controles correspondentes. Defasagem de acreção motivada qualitativamente por Wild et al. 2010, https://arxiv.org/abs/1002.3156; a supressão abrupta é experimental, não uma inferência do estudo.
+
+| Atraso (Gyr) | BH/bojo (%) | M200 (Msol) | Resíduo KH13 bojo (dex) | Sensibilidade AGN | Sensibilidade controle |
+|---|---:|---:|---:|---:|---:|
+| 0 | 2.622 | 8.5654e+08 | 0.885 | 0.402 | 0.900 |
+| 0.25 | 2.540 | 8.2887e+08 | 0.858 | 0.400 | 0.899 |
+| 0.75 | 2.300 | 7.4888e+08 | 0.806 | 0.396 | 0.900 |
+| 3 | 1.131 | 4.0726e+08 | 0.479 | 0.380 | 0.900 |
+
+O atraso extremo de 3 Gyr reduz substancialmente o viés, e conserva o efeito regulatório, mas não atende ao critério BH–bojo de 0,29 dex. Não há correção demonstrada. Os quatro atrasos passam pelo teste regulatório pareado; os oito cenários são estáveis temporalmente. Fechamento de massa máximo conjunto C2/C3: 7.949e-14.
+
+## Veredito e próxima etapa
+
+C2/C3 descartam, nos limites das parametrizações testadas, a recirculação simples e o atraso abrupto como soluções suficientes. A acumulação estelar prévia merece estudo com história de formação, acreção e potencial evolutivos, sem ajustar o atraso para obter o valor desejado. D e E permanecem pendentes; F continua bloqueado. Prioridade operacional seguinte: D (convergência da malha numérica 512²/768² conforme custo), enquanto C requer um modelo independente mais realista e H1 exige amostra maior. Nenhum novo resultado é observacional. A igualdade de parâmetros de entrada em C2 e C3 facilita controles, não torna o modelo cosmológico calibrado.

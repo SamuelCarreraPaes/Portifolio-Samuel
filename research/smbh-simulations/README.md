@@ -228,3 +228,14 @@ Consultar `RETORNO_CODEX.md` para reprodução, resultados novos e limitações.
 - Tarefa B: piloto com catálogos observacionais reais, inconclusivo.
 - Tarefa C: diagnóstico de orçamento de massa; razão M_BH/M* não corrigida.
 - D/E/F permanecem pendentes; nenhuma alegação de validação observacional.
+
+## Continuação C2/C3 — reservatórios e separação temporal
+
+`06_self_regulation/PROTOCOLO_RESERVATORIOS.md` e
+`06_self_regulation/PROTOCOLO_PRE_MONTAGEM.md` documentam os cenários e
+os critérios antes de suas respectivas execuções. Os novos experimentos
+são independentes do módulo 06 legado, cuja reprodução é usada como
+teste de regressão. Execute C2 antes de C3:
+`python 06_self_regulation/multi_reservoir.py`;
+`python 06_self_regulation/preassembly_test.py`.
+Ver resultados e limites em `RETORNO_CODEX.md`.

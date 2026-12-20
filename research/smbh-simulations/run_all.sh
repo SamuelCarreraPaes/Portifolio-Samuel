@@ -15,3 +15,6 @@ python3 06_self_regulation/robustness.py        | tee results/self_regulation_ro
 # Extensões da continuação; H1 observacional é reproduzido separadamente.
 python3 06_self_regulation/geometry_coupling.py | tee results/geometry_coupling_log.txt
 python3 06_self_regulation/stellar_mass_diagnostic.py | tee results/stellar_mass_diagnostic_log.txt
+# C2/C3 — circulação e separação temporal (C3 verifica o caso base contra C2).
+python3 06_self_regulation/multi_reservoir.py | tee results/multi_reservoir_log.txt
+python3 06_self_regulation/preassembly_test.py | tee results/preassembly_test_log.txt
