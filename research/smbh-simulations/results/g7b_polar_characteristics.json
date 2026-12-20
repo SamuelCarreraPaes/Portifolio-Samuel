@@ -1,0 +1,2899 @@
+{
+  "checks_pass": true,
+  "scope": "sampled local nonzero propagating principal roots, not finite-l mode stability or strong hyperbolicity",
+  "published_control": {
+    "a": 1.025676739206924,
+    "alpha_paper": -10.0,
+    "epsilon": 0.15,
+    "polar_angular_speed2": [
+      0.7766354900807475,
+      1.3014220429917245
+    ],
+    "reference_rounded": [
+      0.78,
+      1.3
+    ]
+  },
+  "cases": [
+    {
+      "beta": 1.0,
+      "epsilon": 0.0,
+      "alpha_horizon_units": 0.7256128492623541,
+      "coarse": {
+        "radial_points": 98,
+        "angles": 5,
+        "direction_points": 490,
+        "background_residual": 5.551115123125783e-17,
+        "constraint_residual": 3.4640690609639686e-16,
+        "gauge_root_max_abs": 7.343281504910355e-09,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 2.220446049250313e-16,
+        "radial_crosscheck_error": 2.220446049250313e-16,
+        "all_directions": {
+          "odd": [
+            1.0,
+            1.0000000000000002
+          ],
+          "polar_minus": [
+            0.9999999999999993,
+            1.0
+          ],
+          "polar_plus": [
+            1.0,
+            1.0000000000000007
+          ]
+        },
+        "angular": {
+          "odd": [
+            1.0,
+            1.0
+          ],
+          "polar_minus": [
+            0.9999999999999993,
+            0.9999999999999993
+          ],
+          "polar_plus": [
+            1.0,
+            1.0
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.0
+          ],
+          "polar_minus": [
+            1.0,
+            1.0
+          ],
+          "polar_plus": [
+            1.0000000000000002,
+            1.0000000000000002
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 99999.99999999999,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0,
+          0.9999999999999993,
+          1.0
+        ],
+        "samples": [
+          {
+            "x": 0.021544346900318822,
+            "r_over_rh": 46.41588833612782,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.1979591836734694,
+            "r_over_rh": 5.051546391752577,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.3938775510204082,
+            "r_over_rh": 2.5388601036269427,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.6061224489795919,
+            "r_over_rh": 1.6498316498316496,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.8020408163265307,
+            "r_over_rh": 1.2468193384223918,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.9535841116638722,
+            "r_over_rh": 1.048675190545214,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.99,
+            "r_over_rh": 1.0101010101010102,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.999,
+            "r_over_rh": 1.001001001001001,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          }
+        ]
+      },
+      "fine": {
+        "radial_points": 198,
+        "angles": 9,
+        "direction_points": 1782,
+        "background_residual": 5.551115123125783e-17,
+        "constraint_residual": 3.4640690609639686e-16,
+        "gauge_root_max_abs": 7.343281504910355e-09,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 2.220446049250313e-16,
+        "radial_crosscheck_error": 2.220446049250313e-16,
+        "all_directions": {
+          "odd": [
+            1.0,
+            1.0000000000000002
+          ],
+          "polar_minus": [
+            0.9999999999999993,
+            1.0
+          ],
+          "polar_plus": [
+            1.0,
+            1.0000000000000007
+          ]
+        },
+        "angular": {
+          "odd": [
+            1.0,
+            1.0
+          ],
+          "polar_minus": [
+            0.9999999999999993,
+            0.9999999999999993
+          ],
+          "polar_plus": [
+            1.0,
+            1.0
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.0
+          ],
+          "polar_minus": [
+            1.0,
+            1.0
+          ],
+          "polar_plus": [
+            1.0000000000000002,
+            1.0000000000000002
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 99999.99999999999,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0,
+          0.9999999999999993,
+          1.0
+        ],
+        "samples": [
+          {
+            "x": 0.018420699693267144,
+            "r_over_rh": 54.28675439323865,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.19696969696969696,
+            "r_over_rh": 5.0769230769230775,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.398989898989899,
+            "r_over_rh": 2.5063291139240507,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.601010101010101,
+            "r_over_rh": 1.6638655462184875,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.803030303030303,
+            "r_over_rh": 1.2452830188679247,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.9528513363654261,
+            "r_over_rh": 1.0494816576680457,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.9895188686584532,
+            "r_over_rh": 1.0105921490468965,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.9990897018220085,
+            "r_over_rh": 1.0009111275757636,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0,
+            "angular_polar_minus": 0.9999999999999993,
+            "angular_polar_plus": 1.0
+          }
+        ]
+      },
+      "extrema_refinement_abs": 0.0
+    },
+    {
+      "beta": 1.0,
+      "epsilon": 0.02,
+      "alpha_horizon_units": 0.7258209938631932,
+      "coarse": {
+        "radial_points": 98,
+        "angles": 5,
+        "direction_points": 490,
+        "background_residual": 1.1580549917002191e-16,
+        "constraint_residual": 7.167764343387579e-16,
+        "gauge_root_max_abs": 1.0868648329804624e-08,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 4.440892098500626e-16,
+        "radial_crosscheck_error": 1.0769163338864018e-14,
+        "all_directions": {
+          "odd": [
+            0.9999972307811317,
+            1.0003159084739561
+          ],
+          "polar_minus": [
+            0.9575416196180848,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            0.9999999999999998,
+            1.0446707362387542
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.9999972307811317,
+            1.0003159084739561
+          ],
+          "polar_minus": [
+            0.9575416196180848,
+            0.9999999999999996
+          ],
+          "polar_plus": [
+            1.0,
+            1.0446707362387542
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.0001772941553109
+          ],
+          "polar_minus": [
+            0.9999999420916829,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            1.0,
+            1.0001772941553109
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0003159084739561,
+          0.9575416196180848,
+          1.0446707362387542
+        ],
+        "samples": [
+          {
+            "x": 0.021544346900318822,
+            "r_over_rh": 46.41588833612782,
+            "angular_odd": 0.9999999999875167,
+            "angular_polar_minus": 0.9999999957557069,
+            "angular_polar_plus": 1.0000000042318091
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999999942335116,
+            "angular_polar_minus": 0.999997946971,
+            "angular_polar_plus": 1.000002047266715
+          },
+          {
+            "x": 0.1979591836734694,
+            "r_over_rh": 5.051546391752577,
+            "angular_odd": 0.999999913158952,
+            "angular_polar_minus": 0.999966664206142,
+            "angular_polar_plus": 1.000033250061224
+          },
+          {
+            "x": 0.3938775510204082,
+            "r_over_rh": 2.5388601036269427,
+            "angular_odd": 0.999998826189245,
+            "angular_polar_minus": 0.999406423240268,
+            "angular_polar_plus": 1.0005927547916365
+          },
+          {
+            "x": 0.6061224489795919,
+            "r_over_rh": 1.6498316498316496,
+            "angular_odd": 0.9999975706117421,
+            "angular_polar_minus": 0.9960733160186314,
+            "angular_polar_plus": 1.003939724401828
+          },
+          {
+            "x": 0.8020408163265307,
+            "r_over_rh": 1.2468193384223918,
+            "angular_odd": 1.000028697721812,
+            "angular_polar_minus": 0.9856199748715394,
+            "angular_polar_plus": 1.0146189367624185
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.0001054912715657,
+            "angular_polar_minus": 0.9748780700340517,
+            "angular_polar_plus": 1.0258774783122313
+          },
+          {
+            "x": 0.9535841116638722,
+            "r_over_rh": 1.048675190545214,
+            "angular_odd": 1.0001935469270384,
+            "angular_polar_minus": 0.966551968867011,
+            "angular_polar_plus": 1.0348056706784468
+          },
+          {
+            "x": 0.99,
+            "r_over_rh": 1.0101010101010102,
+            "angular_odd": 1.0002849440220853,
+            "angular_polar_minus": 0.9596388699204141,
+            "angular_polar_plus": 1.0423554191851039
+          },
+          {
+            "x": 0.999,
+            "r_over_rh": 1.001001001001001,
+            "angular_odd": 1.0003127115958932,
+            "angular_polar_minus": 0.9577535331896635,
+            "angular_polar_plus": 1.0444362569905064
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0003159084739561,
+            "angular_polar_minus": 0.9575416196180848,
+            "angular_polar_plus": 1.0446707362387542
+          }
+        ]
+      },
+      "fine": {
+        "radial_points": 198,
+        "angles": 9,
+        "direction_points": 1782,
+        "background_residual": 1.355275413442889e-16,
+        "constraint_residual": 8.98762839525272e-16,
+        "gauge_root_max_abs": 1.1217047781957377e-08,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 6.661338147750939e-16,
+        "radial_crosscheck_error": 1.3988810110276972e-14,
+        "all_directions": {
+          "odd": [
+            0.9999972270691857,
+            1.0003159084739437
+          ],
+          "polar_minus": [
+            0.9575416196180792,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            1.0,
+            1.0446707362387475
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.9999972270691857,
+            1.0003159084739437
+          ],
+          "polar_minus": [
+            0.9575416196180792,
+            0.9999999999999999
+          ],
+          "polar_plus": [
+            1.0,
+            1.0446707362387475
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.0001772881495024
+          ],
+          "polar_minus": [
+            0.9999999414760543,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            1.0,
+            1.0001772881495024
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0003159084739437,
+          0.9575416196180792,
+          1.0446707362387475
+        ],
+        "samples": [
+          {
+            "x": 0.018420699693267144,
+            "r_over_rh": 54.28675439323865,
+            "angular_odd": 0.9999999999933282,
+            "angular_polar_minus": 0.9999999977353158,
+            "angular_polar_plus": 1.000000002258013
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999999942335116,
+            "angular_polar_minus": 0.9999979469710004,
+            "angular_polar_plus": 1.000002047266714
+          },
+          {
+            "x": 0.19696969696969696,
+            "r_over_rh": 5.0769230769230775,
+            "angular_odd": 0.9999999148563233,
+            "angular_polar_minus": 0.99996734495204,
+            "angular_polar_plus": 1.0000325709678857
+          },
+          {
+            "x": 0.398989898989899,
+            "r_over_rh": 2.5063291139240507,
+            "angular_odd": 0.9999987735009715,
+            "angular_polar_minus": 0.9993727208936862,
+            "angular_polar_plus": 1.0006264455602996
+          },
+          {
+            "x": 0.601010101010101,
+            "r_over_rh": 1.6638655462184875,
+            "angular_odd": 0.9999974866854946,
+            "angular_polar_minus": 0.9962204920047469,
+            "angular_polar_plus": 1.0037913237968885
+          },
+          {
+            "x": 0.803030303030303,
+            "r_over_rh": 1.2452830188679247,
+            "angular_odd": 1.0000291351622381,
+            "angular_polar_minus": 0.9855350771388356,
+            "angular_polar_plus": 1.0147067836363404
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.0001054912715648,
+            "angular_polar_minus": 0.9748780700340985,
+            "angular_polar_plus": 1.0258774783121811
+          },
+          {
+            "x": 0.9528513363654261,
+            "r_over_rh": 1.0494816576680457,
+            "angular_odd": 1.0001920100561874,
+            "angular_polar_minus": 0.9666799590774067,
+            "angular_polar_plus": 1.0346670718147215
+          },
+          {
+            "x": 0.9895188686584532,
+            "r_over_rh": 1.0105921490468965,
+            "angular_odd": 1.0002835233837641,
+            "angular_polar_minus": 0.9597375969882913,
+            "angular_polar_plus": 1.0422467145547596
+          },
+          {
+            "x": 0.9990897018220085,
+            "r_over_rh": 1.0009111275757636,
+            "angular_odd": 1.00031300006522,
+            "angular_polar_minus": 0.9577343695188987,
+            "angular_polar_plus": 1.0444574563876132
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0003159084739437,
+            "angular_polar_minus": 0.9575416196180792,
+            "angular_polar_plus": 1.0446707362387475
+          }
+        ]
+      },
+      "extrema_refinement_abs": 3.711945972817432e-09
+    },
+    {
+      "beta": 1.0,
+      "epsilon": 0.04,
+      "alpha_horizon_units": 0.7264454971407843,
+      "coarse": {
+        "radial_points": 98,
+        "angles": 5,
+        "direction_points": 490,
+        "background_residual": 9.822951092057475e-17,
+        "constraint_residual": 9.475981414145976e-16,
+        "gauge_root_max_abs": 1.0392621220243215e-08,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 6.661338147750939e-16,
+        "radial_crosscheck_error": 4.551914400963142e-14,
+        "all_directions": {
+          "odd": [
+            0.999988925133681,
+            1.0012640225912042
+          ],
+          "polar_minus": [
+            0.9171224396395314,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            0.9999999999999999,
+            1.0917417082251133
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.999988925133681,
+            1.0012640225912042
+          ],
+          "polar_minus": [
+            0.9171224396395314,
+            0.9999999999999999
+          ],
+          "polar_plus": [
+            1.0,
+            1.0917417082251133
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.000709093184296
+          ],
+          "polar_minus": [
+            0.9999990732392362,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            1.0,
+            1.000709093184296
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0012640225912042,
+          0.9171224396395314,
+          1.0917417082251133
+        ],
+        "samples": [
+          {
+            "x": 0.021544346900318822,
+            "r_over_rh": 46.41588833612782,
+            "angular_odd": 0.9999999999500329,
+            "angular_polar_minus": 0.9999999914905358,
+            "angular_polar_plus": 1.0000000084594975
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999999769186866,
+            "angular_polar_minus": 0.9999958841097061,
+            "angular_polar_plus": 1.000004092825826
+          },
+          {
+            "x": 0.1979591836734694,
+            "r_over_rh": 5.051546391752577,
+            "angular_odd": 0.9999996524124454,
+            "angular_polar_minus": 0.9999331769267582,
+            "angular_polar_plus": 1.0000664799280221
+          },
+          {
+            "x": 0.3938775510204082,
+            "r_over_rh": 2.5388601036269427,
+            "angular_odd": 0.9999953025515638,
+            "angular_polar_minus": 0.9988109330380848,
+            "angular_polar_plus": 1.001185779439607
+          },
+          {
+            "x": 0.6061224489795919,
+            "r_over_rh": 1.6498316498316496,
+            "angular_odd": 0.9999902914430739,
+            "angular_polar_minus": 0.9921545729707888,
+            "angular_polar_plus": 1.0078976751986957
+          },
+          {
+            "x": 0.8020408163265307,
+            "r_over_rh": 1.2468193384223918,
+            "angular_odd": 1.0001148619478146,
+            "angular_polar_minus": 0.9714713260274612,
+            "angular_polar_plus": 1.0294845837035245
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.000422007996974,
+            "angular_polar_minus": 0.9504883480914693,
+            "angular_polar_plus": 1.0525341503519259
+          },
+          {
+            "x": 0.9535841116638722,
+            "r_over_rh": 1.048675190545214,
+            "angular_odd": 1.0007742448638872,
+            "angular_polar_minus": 0.9343927578238751,
+            "angular_polar_plus": 1.071040864320612
+          },
+          {
+            "x": 0.99,
+            "r_over_rh": 1.0101010101010102,
+            "angular_odd": 1.001140037999162,
+            "angular_polar_minus": 0.9211294097879181,
+            "angular_polar_plus": 1.0868585259111316
+          },
+          {
+            "x": 0.999,
+            "r_over_rh": 1.001001001001001,
+            "angular_odd": 1.0012512205133526,
+            "angular_polar_minus": 0.9175269769966146,
+            "angular_polar_plus": 1.0912464674325772
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0012640225912042,
+            "angular_polar_minus": 0.9171224396395314,
+            "angular_polar_plus": 1.0917417082251133
+          }
+        ]
+      },
+      "fine": {
+        "radial_points": 198,
+        "angles": 9,
+        "direction_points": 1782,
+        "background_residual": 1.0161388400088851e-16,
+        "constraint_residual": 8.482180339903451e-16,
+        "gauge_root_max_abs": 1.0387567370981312e-08,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 6.661338147750939e-16,
+        "radial_crosscheck_error": 5.5844218138645374e-14,
+        "all_directions": {
+          "odd": [
+            0.9999889106444719,
+            1.0012640225911529
+          ],
+          "polar_minus": [
+            0.9171224396395068,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            1.0,
+            1.0917417082250866
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.9999889106444719,
+            1.0012640225911529
+          ],
+          "polar_minus": [
+            0.9171224396395068,
+            0.9999999999999997
+          ],
+          "polar_plus": [
+            1.0,
+            1.0917417082250866
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.0007090690861276
+          ],
+          "polar_minus": [
+            0.9999990635212427,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            1.0,
+            1.0007090690861271
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0012640225911529,
+          0.9171224396395068,
+          1.0917417082250866
+        ],
+        "samples": [
+          {
+            "x": 0.018420699693267144,
+            "r_over_rh": 54.28675439323865,
+            "angular_odd": 0.9999999999732947,
+            "angular_polar_minus": 0.9999999954594803,
+            "angular_polar_plus": 1.0000000045138149
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999999769186866,
+            "angular_polar_minus": 0.9999958841097055,
+            "angular_polar_plus": 1.0000040928258265
+          },
+          {
+            "x": 0.19696969696969696,
+            "r_over_rh": 5.0769230769230775,
+            "angular_odd": 0.9999996592061757,
+            "angular_polar_minus": 0.9999345414066075,
+            "angular_polar_plus": 1.000065122062312
+          },
+          {
+            "x": 0.398989898989899,
+            "r_over_rh": 2.5063291139240507,
+            "angular_odd": 0.9999950917434975,
+            "angular_polar_minus": 0.9987434591335266,
+            "angular_polar_plus": 1.001253207264893
+          },
+          {
+            "x": 0.601010101010101,
+            "r_over_rh": 1.6638655462184875,
+            "angular_odd": 0.9999899547990155,
+            "angular_polar_minus": 0.9924478162454358,
+            "angular_polar_plus": 1.007599528022238
+          },
+          {
+            "x": 0.803030303030303,
+            "r_over_rh": 1.2452830188679247,
+            "angular_odd": 1.0001166118623506,
+            "angular_polar_minus": 0.9713044565725863,
+            "angular_polar_plus": 1.0296632482320986
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.0004220079969521,
+            "angular_polar_minus": 0.9504883480920093,
+            "angular_polar_plus": 1.052534150351306
+          },
+          {
+            "x": 0.9528513363654261,
+            "r_over_rh": 1.0494816576680457,
+            "angular_odd": 1.0007680958454117,
+            "angular_polar_minus": 0.9346391497730212,
+            "angular_polar_plus": 1.070751954031431
+          },
+          {
+            "x": 0.9895188686584532,
+            "r_over_rh": 1.0105921490468965,
+            "angular_odd": 1.0011343503791696,
+            "angular_polar_minus": 0.9213182227495188,
+            "angular_polar_plus": 1.0866296387555716
+          },
+          {
+            "x": 0.9990897018220085,
+            "r_over_rh": 1.0009111275757636,
+            "angular_odd": 1.0012523756907816,
+            "angular_polar_minus": 0.9174903909342679,
+            "angular_polar_plus": 1.091291235849023
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0012640225911529,
+            "angular_polar_minus": 0.9171224396395068,
+            "angular_polar_plus": 1.0917417082250866
+          }
+        ]
+      },
+      "extrema_refinement_abs": 1.4489209054779906e-08
+    },
+    {
+      "beta": 1.0,
+      "epsilon": 0.08,
+      "alpha_horizon_units": 0.7289445595647396,
+      "coarse": {
+        "radial_points": 98,
+        "angles": 5,
+        "direction_points": 490,
+        "background_residual": 1.1969687275446535e-16,
+        "constraint_residual": 8.170557106545916e-16,
+        "gauge_root_max_abs": 1.039185971112043e-08,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 6.661338147750939e-16,
+        "radial_crosscheck_error": 1.8740564655672642e-13,
+        "all_directions": {
+          "odd": [
+            0.999955732679268,
+            1.005062232412326
+          ],
+          "polar_minus": [
+            0.8417750312707284,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            0.9999999999999999,
+            1.1939181131166883
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.999955732679268,
+            1.005062232412326
+          ],
+          "polar_minus": [
+            0.8417750312707284,
+            0.9999999999999996
+          ],
+          "polar_plus": [
+            1.0,
+            1.1939181131166883
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.0028350012619724
+          ],
+          "polar_minus": [
+            0.9999851578202062,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            1.0,
+            1.0028350012619722
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.005062232412326,
+          0.8417750312707284,
+          1.1939181131166883
+        ],
+        "samples": [
+          {
+            "x": 0.021544346900318822,
+            "r_over_rh": 46.41588833612782,
+            "angular_odd": 0.9999999997995934,
+            "angular_polar_minus": 0.9999999828637132,
+            "angular_polar_plus": 1.000000016935881
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999999074285679,
+            "angular_polar_minus": 0.9999917124864456,
+            "angular_polar_plus": 1.0000081950100375
+          },
+          {
+            "x": 0.1979591836734694,
+            "r_over_rh": 5.051546391752577,
+            "angular_odd": 0.999998606069671,
+            "angular_polar_minus": 0.9998654830451519,
+            "angular_polar_plus": 1.0001331409333025
+          },
+          {
+            "x": 0.3938775510204082,
+            "r_over_rh": 2.5388601036269427,
+            "angular_odd": 0.9999811748553898,
+            "angular_polar_minus": 0.9976098352528987,
+            "angular_polar_plus": 1.0023770203478843
+          },
+          {
+            "x": 0.6061224489795919,
+            "r_over_rh": 1.6498316498316496,
+            "angular_odd": 0.9999613097869513,
+            "angular_polar_minus": 0.9843208929681672,
+            "angular_polar_plus": 1.015889486977003
+          },
+          {
+            "x": 0.8020408163265307,
+            "r_over_rh": 1.2468193384223918,
+            "angular_odd": 1.0004605849357275,
+            "angular_polar_minus": 0.9438390609116678,
+            "angular_polar_plus": 1.059988817138711
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.0016887162929164,
+            "angular_polar_minus": 0.9038136245389805,
+            "angular_polar_plus": 1.1082812713415189
+          },
+          {
+            "x": 0.9535841116638722,
+            "r_over_rh": 1.048675190545214,
+            "angular_odd": 1.0030978699485031,
+            "angular_polar_minus": 0.8736804881276711,
+            "angular_polar_plus": 1.1481028980760752
+          },
+          {
+            "x": 0.99,
+            "r_over_rh": 1.0101010101010102,
+            "angular_odd": 1.0045642786871343,
+            "angular_polar_minus": 0.8491442804161984,
+            "angular_polar_plus": 1.1829803022910526
+          },
+          {
+            "x": 0.999,
+            "r_over_rh": 1.001001001001001,
+            "angular_odd": 1.005010792323418,
+            "angular_polar_minus": 0.8425182023018187,
+            "angular_polar_plus": 1.1928050012928098
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.005062232412326,
+            "angular_polar_minus": 0.8417750312707284,
+            "angular_polar_plus": 1.1939181131166883
+          }
+        ]
+      },
+      "fine": {
+        "radial_points": 198,
+        "angles": 9,
+        "direction_points": 1782,
+        "background_residual": 9.637371467269978e-17,
+        "constraint_residual": 9.192126093909019e-16,
+        "gauge_root_max_abs": 1.24778711057028e-08,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 6.661338147750939e-16,
+        "radial_crosscheck_error": 2.4780177909633494e-13,
+        "all_directions": {
+          "odd": [
+            0.9999556804646154,
+            1.0050622324120755
+          ],
+          "polar_minus": [
+            0.84177503127061,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            0.9999999999999999,
+            1.1939181131165602
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.9999556804646154,
+            1.0050622324120755
+          ],
+          "polar_minus": [
+            0.84177503127061,
+            0.9999999999999999
+          ],
+          "polar_plus": [
+            1.0,
+            1.1939181131165602
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.0028349035603394
+          ],
+          "polar_minus": [
+            0.999985010719664,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            1.0,
+            1.002834903560339
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0050622324120755,
+          0.84177503127061,
+          1.1939181131165602
+        ],
+        "samples": [
+          {
+            "x": 0.018420699693267144,
+            "r_over_rh": 54.28675439323865,
+            "angular_odd": 0.999999999892891,
+            "angular_polar_minus": 0.9999999908563022,
+            "angular_polar_plus": 1.0000000090365893
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999999074285679,
+            "angular_polar_minus": 0.9999917124864448,
+            "angular_polar_plus": 1.0000081950100383
+          },
+          {
+            "x": 0.19696969696969696,
+            "r_over_rh": 5.0769230769230775,
+            "angular_odd": 0.9999986333126205,
+            "angular_polar_minus": 0.999868229334411,
+            "angular_polar_plus": 1.0001304211630067
+          },
+          {
+            "x": 0.398989898989899,
+            "r_over_rh": 2.5063291139240507,
+            "angular_odd": 0.9999803307418956,
+            "angular_polar_minus": 0.9974743805781009,
+            "angular_polar_plus": 1.0025122944388987
+          },
+          {
+            "x": 0.601010101010101,
+            "r_over_rh": 1.6638655462184875,
+            "angular_odd": 0.9999599481770582,
+            "angular_polar_minus": 0.9849033826121861,
+            "angular_polar_plus": 1.0152872947311606
+          },
+          {
+            "x": 0.803030303030303,
+            "r_over_rh": 1.2452830188679247,
+            "angular_odd": 1.0004675870438655,
+            "angular_polar_minus": 0.9435169243955089,
+            "angular_polar_plus": 1.060358110473266
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.001688716292921,
+            "angular_polar_minus": 0.903813624539005,
+            "angular_polar_plus": 1.1082812713414962
+          },
+          {
+            "x": 0.9528513363654261,
+            "r_over_rh": 1.0494816576680457,
+            "angular_odd": 1.0030732498805919,
+            "angular_polar_minus": 0.8741386075141698,
+            "angular_polar_plus": 1.1474733665167134
+          },
+          {
+            "x": 0.9895188686584532,
+            "r_over_rh": 1.0105921490468965,
+            "angular_odd": 1.00454144778035,
+            "angular_polar_minus": 0.8494919835099491,
+            "angular_polar_plus": 1.182469659080998
+          },
+          {
+            "x": 0.9990897018220085,
+            "r_over_rh": 1.0009111275757636,
+            "angular_odd": 1.0050154337192223,
+            "angular_polar_minus": 0.8424509831062728,
+            "angular_polar_plus": 1.1929055877397143
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0050622324120755,
+            "angular_polar_minus": 0.84177503127061,
+            "angular_polar_plus": 1.1939181131165602
+          }
+        ]
+      },
+      "extrema_refinement_abs": 5.221465260163427e-08
+    },
+    {
+      "beta": 1.0,
+      "epsilon": 0.12,
+      "alpha_horizon_units": 0.7331134508585121,
+      "coarse": {
+        "radial_points": 98,
+        "angles": 5,
+        "direction_points": 490,
+        "background_residual": 1.0129359966770798e-16,
+        "constraint_residual": 9.994674488828853e-16,
+        "gauge_root_max_abs": 1.1227146812618487e-08,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 4.440892098500626e-16,
+        "radial_crosscheck_error": 5.678790770957676e-13,
+        "all_directions": {
+          "odd": [
+            0.9999005190324075,
+            1.0114124227439385
+          ],
+          "polar_minus": [
+            0.7728207341713621,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            1.0,
+            1.3083835224690834
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.9999005190324075,
+            1.0114124227439385
+          ],
+          "polar_minus": [
+            0.7728207341713621,
+            0.9999999999999999
+          ],
+          "polar_plus": [
+            1.0,
+            1.3083835224690834
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.0063733161318629
+          ],
+          "polar_minus": [
+            0.9999247535734263,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            1.0,
+            1.006373316131863
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0114124227439385,
+          0.7728207341713621,
+          1.3083835224690834
+        ],
+        "samples": [
+          {
+            "x": 0.021544346900318822,
+            "r_over_rh": 46.41588833612782,
+            "angular_odd": 0.9999999995470628,
+            "angular_polar_minus": 0.9999999740510873,
+            "angular_polar_plus": 1.0000000254959756
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999997907876176,
+            "angular_polar_minus": 0.9999874519609819,
+            "angular_polar_plus": 1.0000123389814572
+          },
+          {
+            "x": 0.1979591836734694,
+            "r_over_rh": 5.051546391752577,
+            "angular_odd": 0.999996850179602,
+            "angular_polar_minus": 0.9997963830239751,
+            "angular_polar_plus": 1.0002005079776985
+          },
+          {
+            "x": 0.3938775510204082,
+            "r_over_rh": 2.5388601036269427,
+            "angular_odd": 0.9999575103313333,
+            "angular_polar_minus": 0.9963878995272188,
+            "angular_polar_plus": 1.003582547618981
+          },
+          {
+            "x": 0.6061224489795919,
+            "r_over_rh": 1.6498316498316496,
+            "angular_odd": 0.9999134876733834,
+            "angular_polar_minus": 0.9764595749819427,
+            "angular_polar_plus": 1.0240190100472861
+          },
+          {
+            "x": 0.8020408163265307,
+            "r_over_rh": 1.2468193384223918,
+            "angular_odd": 1.001040581785145,
+            "angular_polar_minus": 0.9170465285828339,
+            "angular_polar_plus": 1.0915823185298177
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.0038021592856576,
+            "angular_polar_minus": 0.8597947899125644,
+            "angular_polar_plus": 1.1674372894969556
+          },
+          {
+            "x": 0.9535841116638722,
+            "r_over_rh": 1.048675190545214,
+            "angular_odd": 1.0069733524590565,
+            "angular_polar_minus": 0.8173714667455859,
+            "angular_polar_plus": 1.2318235063721252
+          },
+          {
+            "x": 0.99,
+            "r_over_rh": 1.0101010101010102,
+            "angular_odd": 1.0102845801653162,
+            "angular_polar_minus": 0.783090834670818,
+            "angular_polar_plus": 1.2898405019256962
+          },
+          {
+            "x": 0.999,
+            "r_over_rh": 1.001001001001001,
+            "angular_odd": 1.0112958241652985,
+            "angular_polar_minus": 0.7738561309481757,
+            "angular_polar_plus": 1.3064884256570668
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0114124227439385,
+            "angular_polar_minus": 0.7728207341713621,
+            "angular_polar_plus": 1.3083835224690834
+          }
+        ]
+      },
+      "fine": {
+        "radial_points": 198,
+        "angles": 9,
+        "direction_points": 1782,
+        "background_residual": 1.067644795949051e-16,
+        "constraint_residual": 1.0201958043824391e-15,
+        "gauge_root_max_abs": 1.128998718670517e-08,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 6.661338147750939e-16,
+        "radial_crosscheck_error": 3.668176873361517e-13,
+        "all_directions": {
+          "odd": [
+            0.9999004231227638,
+            1.0114124227432808
+          ],
+          "polar_minus": [
+            0.7728207341710596,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            1.0,
+            1.3083835224687643
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.9999004231227638,
+            1.0114124227432808
+          ],
+          "polar_minus": [
+            0.7728207341710596,
+            0.9999999999999998
+          ],
+          "polar_plus": [
+            1.0,
+            1.3083835224687643
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.006373090522557
+          ],
+          "polar_minus": [
+            0.9999240784271728,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            1.0,
+            1.0063730905225567
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0114124227432808,
+          0.7728207341710596,
+          1.3083835224687643
+        ],
+        "samples": [
+          {
+            "x": 0.018420699693267144,
+            "r_over_rh": 54.28675439323865,
+            "angular_odd": 0.999999999757923,
+            "angular_polar_minus": 0.9999999861539506,
+            "angular_polar_plus": 1.000000013603973
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999997907876176,
+            "angular_polar_minus": 0.999987451960981,
+            "angular_polar_plus": 1.0000123389814586
+          },
+          {
+            "x": 0.19696969696969696,
+            "r_over_rh": 5.0769230769230775,
+            "angular_odd": 0.9999969117323406,
+            "angular_polar_minus": 0.9998005393169908,
+            "angular_polar_plus": 1.0001964115872028
+          },
+          {
+            "x": 0.398989898989899,
+            "r_over_rh": 2.5063291139240507,
+            "angular_odd": 0.9999556077576175,
+            "angular_polar_minus": 0.9961834967024841,
+            "angular_polar_plus": 1.0037865582504528
+          },
+          {
+            "x": 0.601010101010101,
+            "r_over_rh": 1.6638655462184875,
+            "angular_odd": 0.9999103676055989,
+            "angular_polar_minus": 0.9773281410157457,
+            "angular_polar_plus": 1.0231057855572467
+          },
+          {
+            "x": 0.803030303030303,
+            "r_over_rh": 1.2452830188679247,
+            "angular_odd": 1.0010563457505977,
+            "angular_polar_minus": 0.9165805027229232,
+            "angular_polar_plus": 1.092154362260596
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.0038021592856838,
+            "angular_polar_minus": 0.8597947899124265,
+            "angular_polar_plus": 1.1674372894971705
+          },
+          {
+            "x": 0.9528513363654261,
+            "r_over_rh": 1.0494816576680457,
+            "angular_odd": 1.0069178719349705,
+            "angular_polar_minus": 0.8180133076303078,
+            "angular_polar_plus": 1.2307909751962929
+          },
+          {
+            "x": 0.9895188686584532,
+            "r_over_rh": 1.0105921490468965,
+            "angular_odd": 1.0102329143612363,
+            "angular_polar_minus": 0.7835756095110262,
+            "angular_polar_plus": 1.2889790381381232
+          },
+          {
+            "x": 0.9990897018220085,
+            "r_over_rh": 1.0009111275757636,
+            "angular_odd": 1.0113063438974002,
+            "angular_polar_minus": 0.7737624776951544,
+            "angular_polar_plus": 1.3066596006492732
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0114124227432808,
+            "angular_polar_minus": 0.7728207341710596,
+            "angular_polar_plus": 1.3083835224687643
+          }
+        ]
+      },
+      "extrema_refinement_abs": 9.59096436714546e-08
+    },
+    {
+      "beta": 1.0,
+      "epsilon": 0.2,
+      "alpha_horizon_units": 0.7464870486360882,
+      "coarse": {
+        "radial_points": 98,
+        "angles": 5,
+        "direction_points": 490,
+        "background_residual": 1.1858800074739106e-16,
+        "constraint_residual": 1.105781263485034e-15,
+        "gauge_root_max_abs": 1.1992961290820538e-08,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 6.661338147750939e-16,
+        "radial_crosscheck_error": 5.995204332975845e-13,
+        "all_directions": {
+          "odd": [
+            0.9997247327899487,
+            1.0318844420176483
+          ],
+          "polar_minus": [
+            0.6503407972814725,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            1.0,
+            1.5833501919062516
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.9997247327899487,
+            1.0318844420176483
+          ],
+          "polar_minus": [
+            0.6503407972814725,
+            0.9999999999999999
+          ],
+          "polar_plus": [
+            1.0,
+            1.5833501919062516
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.0176483625290795
+          ],
+          "polar_minus": [
+            0.9994174228830816,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            1.0,
+            1.0176483625290795
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0318844420176483,
+          0.6503407972814725,
+          1.5833501919062516
+        ],
+        "samples": [
+          {
+            "x": 0.021544346900318822,
+            "r_over_rh": 46.41588833612782,
+            "angular_odd": 0.9999999987236707,
+            "angular_polar_minus": 0.999999955585946,
+            "angular_polar_plus": 1.0000000431377265
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999994105307081,
+            "angular_polar_minus": 0.9999785273382977,
+            "angular_polar_plus": 1.000020883640773
+          },
+          {
+            "x": 0.1979591836734694,
+            "r_over_rh": 5.051546391752577,
+            "angular_odd": 0.999991129416205,
+            "angular_polar_minus": 0.9996517571379893,
+            "angular_polar_plus": 1.000339490465362
+          },
+          {
+            "x": 0.3938775510204082,
+            "r_over_rh": 2.5388601036269427,
+            "angular_odd": 0.9998807768857813,
+            "angular_polar_minus": 0.9938455238919781,
+            "angular_polar_plus": 1.006072597094977
+          },
+          {
+            "x": 0.6061224489795919,
+            "r_over_rh": 1.6498316498316496,
+            "angular_odd": 0.9997645065838163,
+            "angular_polar_minus": 0.960500530496095,
+            "angular_polar_plus": 1.0408760255476068
+          },
+          {
+            "x": 0.8020408163265307,
+            "r_over_rh": 1.2468193384223918,
+            "angular_odd": 1.002928453306507,
+            "angular_polar_minus": 0.8657609074627649,
+            "angular_polar_plus": 1.1583567064022187
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.0105837412429675,
+            "angular_polar_minus": 0.7790209423057367,
+            "angular_polar_plus": 1.2967936868027417
+          },
+          {
+            "x": 0.9535841116638722,
+            "r_over_rh": 1.048675190545214,
+            "angular_odd": 1.019393697908939,
+            "angular_polar_minus": 0.7162142004936475,
+            "angular_polar_plus": 1.4220355375831437
+          },
+          {
+            "x": 0.99,
+            "r_over_rh": 1.0101010101010102,
+            "angular_odd": 1.0286882985639647,
+            "angular_polar_minus": 0.6655862046424953,
+            "angular_polar_plus": 1.5428481703203427
+          },
+          {
+            "x": 0.999,
+            "r_over_rh": 1.001001001001001,
+            "angular_odd": 1.0315532199901942,
+            "angular_polar_minus": 0.6518805489080348,
+            "angular_polar_plus": 1.5791650878853305
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0318844420176483,
+            "angular_polar_minus": 0.6503407972814725,
+            "angular_polar_plus": 1.5833501919062516
+          }
+        ]
+      },
+      "fine": {
+        "radial_points": 198,
+        "angles": 9,
+        "direction_points": 1782,
+        "background_residual": 1.32114534579891e-16,
+        "constraint_residual": 1.5078716930152359e-15,
+        "gauge_root_max_abs": 1.2341683716342734e-08,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 6.661338147750939e-16,
+        "radial_crosscheck_error": 1.6103784972187896e-12,
+        "all_directions": {
+          "odd": [
+            0.9997246590847155,
+            1.0318844420172424
+          ],
+          "polar_minus": [
+            0.650340797281182,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            1.0,
+            1.5833501919063768
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.9997246590847155,
+            1.0318844420172424
+          ],
+          "polar_minus": [
+            0.650340797281182,
+            0.9999999999999997
+          ],
+          "polar_plus": [
+            1.0,
+            1.5833501919063768
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.0176476634083529
+          ],
+          "polar_minus": [
+            0.9994138414928836,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            1.0,
+            1.0176476634083529
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0318844420172424,
+          0.650340797281182,
+          1.5833501919063768
+        ],
+        "samples": [
+          {
+            "x": 0.018420699693267144,
+            "r_over_rh": 54.28675439323865,
+            "angular_odd": 0.9999999993178521,
+            "angular_polar_minus": 0.9999999763010226,
+            "angular_polar_plus": 1.0000000230168296
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999994105307078,
+            "angular_polar_minus": 0.999978527338296,
+            "angular_polar_plus": 1.000020883640775
+          },
+          {
+            "x": 0.19696969696969696,
+            "r_over_rh": 5.0769230769230775,
+            "angular_odd": 0.9999913026971947,
+            "angular_polar_minus": 0.9996588627948159,
+            "angular_polar_plus": 1.000332553312459
+          },
+          {
+            "x": 0.398989898989899,
+            "r_over_rh": 2.5063291139240507,
+            "angular_odd": 0.9998754621090103,
+            "angular_polar_minus": 0.9934984605731021,
+            "angular_polar_plus": 1.0064186993510968
+          },
+          {
+            "x": 0.601010101010101,
+            "r_over_rh": 1.6638655462184875,
+            "angular_odd": 0.9997553363282474,
+            "angular_polar_minus": 0.9619346803925273,
+            "angular_polar_plus": 1.0393148797202318
+          },
+          {
+            "x": 0.803030303030303,
+            "r_over_rh": 1.2452830188679247,
+            "angular_odd": 1.002972324804282,
+            "angular_polar_minus": 0.8650401426607024,
+            "angular_polar_plus": 1.1593712822524624
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.0105837412421994,
+            "angular_polar_minus": 0.7790209423080557,
+            "angular_polar_plus": 1.2967936867979548
+          },
+          {
+            "x": 0.9528513363654261,
+            "r_over_rh": 1.0494816576680457,
+            "angular_odd": 1.019238938531731,
+            "angular_polar_minus": 0.7171609321677134,
+            "angular_polar_plus": 1.4199592469487783
+          },
+          {
+            "x": 0.9895188686584532,
+            "r_over_rh": 1.0105921490468965,
+            "angular_odd": 1.028542287722271,
+            "angular_polar_minus": 0.6663044648461597,
+            "angular_polar_plus": 1.5409903151827387
+          },
+          {
+            "x": 0.9990897018220085,
+            "r_over_rh": 1.0009111275757636,
+            "angular_odd": 1.0315830957028986,
+            "angular_polar_minus": 0.6517413038081923,
+            "angular_polar_plus": 1.5795426713714562
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0318844420172424,
+            "angular_polar_minus": 0.650340797281182,
+            "angular_polar_plus": 1.5833501919063768
+          }
+        ]
+      },
+      "extrema_refinement_abs": 7.370523313898758e-08
+    },
+    {
+      "beta": 1.0,
+      "epsilon": 0.3,
+      "alpha_horizon_units": 0.7727665402333203,
+      "coarse": {
+        "radial_points": 98,
+        "angles": 5,
+        "direction_points": 490,
+        "background_residual": 1.0080539105273428e-16,
+        "constraint_residual": 1.0269562977782698e-15,
+        "gauge_root_max_abs": 1.1678804967143212e-08,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 4.440892098500626e-16,
+        "radial_crosscheck_error": 3.958500194300996e-12,
+        "all_directions": {
+          "odd": [
+            0.9993852908656607,
+            1.072363869809316
+          ],
+          "polar_minus": [
+            0.5186230501944519,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            1.0,
+            2.044368462235177
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.9993852908656607,
+            1.072363869809316
+          ],
+          "polar_minus": [
+            0.5186230501944519,
+            0.9999999999999996
+          ],
+          "polar_plus": [
+            1.0,
+            2.044368462235177
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.0393944379629032
+          ],
+          "polar_minus": [
+            0.9970477597535614,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            1.0,
+            1.0393944379629034
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.072363869809316,
+          0.5186230501944519,
+          2.044368462235177
+        ],
+        "samples": [
+          {
+            "x": 0.021544346900318822,
+            "r_over_rh": 46.41588833612782,
+            "angular_odd": 0.9999999970462898,
+            "angular_polar_minus": 0.9999999301543739,
+            "angular_polar_plus": 1.000000066891921
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999986361367964,
+            "angular_polar_minus": 0.9999662391952151,
+            "angular_polar_plus": 1.0000323980350119
+          },
+          {
+            "x": 0.1979591836734694,
+            "r_over_rh": 5.051546391752577,
+            "angular_odd": 0.9999794946094803,
+            "angular_polar_minus": 0.9994528704262504,
+            "angular_polar_plus": 1.0005269122668308
+          },
+          {
+            "x": 0.3938775510204082,
+            "r_over_rh": 2.5388601036269427,
+            "angular_odd": 0.9997263404100727,
+            "angular_polar_minus": 0.9903853174516024,
+            "angular_polar_plus": 1.0094315447648992
+          },
+          {
+            "x": 0.6061224489795919,
+            "r_over_rh": 1.6498316498316496,
+            "angular_odd": 0.9994914171790755,
+            "angular_polar_minus": 0.9397197050998644,
+            "angular_polar_plus": 1.0635915901187096
+          },
+          {
+            "x": 0.8020408163265307,
+            "r_over_rh": 1.2468193384223918,
+            "angular_odd": 1.0067560616024684,
+            "angular_polar_minus": 0.8053974073824653,
+            "angular_polar_plus": 1.2495735521062525
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.023905794456601,
+            "angular_polar_minus": 0.6899112725959792,
+            "angular_polar_plus": 1.4814837243810923
+          },
+          {
+            "x": 0.9535841116638722,
+            "r_over_rh": 1.048675190545214,
+            "angular_odd": 1.0436884857655415,
+            "angular_polar_minus": 0.6073925996455766,
+            "angular_polar_plus": 1.7104498494429843
+          },
+          {
+            "x": 0.99,
+            "r_over_rh": 1.0101010101010102,
+            "angular_odd": 1.0649322804977608,
+            "angular_polar_minus": 0.539557418970486,
+            "angular_polar_plus": 1.9555432877886174
+          },
+          {
+            "x": 0.999,
+            "r_over_rh": 1.001001001001001,
+            "angular_odd": 1.0715902725107522,
+            "angular_polar_minus": 0.5207514652938287,
+            "angular_polar_plus": 2.0350156005011732
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.072363869809316,
+            "angular_polar_minus": 0.5186230501944519,
+            "angular_polar_plus": 2.044368462235177
+          }
+        ]
+      },
+      "fine": {
+        "radial_points": 198,
+        "angles": 9,
+        "direction_points": 1782,
+        "background_residual": 2.0265596782282117e-16,
+        "constraint_residual": 1.534384341750379e-15,
+        "gauge_root_max_abs": 1.3167335481933546e-08,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 6.661338147750939e-16,
+        "radial_crosscheck_error": 3.6353142718326126e-12,
+        "all_directions": {
+          "odd": [
+            0.9993855758855507,
+            1.0723638698094218
+          ],
+          "polar_minus": [
+            0.5186230501939149,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            0.9999999999999999,
+            2.044368462237444
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.9993855758855507,
+            1.0723638698094218
+          ],
+          "polar_minus": [
+            0.5186230501939149,
+            0.9999999999999998
+          ],
+          "polar_plus": [
+            1.0,
+            2.044368462237444
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.0394039179180359
+          ],
+          "polar_minus": [
+            0.9970432380920314,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            1.0,
+            1.0394039179180359
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0723638698094218,
+          0.5186230501939149,
+          2.044368462237444
+        ],
+        "samples": [
+          {
+            "x": 0.018420699693267144,
+            "r_over_rh": 54.28675439323865,
+            "angular_odd": 0.9999999984213541,
+            "angular_polar_minus": 0.9999999627307901,
+            "angular_polar_plus": 1.0000000356905656
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999986361367966,
+            "angular_polar_minus": 0.9999662391952162,
+            "angular_polar_plus": 1.0000323980350097
+          },
+          {
+            "x": 0.19696969696969696,
+            "r_over_rh": 5.0769230769230775,
+            "angular_odd": 0.9999798948822358,
+            "angular_polar_minus": 0.9994640280873068,
+            "angular_polar_plus": 1.000516143237038
+          },
+          {
+            "x": 0.398989898989899,
+            "r_over_rh": 2.5063291139240507,
+            "angular_odd": 0.9997142467680992,
+            "angular_polar_minus": 0.9898460258147397,
+            "angular_polar_plus": 1.0099692672634946
+          },
+          {
+            "x": 0.601010101010101,
+            "r_over_rh": 1.6638655462184875,
+            "angular_odd": 0.9994685544126366,
+            "angular_polar_minus": 0.9418549788098665,
+            "angular_polar_plus": 1.0611572984785702
+          },
+          {
+            "x": 0.803030303030303,
+            "r_over_rh": 1.2452830188679247,
+            "angular_odd": 1.0068551412115234,
+            "angular_polar_minus": 0.8044166100196167,
+            "angular_polar_plus": 1.2512131516225065
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.0239057944565917,
+            "angular_polar_minus": 0.6899112725953719,
+            "angular_polar_plus": 1.4814837243823886
+          },
+          {
+            "x": 0.9528513363654261,
+            "r_over_rh": 1.0494816576680457,
+            "angular_odd": 1.043338643493176,
+            "angular_polar_minus": 0.6086439438847948,
+            "angular_polar_plus": 1.7064663193646743
+          },
+          {
+            "x": 0.9895188686584532,
+            "r_over_rh": 1.0105921490468965,
+            "angular_odd": 1.0645944988449492,
+            "angular_polar_minus": 0.5405364974243447,
+            "angular_polar_plus": 1.9515565309922267
+          },
+          {
+            "x": 0.9990897018220085,
+            "r_over_rh": 1.0009111275757636,
+            "angular_odd": 1.071660016108666,
+            "angular_polar_minus": 0.5205591230295896,
+            "angular_polar_plus": 2.0358577254341923
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0723638698094218,
+            "angular_polar_minus": 0.5186230501939149,
+            "angular_polar_plus": 2.044368462237444
+          }
+        ]
+      },
+      "extrema_refinement_abs": 2.850198899118084e-07
+    },
+    {
+      "beta": 0.25,
+      "epsilon": 0.02,
+      "alpha_horizon_units": 0.7256344741767065,
+      "coarse": {
+        "radial_points": 98,
+        "angles": 5,
+        "direction_points": 490,
+        "background_residual": 7.735856616066959e-17,
+        "constraint_residual": 7.913701561462519e-16,
+        "gauge_root_max_abs": 9.997839250956747e-09,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 4.440892098500626e-16,
+        "radial_crosscheck_error": 2.3425705819590803e-14,
+        "all_directions": {
+          "odd": [
+            0.9999972316541132,
+            1.0003160073715052
+          ],
+          "polar_minus": [
+            0.9575351390135158,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            1.0,
+            1.0446779097304668
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.9999972316541132,
+            1.0003160073715052
+          ],
+          "polar_minus": [
+            0.9575351390135158,
+            0.9999999999999996
+          ],
+          "polar_plus": [
+            1.0,
+            1.0446779097304668
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.0001773507441418
+          ],
+          "polar_minus": [
+            0.999999942052969,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            1.0,
+            1.000177350744142
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0003160073715052,
+          0.9575351390135158,
+          1.0446779097304668
+        ],
+        "samples": [
+          {
+            "x": 0.021544346900318822,
+            "r_over_rh": 46.41588833612782,
+            "angular_odd": 0.9999999999875215,
+            "angular_polar_minus": 0.999999995757078,
+            "angular_polar_plus": 1.0000000042304438
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999999942357478,
+            "angular_polar_minus": 0.999997947632176,
+            "angular_polar_plus": 1.0000020466077724
+          },
+          {
+            "x": 0.1979591836734694,
+            "r_over_rh": 5.051546391752577,
+            "angular_odd": 0.9999999131923402,
+            "angular_polar_minus": 0.9999666748367255,
+            "angular_polar_plus": 1.0000332394633216
+          },
+          {
+            "x": 0.3938775510204082,
+            "r_over_rh": 2.5388601036269427,
+            "angular_odd": 0.9999988266158706,
+            "angular_polar_minus": 0.9994066021575396,
+            "angular_polar_plus": 1.0005925760888958
+          },
+          {
+            "x": 0.6061224489795919,
+            "r_over_rh": 1.6498316498316496,
+            "angular_odd": 0.9999975713190103,
+            "angular_polar_minus": 0.9960742915169619,
+            "angular_polar_plus": 1.0039387419107377
+          },
+          {
+            "x": 0.8020408163265307,
+            "r_over_rh": 1.2468193384223918,
+            "angular_odd": 1.000028694441357,
+            "angular_polar_minus": 0.9856218122794603,
+            "angular_polar_plus": 1.0146170419712643
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.000105496753042,
+            "angular_polar_minus": 0.9748785085535091,
+            "angular_polar_plus": 1.025877022473463
+          },
+          {
+            "x": 0.9535841116638722,
+            "r_over_rh": 1.048675190545214,
+            "angular_odd": 1.0001935813410208,
+            "angular_polar_minus": 0.9665497970968434,
+            "angular_polar_plus": 1.0348080313907146
+          },
+          {
+            "x": 0.99,
+            "r_over_rh": 1.0101010101010102,
+            "angular_odd": 1.0002850242639345,
+            "angular_polar_minus": 0.9596335297309951,
+            "angular_polar_plus": 1.0423613032276924
+          },
+          {
+            "x": 0.999,
+            "r_over_rh": 1.001001001001001,
+            "angular_odd": 1.00031280849887,
+            "angular_polar_minus": 0.957747171605532,
+            "angular_polar_plus": 1.044443295435314
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0003160073715052,
+            "angular_polar_minus": 0.9575351390135158,
+            "angular_polar_plus": 1.0446779097304668
+          }
+        ]
+      },
+      "fine": {
+        "radial_points": 198,
+        "angles": 9,
+        "direction_points": 1782,
+        "background_residual": 9.586515741465728e-17,
+        "constraint_residual": 9.01476611956014e-16,
+        "gauge_root_max_abs": 1.2720130382858203e-08,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 6.661338147750939e-16,
+        "radial_crosscheck_error": 6.5503158452884236e-15,
+        "all_directions": {
+          "odd": [
+            0.9999972279391145,
+            1.000316007371493
+          ],
+          "polar_minus": [
+            0.9575351390135102,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            0.9999999999999998,
+            1.0446779097304608
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.9999972279391145,
+            1.000316007371493
+          ],
+          "polar_minus": [
+            0.9575351390135102,
+            0.9999999999999999
+          ],
+          "polar_plus": [
+            1.0,
+            1.0446779097304608
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.0001773448344766
+          ],
+          "polar_minus": [
+            0.9999999414415831,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            1.0,
+            1.0001773448344766
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.000316007371493,
+          0.9575351390135102,
+          1.0446779097304608
+        ],
+        "samples": [
+          {
+            "x": 0.018420699693267144,
+            "r_over_rh": 54.28675439323865,
+            "angular_odd": 0.9999999999933309,
+            "angular_polar_minus": 0.9999999977360468,
+            "angular_polar_plus": 1.0000000022572841
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999999942357478,
+            "angular_polar_minus": 0.9999979476321766,
+            "angular_polar_plus": 1.000002046607771
+          },
+          {
+            "x": 0.19696969696969696,
+            "r_over_rh": 5.0769230769230775,
+            "angular_odd": 0.9999999148890636,
+            "angular_polar_minus": 0.9999673553670372,
+            "angular_polar_plus": 1.000032560584951
+          },
+          {
+            "x": 0.398989898989899,
+            "r_over_rh": 2.5063291139240507,
+            "angular_odd": 0.9999987739455736,
+            "angular_polar_minus": 0.999372909500049,
+            "angular_polar_plus": 1.000626257162247
+          },
+          {
+            "x": 0.601010101010101,
+            "r_over_rh": 1.6638655462184875,
+            "angular_odd": 0.9999974874242099,
+            "angular_polar_minus": 0.9962214383919675,
+            "angular_polar_plus": 1.0037903709600993
+          },
+          {
+            "x": 0.803030303030303,
+            "r_over_rh": 1.2452830188679247,
+            "angular_odd": 1.0000291318710217,
+            "angular_polar_minus": 0.9855369123417109,
+            "angular_polar_plus": 1.0147048907775833
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.0001054967530414,
+            "angular_polar_minus": 0.9748785085535483,
+            "angular_polar_plus": 1.0258770224734208
+          },
+          {
+            "x": 0.9528513363654261,
+            "r_over_rh": 1.0494816576680457,
+            "angular_odd": 1.0001920438272087,
+            "angular_polar_minus": 0.9666778374176346,
+            "angular_polar_plus": 1.0346693776037483
+          },
+          {
+            "x": 0.9895188686584532,
+            "r_over_rh": 1.0105921490468965,
+            "angular_odd": 1.0002836028057334,
+            "angular_polar_minus": 0.9597323084275411,
+            "angular_polar_plus": 1.042252540466493
+          },
+          {
+            "x": 0.9990897018220085,
+            "r_over_rh": 1.0009111275757636,
+            "angular_odd": 1.0003130971475382,
+            "angular_polar_minus": 0.9577279972065992,
+            "angular_polar_plus": 1.044464507000753
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.000316007371493,
+            "angular_polar_minus": 0.9575351390135102,
+            "angular_polar_plus": 1.0446779097304608
+          }
+        ]
+      },
+      "extrema_refinement_abs": 3.7149987530682438e-09
+    },
+    {
+      "beta": 0.25,
+      "epsilon": 0.04,
+      "alpha_horizon_units": 0.725699347150583,
+      "coarse": {
+        "radial_points": 98,
+        "angles": 5,
+        "direction_points": 490,
+        "background_residual": 1.3387525137943668e-16,
+        "constraint_residual": 1.043187027523955e-15,
+        "gauge_root_max_abs": 9.48715356271676e-09,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 6.661338147750939e-16,
+        "radial_crosscheck_error": 1.1002310174035301e-13,
+        "all_directions": {
+          "odd": [
+            0.9999889390992782,
+            1.0012656098301789
+          ],
+          "polar_minus": [
+            0.9170729362431327,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            1.0,
+            1.0918023621801523
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.9999889390992782,
+            1.0012656098301789
+          ],
+          "polar_minus": [
+            0.9170729362431327,
+            0.9999999999999997
+          ],
+          "polar_plus": [
+            1.0,
+            1.0918023621801523
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.000709999662004
+          ],
+          "polar_minus": [
+            0.9999990707551265,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            1.0,
+            1.0007099996620041
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0012656098301789,
+          0.9170729362431327,
+          1.0918023621801523
+        ],
+        "samples": [
+          {
+            "x": 0.021544346900318822,
+            "r_over_rh": 46.41588833612782,
+            "angular_odd": 0.9999999999501104,
+            "angular_polar_minus": 0.9999999915015255,
+            "angular_polar_plus": 1.0000000084485858
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999999769544797,
+            "angular_polar_minus": 0.9999958894105297,
+            "angular_polar_plus": 1.0000040875607512
+          },
+          {
+            "x": 0.1979591836734694,
+            "r_over_rh": 5.051546391752577,
+            "angular_odd": 0.9999996529468034,
+            "angular_polar_minus": 0.9999332621425534,
+            "angular_polar_plus": 1.0000663952352673
+          },
+          {
+            "x": 0.3938775510204082,
+            "r_over_rh": 2.5388601036269427,
+            "angular_odd": 0.9999953093788292,
+            "angular_polar_minus": 0.9988123658838822,
+            "angular_polar_plus": 1.0011843500245428
+          },
+          {
+            "x": 0.6061224489795919,
+            "r_over_rh": 1.6498316498316496,
+            "angular_odd": 0.9999903027538685,
+            "angular_polar_minus": 0.9921623513140652,
+            "angular_polar_plus": 1.0078897849029473
+          },
+          {
+            "x": 0.8020408163265307,
+            "r_over_rh": 1.2468193384223918,
+            "angular_odd": 1.0001148094612882,
+            "angular_polar_minus": 0.9714858102326497,
+            "angular_polar_plus": 1.0294691808692598
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.0004220958054573,
+            "angular_polar_minus": 0.9504918166437396,
+            "angular_polar_plus": 1.0525304016958257
+          },
+          {
+            "x": 0.9535841116638722,
+            "r_over_rh": 1.048675190545214,
+            "angular_odd": 1.0007747964066398,
+            "angular_polar_minus": 0.9343760852007164,
+            "angular_polar_plus": 1.0710605638834945
+          },
+          {
+            "x": 0.99,
+            "r_over_rh": 1.0101010101010102,
+            "angular_odd": 1.0011413253313999,
+            "angular_polar_minus": 0.921088560589868,
+            "angular_polar_plus": 1.0869081179581754
+          },
+          {
+            "x": 0.999,
+            "r_over_rh": 1.001001001001001,
+            "angular_odd": 1.0012527756780083,
+            "angular_polar_minus": 0.9174783758255772,
+            "angular_polar_plus": 1.091305960054601
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0012656098301789,
+            "angular_polar_minus": 0.9170729362431327,
+            "angular_polar_plus": 1.0918023621801523
+          }
+        ]
+      },
+      "fine": {
+        "radial_points": 198,
+        "angles": 9,
+        "direction_points": 1782,
+        "background_residual": 1.1203953609260887e-16,
+        "constraint_residual": 1.0016746679409712e-15,
+        "gauge_root_max_abs": 1.1688356818881964e-08,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 6.661338147750939e-16,
+        "radial_crosscheck_error": 5.750955267558311e-14,
+        "all_directions": {
+          "odd": [
+            0.9999889245610227,
+            1.0012656098301274
+          ],
+          "polar_minus": [
+            0.9170729362431087,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            0.9999999999999999,
+            1.0918023621801256
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.9999889245610227,
+            1.0012656098301274
+          ],
+          "polar_minus": [
+            0.9170729362431087,
+            0.9999999999999998
+          ],
+          "polar_plus": [
+            1.0,
+            1.0918023621801256
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.0007099771063654
+          ],
+          "polar_minus": [
+            0.9999990613104687,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            1.0,
+            1.0007099771063657
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0012656098301274,
+          0.9170729362431087,
+          1.0918023621801256
+        ],
+        "samples": [
+          {
+            "x": 0.018420699693267144,
+            "r_over_rh": 54.28675439323865,
+            "angular_odd": 0.999999999973336,
+            "angular_polar_minus": 0.9999999954653441,
+            "angular_polar_plus": 1.0000000045079922
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999999769544797,
+            "angular_polar_minus": 0.9999958894105299,
+            "angular_polar_plus": 1.0000040875607519
+          },
+          {
+            "x": 0.19696969696969696,
+            "r_over_rh": 5.0769230769230775,
+            "angular_odd": 0.999999659730158,
+            "angular_polar_minus": 0.9999346248944063,
+            "angular_polar_plus": 1.0000650390876349
+          },
+          {
+            "x": 0.398989898989899,
+            "r_over_rh": 2.5063291139240507,
+            "angular_odd": 0.9999950988584088,
+            "angular_polar_minus": 0.9987449694994001,
+            "angular_polar_plus": 1.0012517002299008
+          },
+          {
+            "x": 0.601010101010101,
+            "r_over_rh": 1.6638655462184875,
+            "angular_odd": 0.9999899666133586,
+            "angular_polar_minus": 0.9924553638329449,
+            "angular_polar_plus": 1.0075918771763328
+          },
+          {
+            "x": 0.803030303030303,
+            "r_over_rh": 1.2452830188679247,
+            "angular_odd": 1.0001165592038521,
+            "angular_polar_minus": 0.971318922248721,
+            "angular_polar_plus": 1.029647859553075
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.0004220958054384,
+            "angular_polar_minus": 0.9504918166442092,
+            "angular_polar_plus": 1.0525304016952857
+          },
+          {
+            "x": 0.9528513363654261,
+            "r_over_rh": 1.0494816576680457,
+            "angular_odd": 1.0007686370753845,
+            "angular_polar_minus": 0.9346228614605162,
+            "angular_polar_plus": 1.070771191969092
+          },
+          {
+            "x": 0.9895188686584532,
+            "r_over_rh": 1.0105921490468965,
+            "angular_odd": 1.0011356245359158,
+            "angular_polar_minus": 0.9212777658590873,
+            "angular_polar_plus": 1.0866787335428993
+          },
+          {
+            "x": 0.9990897018220085,
+            "r_over_rh": 1.0009111275757636,
+            "angular_odd": 1.0012539337392954,
+            "angular_polar_minus": 0.9174417084301886,
+            "angular_polar_plus": 1.0913508330860477
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0012656098301274,
+            "angular_polar_minus": 0.9170729362431087,
+            "angular_polar_plus": 1.0918023621801256
+          }
+        ]
+      },
+      "extrema_refinement_abs": 1.4538255488361074e-08
+    },
+    {
+      "beta": 0.25,
+      "epsilon": 0.08,
+      "alpha_horizon_units": 0.7259588121169113,
+      "coarse": {
+        "radial_points": 98,
+        "angles": 5,
+        "direction_points": 490,
+        "background_residual": 1.1301697902651583e-16,
+        "constraint_residual": 9.628972844382186e-16,
+        "gauge_root_max_abs": 1.1250257471048496e-08,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 6.661338147750939e-16,
+        "radial_crosscheck_error": 2.503552920529728e-13,
+        "all_directions": {
+          "odd": [
+            0.9999559559958378,
+            1.0050879437408757
+          ],
+          "polar_minus": [
+            0.8414106054400866,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            0.9999999999999999,
+            1.1944651420823935
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.9999559559958378,
+            1.0050879437408757
+          ],
+          "polar_minus": [
+            0.8414106054400866,
+            0.9999999999999996
+          ],
+          "polar_plus": [
+            1.0,
+            1.1944651420823935
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.0028495726359543
+          ],
+          "polar_minus": [
+            0.9999849971822621,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            1.0,
+            1.0028495726359543
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0050879437408757,
+          0.8414106054400866,
+          1.1944651420823935
+        ],
+        "samples": [
+          {
+            "x": 0.021544346900318822,
+            "r_over_rh": 46.41588833612782,
+            "angular_odd": 0.9999999998008375,
+            "angular_polar_minus": 0.999999982952104,
+            "angular_polar_plus": 1.0000000168487342
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999999080018969,
+            "angular_polar_minus": 0.9999917551159347,
+            "angular_polar_plus": 1.000008152953181
+          },
+          {
+            "x": 0.1979591836734694,
+            "r_over_rh": 5.051546391752577,
+            "angular_odd": 0.9999986146286731,
+            "angular_polar_minus": 0.9998661681648547,
+            "angular_polar_plus": 1.0001324641908267
+          },
+          {
+            "x": 0.3938775510204082,
+            "r_over_rh": 2.5388601036269427,
+            "angular_odd": 0.9999812841732041,
+            "angular_polar_minus": 0.9976213325951124,
+            "angular_polar_plus": 1.0023655777842744
+          },
+          {
+            "x": 0.6061224489795919,
+            "r_over_rh": 1.6498316498316496,
+            "angular_odd": 0.999961490409282,
+            "angular_polar_minus": 0.9843827456925178,
+            "angular_polar_plus": 1.0158258386272108
+          },
+          {
+            "x": 0.8020408163265307,
+            "r_over_rh": 1.2468193384223918,
+            "angular_odd": 1.000459745194782,
+            "angular_polar_minus": 0.9439517157503878,
+            "angular_polar_plus": 1.0598614323829856
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.0016901279742885,
+            "angular_polar_minus": 0.9038411635335051,
+            "angular_polar_plus": 1.108249057813693
+          },
+          {
+            "x": 0.9535841116638722,
+            "r_over_rh": 1.048675190545214,
+            "angular_odd": 1.003106753761691,
+            "angular_polar_minus": 0.8735575433803934,
+            "angular_polar_plus": 1.1482745187271606
+          },
+          {
+            "x": 0.99,
+            "r_over_rh": 1.0101010101010102,
+            "angular_odd": 1.0045850996063985,
+            "angular_polar_minus": 0.8488432681634597,
+            "angular_polar_plus": 1.1834238731151316
+          },
+          {
+            "x": 0.999,
+            "r_over_rh": 1.001001001001001,
+            "angular_odd": 1.0050359799890745,
+            "angular_polar_minus": 0.8421603823711399,
+            "angular_polar_plus": 1.1933411019694031
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0050879437408757,
+            "angular_polar_minus": 0.8414106054400866,
+            "angular_polar_plus": 1.1944651420823935
+          }
+        ]
+      },
+      "fine": {
+        "radial_points": 198,
+        "angles": 9,
+        "direction_points": 1782,
+        "background_residual": 1.0259517167028262e-16,
+        "constraint_residual": 8.696586906432097e-16,
+        "gauge_root_max_abs": 1.1021404664245993e-08,
+        "imaginary_root_max": 0.0,
+        "axial_crosscheck_error": 6.661338147750939e-16,
+        "radial_crosscheck_error": 2.7333690866271354e-13,
+        "all_directions": {
+          "odd": [
+            0.9999559029832769,
+            1.0050879437406195
+          ],
+          "polar_minus": [
+            0.8414106054399659,
+            1.0000000000000004
+          ],
+          "polar_plus": [
+            1.0,
+            1.1944651420822636
+          ]
+        },
+        "angular": {
+          "odd": [
+            0.9999559029832769,
+            1.0050879437406195
+          ],
+          "polar_minus": [
+            0.8414106054399659,
+            0.9999999999999998
+          ],
+          "polar_plus": [
+            1.0,
+            1.1944651420822636
+          ]
+        },
+        "radial": {
+          "odd": [
+            1.0,
+            1.002849499887966
+          ],
+          "polar_minus": [
+            0.9999848680491525,
+            1.0000000000000002
+          ],
+          "polar_plus": [
+            1.0,
+            1.0028494998879662
+          ]
+        },
+        "minimum_polar_minus_location": {
+          "r_over_rh": 1.000010000100001,
+          "angle_deg": 90.0
+        },
+        "near_horizon_angular_speed2": [
+          1.0050879437406195,
+          0.8414106054399659,
+          1.1944651420822636
+        ],
+        "samples": [
+          {
+            "x": 0.018420699693267144,
+            "r_over_rh": 54.28675439323865,
+            "angular_odd": 0.9999999998935556,
+            "angular_polar_minus": 0.999999990903468,
+            "angular_polar_plus": 1.000000008990089
+          },
+          {
+            "x": 0.1,
+            "r_over_rh": 10.0,
+            "angular_odd": 0.9999999080018969,
+            "angular_polar_minus": 0.9999917551159356,
+            "angular_polar_plus": 1.0000081529531806
+          },
+          {
+            "x": 0.19696969696969696,
+            "r_over_rh": 5.0769230769230775,
+            "angular_odd": 0.9999986417054356,
+            "angular_polar_minus": 0.999868900563936,
+            "angular_polar_plus": 1.000129758151845
+          },
+          {
+            "x": 0.398989898989899,
+            "r_over_rh": 2.5063291139240507,
+            "angular_odd": 0.9999804446632959,
+            "angular_polar_minus": 0.9974864987133604,
+            "angular_polar_plus": 1.0025002294647514
+          },
+          {
+            "x": 0.601010101010101,
+            "r_over_rh": 1.6638655462184875,
+            "angular_odd": 0.9999601368812454,
+            "angular_polar_minus": 0.98496342284029,
+            "angular_polar_plus": 1.015225598176376
+          },
+          {
+            "x": 0.803030303030303,
+            "r_over_rh": 1.2452830188679247,
+            "angular_odd": 1.0004667445647037,
+            "angular_polar_minus": 0.9436294197920182,
+            "angular_polar_plus": 1.0602308144467203
+          },
+          {
+            "x": 0.9,
+            "r_over_rh": 1.1111111111111112,
+            "angular_odd": 1.0016901279742954,
+            "angular_polar_minus": 0.9038411635334956,
+            "angular_polar_plus": 1.1082490578137123
+          },
+          {
+            "x": 0.9528513363654261,
+            "r_over_rh": 1.0494816576680457,
+            "angular_odd": 1.0030819670526658,
+            "angular_polar_minus": 0.8740185096198344,
+            "angular_polar_plus": 1.1476408833888723
+          },
+          {
+            "x": 0.9895188686584532,
+            "r_over_rh": 1.0105921490468965,
+            "angular_odd": 1.0045620541688363,
+            "angular_polar_minus": 0.8491938488095943,
+            "angular_polar_plus": 1.1829086130770998
+          },
+          {
+            "x": 0.9990897018220085,
+            "r_over_rh": 1.0009111275757636,
+            "angular_odd": 1.0050406684620927,
+            "angular_polar_minus": 0.8420925676286717,
+            "angular_polar_plus": 1.1934426722234237
+          },
+          {
+            "x": 0.99999,
+            "r_over_rh": 1.000010000100001,
+            "angular_odd": 1.0050879437406195,
+            "angular_polar_minus": 0.8414106054399659,
+            "angular_polar_plus": 1.1944651420822636
+          }
+        ]
+      },
+      "extrema_refinement_abs": 5.301256089662587e-08
+    }
+  ]
+}
