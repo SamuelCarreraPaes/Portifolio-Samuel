@@ -1,0 +1,120 @@
+{
+  "checks_pass": true,
+  "scope": "numerical radial zero-energy nodal diagnostic; no full stability claim",
+  "branches": [
+    {
+      "beta": 1.0,
+      "epsilon": 0.02,
+      "f_infinity": 0.00020085895371805323,
+      "f_horizon": 0.9996841588733802,
+      "nodes_r": [],
+      "constraint_residual": 6.094859252708806e-11,
+      "static_master_residual": 1.5942787567890804e-07,
+      "sample_min": 0.00020085895371805323,
+      "refinement_f_infinity": 3.9857982365998357e-11,
+      "relative_node_refinement": 0.0
+    },
+    {
+      "beta": 1.0,
+      "epsilon": 0.04,
+      "f_infinity": 0.0008050851403346592,
+      "f_horizon": 0.998737443563905,
+      "nodes_r": [],
+      "constraint_residual": 5.4169390327485356e-11,
+      "static_master_residual": 4.138913980433756e-07,
+      "sample_min": 0.0008050851403346592,
+      "refinement_f_infinity": 4.518277028561779e-11,
+      "relative_node_refinement": 0.0
+    },
+    {
+      "beta": 1.0,
+      "epsilon": 0.08,
+      "f_infinity": 0.0032468837850340225,
+      "f_horizon": 0.9949627479423645,
+      "nodes_r": [],
+      "constraint_residual": 1.3269244383828926e-10,
+      "static_master_residual": 1.3337757011067097e-06,
+      "sample_min": 0.0032468837850340225,
+      "refinement_f_infinity": 4.0093796338513954e-11,
+      "relative_node_refinement": 0.0
+    },
+    {
+      "beta": 1.0,
+      "epsilon": 0.12,
+      "f_infinity": 0.0074062732040996995,
+      "f_horizon": 0.9887151942307392,
+      "nodes_r": [],
+      "constraint_residual": 9.785740759382655e-10,
+      "static_master_residual": 7.77272782648275e-06,
+      "sample_min": 0.0074062732040996995,
+      "refinement_f_infinity": 6.462929150186092e-11,
+      "relative_node_refinement": 0.0
+    },
+    {
+      "beta": 1.0,
+      "epsilon": 0.2,
+      "f_infinity": 0.021499279963255177,
+      "f_horizon": 0.9690976049891623,
+      "nodes_r": [],
+      "constraint_residual": 2.0038731507465712e-09,
+      "static_master_residual": 9.25060923573362e-06,
+      "sample_min": 0.021499279963255177,
+      "refinement_f_infinity": 2.1246025772025945e-10,
+      "relative_node_refinement": 0.0
+    },
+    {
+      "beta": 1.0,
+      "epsilon": 0.3,
+      "f_infinity": 0.05277645262851109,
+      "f_horizon": 0.9325124621991903,
+      "nodes_r": [],
+      "constraint_residual": 5.7627945471150355e-09,
+      "static_master_residual": 6.9246113998180925e-06,
+      "sample_min": 0.05277645262851109,
+      "refinement_f_infinity": 2.710505431213761e-11,
+      "relative_node_refinement": 0.0
+    },
+    {
+      "beta": 0.25,
+      "epsilon": 0.02,
+      "f_infinity": -0.00016331738177273718,
+      "f_horizon": 0.9996840600179965,
+      "nodes_r": [
+        5470.750813472405
+      ],
+      "constraint_residual": 1.4213164803086875e-10,
+      "static_master_residual": 2.070781490726148e-07,
+      "sample_min": -0.00016331738177273718,
+      "refinement_f_infinity": 1.8705197980806165e-11,
+      "relative_node_refinement": 1.1456085124983417e-07
+    },
+    {
+      "beta": 0.25,
+      "epsilon": 0.04,
+      "f_infinity": -0.0006531497234501995,
+      "f_horizon": 0.9987358600069329,
+      "nodes_r": [
+        1367.3382331511425
+      ],
+      "constraint_residual": 1.122418026577865e-10,
+      "static_master_residual": 6.140269109833341e-07,
+      "sample_min": -0.0006531497234501995,
+      "refinement_f_infinity": 7.45931094670027e-12,
+      "relative_node_refinement": 1.1414505785012352e-08
+    },
+    {
+      "beta": 0.25,
+      "epsilon": 0.08,
+      "f_infinity": -0.0026106806051392,
+      "f_horizon": 0.9949372903596599,
+      "nodes_r": [
+        341.48067377661994
+      ],
+      "constraint_residual": 3.6885991830382103e-10,
+      "static_master_residual": 3.519892643244482e-06,
+      "sample_min": -0.0026106806051392,
+      "refinement_f_infinity": 1.5178830414797062e-13,
+      "relative_node_refinement": 1.492693768589959e-08
+    }
+  ]
+}
