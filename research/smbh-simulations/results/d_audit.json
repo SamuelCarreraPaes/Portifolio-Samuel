@@ -1,0 +1,18 @@
+{
+  "completed_cartesian": [
+    128,
+    256
+  ],
+  "cartesian_abs_D_over_T": [
+    2.5615332463666958,
+    2.2610079079744456
+  ],
+  "sink_fractional_change_last_two_complete": 0.2866068760146722,
+  "cartesian_gate_demonstrated": false,
+  "polar_kepler_hll": false,
+  "polar_kepler_contact": true,
+  "polar_kepler_diode": true,
+  "polar_pilot_diode_budget_and_boundary_gate": true,
+  "polar_late_physical_convergence_demonstrated": false,
+  "note": "Short early pilots; no validation of general shocks or late physical accretion."
+}

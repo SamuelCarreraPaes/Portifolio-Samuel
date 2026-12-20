@@ -239,3 +239,30 @@ teste de regressão. Execute C2 antes de C3:
 `python 06_self_regulation/multi_reservoir.py`;
 `python 06_self_regulation/preassembly_test.py`.
 Ver resultados e limites em `RETORNO_CODEX.md`.
+
+## Continuação D — momento angular e malha polar
+
+D1 instrumenta os fluxos do solver cartesiano sem alterar seu avanço e
+separa torque gravitacional, torque discreto e erro de medição no anel.
+D2 é um protótipo conservativo polar, não substitui automaticamente o
+solver validado em outros testes. Protocolos e critérios:
+`03_bar_inflow/PROTOCOLO_D.md`, `03_bar_inflow/PROTOCOLO_POLAR.md`.
+
+Reprodução isolada (da raiz deste pacote):
+
+```sh
+NUMBA_NUM_THREADS=3 python 03_bar_inflow/discrete_budget.py --n 128 --output results/d_budget_128.json
+NUMBA_NUM_THREADS=3 python 03_bar_inflow/discrete_budget.py --n 128 --a 0 --output results/d_budget_128_control.json
+NUMBA_NUM_THREADS=3 python 03_bar_inflow/discrete_budget.py --n 256 --output results/d_budget_256.json
+# Execução longa; sem --max-seconds completa a janela solicitada.
+NUMBA_NUM_THREADS=3 python 03_bar_inflow/discrete_budget.py --n 512 --max-seconds 240 --output results/d_budget_512.json
+# HLL padrão e variante de transporte tangencial em arquivos separados.
+python 03_bar_inflow/polar_experiment.py --output results/d_polar.json
+python 03_bar_inflow/polar_experiment.py --contact --output results/d_polar_contact.json
+python 03_bar_inflow/polar_experiment.py --contact --diode --output results/d_polar_diode.json
+```
+
+Os resultados D1 e D2 não tornam as taxas físicas de acreção publicáveis
+como validadas. Ver `RETORNO_CODEX.md` para o veredito, limites e próximos testes.
+
+Verificação dos artefatos D: `python 03_bar_inflow/audit_d.py` (resultados em `results/d_audit.json`).

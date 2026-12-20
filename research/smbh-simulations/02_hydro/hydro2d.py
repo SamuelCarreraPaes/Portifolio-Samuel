@@ -135,6 +135,7 @@ class Hydro2D:
         self.phi = None            # potencial nas celulas (opcional): contabiliza rho*Phi que sai
         self.phi_flux_out = 0.0    # energia potencial levada pela massa que sai do dominio
         self.e_floor_added = 0.0   # energia criada pelos pisos de pressao (diagnostico)
+        self.flux_observer = None  # diagnóstico opcional somente leitura (Fx,Fy,rho,gx,gy)
 
     # ---------- utilitarios ----------
     @property
@@ -232,11 +233,14 @@ class Hydro2D:
             eflux = (eflux, pflux)
         else:
             eflux = (eflux, 0.0)
+        gx = gy = None
         if self.gravity is not None:
             gx, gy = self.gravity(self, t)
             L[1] += rho * gx
             L[2] += rho * gy
             L[3] += rho * (u * gx + v * gy)
+        if self.flux_observer is not None:
+            self.flux_observer(Fx, Fy, rho, gx, gy)
         return L, eflux
 
     def step(self, dt=None, t_max=None):

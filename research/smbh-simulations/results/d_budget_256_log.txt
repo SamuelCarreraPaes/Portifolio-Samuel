@@ -1,0 +1,13 @@
+TESTES: identidade de fluxos artificiais e trajetória idêntica ao legado (15 passos).
+n=256 a=0.04 progresso 0% t=0.000 elapsed=0.0s
+n=256 a=0.04 progresso 10% t=1.902 elapsed=10.6s
+n=256 a=0.04 progresso 20% t=3.783 elapsed=21.4s
+n=256 a=0.04 progresso 30% t=5.665 elapsed=31.3s
+n=256 a=0.04 progresso 40% t=7.546 elapsed=43.2s
+n=256 a=0.04 progresso 50% t=9.428 elapsed=54.3s
+n=256 a=0.04 progresso 60% t=11.310 elapsed=67.3s
+n=256 a=0.04 progresso 70% t=13.195 elapsed=79.8s
+n=256 a=0.04 progresso 80% t=15.080 elapsed=91.6s
+n=256 a=0.04 progresso 90% t=16.965 elapsed=103.1s
+n=256 a=0.04 progresso 100% t=18.850 elapsed=114.8s
+{"n": 256, "a_m": 0.04, "complete": true, "end_periods": 2.5, "steps": 4294, "elapsed_seconds": 114.77772637599992, "window": 7.5398223686155035, "initial_mass": 0.3816951596685367, "initial_J": 0.07295897661980336, "delta_M": 0.015771826513815423, "delta_J": -0.0036420473717810042, "sink_M": 0.07699709691108342, "sink_J": 0.0038050731310636356, "face_M": -0.09276891160898615, "face_J": -0.014897542632059182, "ring_M": -0.07111067935556281, "ring_J": -0.011265170225016833, "discrete_torque": -0.0102161233918087, "gravity_torque": -0.0045183934809679424, "floor_M": 1.1815913103342713e-08, "exact_mass_closure_rel": -1.0757731586930497e-15, "exact_J_closure_rel": 1.2482765892314107e-15, "apparent_ring_J_residual": -0.00658375098476626, "ring_J_measurement_error": 0.0036323724070423495, "D_over_initial_J": -0.14002558513184687, "D_over_abs_gravity": 2.2610079079744456, "apparent_ring_over_abs_gravity": 1.4570999653965222, "sink_M_rate": 0.01021205714760386}

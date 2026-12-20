@@ -1,0 +1,6 @@
+TESTES: identidade de fluxos artificiais e trajetória idêntica ao legado (15 passos).
+n=512 a=0.04 progresso 0% t=0.000 elapsed=0.0s
+n=512 a=0.04 progresso 10% t=1.902 elapsed=63.1s
+n=512 a=0.04 progresso 20% t=3.783 elapsed=128.0s
+n=512 a=0.04 progresso 30% t=5.665 elapsed=188.8s
+STOP 512 a=0.04: tempo limite, t=7.1711, 2764 passos

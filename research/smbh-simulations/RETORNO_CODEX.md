@@ -147,3 +147,121 @@ O atraso extremo de 3 Gyr reduz substancialmente o viés, e conserva o efeito re
 ## Veredito e próxima etapa
 
 C2/C3 descartam, nos limites das parametrizações testadas, a recirculação simples e o atraso abrupto como soluções suficientes. A acumulação estelar prévia merece estudo com história de formação, acreção e potencial evolutivos, sem ajustar o atraso para obter o valor desejado. D e E permanecem pendentes; F continua bloqueado. Prioridade operacional seguinte: D (convergência da malha numérica 512²/768² conforme custo), enquanto C requer um modelo independente mais realista e H1 exige amostra maior. Nenhum novo resultado é observacional. A igualdade de parâmetros de entrada em C2 e C3 facilita controles, não torna o modelo cosmológico calibrado.
+
+# Continuação D — 20/12/2026
+
+Base: ef53baf490e1927127c411f0112300eb134783ae. Protocolos
+`03_bar_inflow/PROTOCOLO_D.md` e `03_bar_inflow/PROTOCOLO_POLAR.md`.
+As hipóteses e critérios dos subtestes foram registrados antes das
+respectivas execuções; os ajustes D2c e D2d são motivados por falhas
+observadas nos subtestes anteriores, não constituem uma avaliação cega.
+
+## D1 — orçamento finito-volume cartesiano
+
+Instrumentação opt-in no solver legado e balanço de cada estágio RK2
+em discrete_budget.py. Identidade algébrica com fluxos sintéticos e
+regressão de 15 passos com igualdade exata dos estados passaram.
+Amostragem em tempos exatos introduz pequena diferença de passos no
+experimento em relação ao callback legado; não se alterou a dinâmica
+do resolvedor. Janela tardia 1,5–2,5 períodos da barra (t=11,310–18,850).
+
+| Malha / amplitude | Torque discreto D | Torque gravitacional T | abs(D/T) | taxa de sink | fechamento relativo de J |
+|---|---:|---:|---:|---:|---:|
+| 128² / 0,04 | -0,0074804 | -0,0029203 | 2,5615 | 0,0143148 | -6,62e-16 |
+| 256² / 0,04 | -0,0102161 | -0,0045184 | 2,2610 | 0,0102121 | 1,25e-15 |
+| 128² / 0 | ver JSON | ~0 | indefinido | 0,0019863 | -3,95e-16 |
+
+Unidades de código. Normalizado pelo J inicial da janela, D/J é
+-11,66%, -14,00% e -2,99% respectivamente. A diferença entre o fluxo
+integrado estimado por anel e o fluxo exato de face é -0,0013023 em
+128² e +0,0036324 em 256²; o estimador pode subestimar ou superestimar
+a magnitude do erro. O fechamento de massa/J a ~1e-15 inclui D;
+não demonstra conservação física de J na malha cartesiana.
+A taxa de sink cai 28,66% (128 -> 256), além do limite de 10%;
+abs(D/T) permanece > 2, acima da meta 0,1. Sem barra o torque
+gravitacional líquido é praticamente zero; não dividir por ele.
+O sink positivo do controle e a perda de J não podem ser atribuídos
+ao torque da barra.
+
+512² iniciou, mas foi interrompido de forma controlada pelo limite de
+240 segundos (2764 passos, t=7,1711, 38,0% da evolução total, antes da
+janela de análise). Seu JSON tem complete=false; não fornece medida
+comparável. 384² e 768² não foram executados por custo. Não extrapolar
+o resultado para uma resolução não testada. O gate D1 não foi atingido
+nas malhas completas; a convergência fina permanece não verificada.
+
+## D2 — protótipo polar com J explicitamente conservado
+
+Solver polar_hydro.py e driver polar_experiment.py. Annulus, isotérmico,
+MC, SSP-RK2. D2a (HLL original) falha no critério Mach radial <0,1 em
+ambas as malhas. Em D2c, manter fluxo de massa e de momento normal HLL
+e usar massa vezes velocidade tangencial upwind para fluxo tangencial.
+No teste local de cisalhamento estacionário o fluxo espúrio HLL é -0,04
+e o novo é zero; o fluxo físico de estado uniforme também passa.
+Não chamar a variante de HLLC completo; choques e estados gerais
+precisam ser validados.
+
+| Método | Malha | Mach radial RMS | erro RMS v_phi relativo | erro RMS densidade |
+|---|---|---:|---:|---:|
+| HLL | 48x64 | 0,291929 | 0,006438 | 0,118937 |
+| HLL | 96x128 | 0,106562 | 0,003022 | 0,081835 |
+| HLL + contato | 48x64 | 1,70e-13 | 8,25e-15 | 7,37e-14 |
+| HLL + contato | 96x128 | 2,07e-13 | 7,43e-15 | 1,17e-13 |
+
+D2c passa o gate Kepler com tolerância de não aumento de 1e-12
+(ambos os erros perto de arredondamento). A configuração é densidade
+constante em equilíbrio analítico no potencial Kepler, não disco
+geral. O teste curto com barra/sem barra tem fechamento de massa/J
+<2e-15 nas quatro rodadas. O fluxo interno negativo revela alimentação
+não intencional pela fronteira interna: clamp da velocidade no ghost
+não garante fluxo numérico de saída. Por isso a implementação inicial
+de outflow é substituída apenas em D2d, preservando D2c como controle
+de fronteira; os resultados são separados.
+
+## D2d — condição de fronteira de diodo
+
+Se HLL prevê entrada no domínio em uma face radial externa (inclui
+o raio interno do anel), aplica-se fluxo refletor, que não transporta massa
+ou J. A condição é verificada em cada face e cada estágio. O teste Kepler
+é idêntico a D2c (paredes refletoras), e os quatro pilotos passam nos
+balanços independentes M/J, com resíduo máximo 1,76e-15. Todos os fluxos
+líquidos na fronteira interna passam de entrada não intencional para
+saída não negativa.
+
+| Malha | a_m | M pelo raio interno D2c | M pelo raio interno D2d | M_sink D2d |
+|---|---:|---:|---:|---:|
+| 64x96 | 0 | -1,1470e-5 | +1,5521e-8 | 1,91889e-4 |
+| 96x128 | 0 | -1,6623e-5 | +4,1196e-8 | 2,11591e-4 |
+| 64x96 | 0,04 | -1,1695e-5 | +2,2623e-8 | 1,99983e-4 |
+| 96x128 | 0,04 | -1,6958e-5 | +5,2098e-8 | 2,16564e-4 |
+
+M nas unidades integradas de código. O torque integrado nas rodadas
+com barra D2d é positivo (~1,54e-5 e 1,58e-5), e o fluxo pelo raio do
+diagnóstico (~0,3) é negativo (entrada). Isso ocorre na rampa inicial,
+não demonstra torque líquido negativo ou alimentação tardia. Os limites
+de integração são 0,285 e 0,30542, e a área efetiva do sink varia:
+não comparar diretamente as taxas como convergência física, nem
+equiparar ao domínio cartesiano. O diodo é uma simplificação, não
+uma condição física derivada para o buraco negro.
+
+## Veredito / próximas ações
+
+D parcialmente executado: diagnóstico cartesiano sólido, protótipo
+polar aprovado no teste de equilíbrio e contabilidade em pilotos
+curtos; convergência física e comportamento tardio não demonstrados.
+A próxima validação deve incluir:
+1. Testes de onda acústica, contato advectado e choque isotérmico
+   (solução Riemann de referência), positividade e sensibilidade CFL.
+2. Geometria comparável entre resoluções, por exemplo faces alinhadas
+   em r=0,06 e r=0,30 usando nr=98/196 com r=[0,04;2]. Sensibilidade
+   à fronteira interna, sink e tratamento do eixo; comparar o
+   controle sem barra antes de interpretar o sinal líquido.
+3. Rodada polar completa com janela 1,5–2,5 e controle pareado, em
+   malhas progressivas; exigir fluxos e taxa de sink convergentes.
+   Reexecutar 512² no cartesiano sem limite de tempo para confirmar
+   tendência, se custo permitir. Não ajustar critérios a posteriori.
+4. Tarefa E (solver cilindrico r-z e Sedov esférico), pendente.
+C permanece com viés de bojo; B inconclusiva; F bloqueada. Não promover
+o solver nem editar/publicar manuscritos como se as hipóteses estivessem
+validadas. A regressão desta etapa é restrita aos fluxos e 15 passos,
+não uma reexecução completa da antiga suíte hidrodinâmica.
