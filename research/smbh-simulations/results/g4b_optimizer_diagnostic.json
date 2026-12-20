@@ -1,0 +1,11 @@
+{
+  "case": "cubic shadow only",
+  "optimizer_success": false,
+  "best_weighted_norm": 7.83122344477015e-09,
+  "multistart_norms": [
+    5.814516929267434e-07,
+    0.00015055565607550176,
+    7.83122344477015e-09
+  ],
+  "note": "first run hit evaluation cap in underdetermined fit; extend iterations without changing residual or tolerances."
+}

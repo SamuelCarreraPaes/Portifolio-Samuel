@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "smbh-simulations/07_relativistic_geometry/rotating_identifiability.py", line 166, in <module>
+    Path(a.output).write_text(json.dumps(run(),indent=2,allow_nan=False)+'\n')
+                                         ^^^^^
+  File "smbh-simulations/07_relativistic_geometry/rotating_identifiability.py", line 144, in run
+    ctrl=controls();x=np.array([0,.6,np.pi/3,0,0]);J=jac(x,5e-5);J0=jac(x,1e-4)
+         ^^^^^^^^^^
+  File "smbh-simulations/07_relativistic_geometry/rotating_identifiability.py", line 99, in controls
+    aa=geometry(.001,.2,.2,np.pi/3,128);ref=shape(.2,.2)
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "smbh-simulations/07_relativistic_geometry/rotating_identifiability.py", line 32, in geometry
+    assert len(ix)==2,(a,p,q,h,rs[ix])
+           ^^^^^^^^^^
+AssertionError: (0.001, 0.2, 0.2, 1.8311298432647702, array([], dtype=float64))
