@@ -1,0 +1,1751 @@
+{
+  "units": "G=c=M=E=1",
+  "checks_pass": true,
+  "cases": [
+    {
+      "spin": 0.0,
+      "critical_r": 3.0,
+      "horizon_r": 2.0,
+      "xi": 3.0,
+      "eta": 18.0,
+      "band_half_width": 0.2,
+      "kappa_mino": 5.196152422706632,
+      "critical_residual": [
+        0.0,
+        0.0
+      ],
+      "branches": {
+        "scatter": {
+          "slope_fit": 0.1924627843422315,
+          "slope_predicted": 0.19245008972987526,
+          "slope_relative_error": 6.596314075024701e-05,
+          "rows": [
+            {
+              "epsilon": 0.001,
+              "quad_dwell": 0.8202294749983394,
+              "quad_error_est": 9.106376486193607e-15,
+              "quad_turn": 3.045614510145549,
+              "quad_relative_disagreement": 6.820722875389151e-10,
+              "refinement_relative_disagreement": 1.0758214319395165e-08,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 0.8202294744388836,
+                "radial_turn": 3.045614510208137,
+                "r_final": 12.000000000000007,
+                "mu_final": -0.3421858585187351,
+                "affine_total": 36.07666422736232,
+                "bl_t_total": 69.28696511135139,
+                "bl_phi_total": 9.685086175497439,
+                "constraint_radial_scaled": 7.424090046163343e-14,
+                "constraint_polar_scaled": 7.887032253969366e-16
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 0.8202294656146791,
+                "radial_turn": 3.0456145111953257,
+                "r_final": 11.999999999999995,
+                "mu_final": -0.34218582520894053,
+                "affine_total": 36.0766641493436,
+                "bl_t_total": 69.28696487831697,
+                "bl_phi_total": 9.68508614613112,
+                "constraint_radial_scaled": 1.4793916128841514e-13,
+                "constraint_polar_scaled": 3.3519887079369805e-15
+              }
+            },
+            {
+              "epsilon": 0.0001,
+              "quad_dwell": 1.2691218162271756,
+              "quad_error_est": 1.4090082614357518e-14,
+              "quad_turn": 3.0142311626465648,
+              "quad_relative_disagreement": 4.9298451987311864e-09,
+              "refinement_relative_disagreement": 6.819777276234618e-08,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 1.2691218099706014,
+                "radial_turn": 3.01423116287463,
+                "r_final": 12.000000000000004,
+                "mu_final": -0.32360544133108776,
+                "affine_total": 40.06162106616335,
+                "bl_t_total": 81.24857441862318,
+                "bl_phi_total": 12.32212519286757,
+                "constraint_radial_scaled": 3.264573183536096e-14,
+                "constraint_polar_scaled": 2.565592208801704e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 1.2691217234193206,
+                "radial_turn": 3.014231166029599,
+                "r_final": 11.999999999999968,
+                "mu_final": -0.32360577780906946,
+                "affine_total": 40.06162028845983,
+                "bl_t_total": 81.248572086898,
+                "bl_phi_total": 12.322124903421864,
+                "constraint_radial_scaled": 3.615982653611001e-12,
+                "constraint_polar_scaled": 2.2695623385553536e-15
+              }
+            },
+            {
+              "epsilon": 9.999999999999999e-06,
+              "quad_dwell": 1.7128281794154774,
+              "quad_error_est": 1.2660323401471663e-10,
+              "quad_turn": 3.004481029245433,
+              "quad_relative_disagreement": 3.356145261701471e-08,
+              "refinement_relative_disagreement": 5.073178100944986e-07,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 1.7128281219304755,
+                "radial_turn": 3.004481029911918,
+                "r_final": 11.999999999999972,
+                "mu_final": 0.7739713149489035,
+                "affine_total": 44.049378162033705,
+                "bl_t_total": 93.21275901475433,
+                "bl_phi_total": 14.664253333807155,
+                "constraint_radial_scaled": 1.4680019482687228e-13,
+                "constraint_polar_scaled": 1.6529821957310535e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 1.7128272529822637,
+                "radial_turn": 3.00448103998657,
+                "r_final": 12.000000000000005,
+                "mu_final": 0.7739724889834353,
+                "affine_total": 44.04937034270397,
+                "bl_t_total": 93.21273555850499,
+                "bl_phi_total": 14.664246833716126,
+                "constraint_radial_scaled": 1.0446518113459013e-12,
+                "constraint_polar_scaled": 2.171081092900488e-15
+              }
+            },
+            {
+              "epsilon": 1e-06,
+              "quad_dwell": 2.1560190976943012,
+              "quad_error_est": 8.963455767049673e-13,
+              "quad_turn": 3.001415102590784,
+              "quad_relative_disagreement": 2.8487373548991e-07,
+              "refinement_relative_disagreement": 3.981508744477225e-06,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 2.156018483501087,
+                "radial_turn": 3.001415104846024,
+                "r_final": 11.999999999999988,
+                "mu_final": -0.7106497579674381,
+                "affine_total": 48.03751253945781,
+                "bl_t_total": 105.17727740887088,
+                "bl_phi_total": 16.503509724420894,
+                "constraint_radial_scaled": 5.5517859019893854e-14,
+                "constraint_polar_scaled": 2.7632189869591804e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 2.156009899294642,
+                "radial_turn": 3.001415136366525,
+                "r_final": 12.000000000000016,
+                "mu_final": -0.7106318242555988,
+                "affine_total": 48.0374352827281,
+                "bl_t_total": 105.17704564075983,
+                "bl_phi_total": 16.50345769887768,
+                "constraint_radial_scaled": 1.4755378541944634e-13,
+                "constraint_polar_scaled": 4.7369468347871665e-15
+              }
+            },
+            {
+              "epsilon": 1e-07,
+              "quad_dwell": 2.599157721368887,
+              "quad_error_est": 3.733903955204578e-12,
+              "quad_turn": 3.000447302488804,
+              "quad_relative_disagreement": 2.201895353604044e-06,
+              "refinement_relative_disagreement": 3.333202754729481e-05,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 2.599151998295577,
+                "radial_turn": 3.000447309137132,
+                "r_final": 11.999999999999957,
+                "mu_final": 0.1757179616384528,
+                "affine_total": 52.02565430114506,
+                "bl_t_total": 117.14171661306638,
+                "bl_phi_total": 18.97610864892034,
+                "constraint_radial_scaled": 3.347705733726624e-14,
+                "constraint_polar_scaled": 2.9605944362743072e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 2.59906536328957,
+                "radial_turn": 3.0004474097905858,
+                "r_final": 11.999999999999945,
+                "mu_final": 0.17535899608476369,
+                "affine_total": 52.02487458716871,
+                "bl_t_total": 117.1393774735965,
+                "bl_phi_total": 18.97584048116029,
+                "constraint_radial_scaled": 8.096873370889115e-13,
+                "constraint_polar_scaled": 7.302799609476624e-15
+              }
+            }
+          ]
+        },
+        "capture": {
+          "slope_fit": 0.1924400966882036,
+          "slope_predicted": 0.19245008972987526,
+          "slope_relative_error": 5.192536769227374e-05,
+          "rows": [
+            {
+              "epsilon": 0.001,
+              "quad_dwell": 0.8486475255798248,
+              "quad_error_est": 1.2776328037248492e-11,
+              "quad_turn": null,
+              "quad_relative_disagreement": 6.797968854499459e-10,
+              "refinement_relative_disagreement": 9.956263591348602e-09,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 0.8486475261567327,
+                "radial_turn": null,
+                "r_final": 2.08,
+                "mu_final": 0.4251807868522988,
+                "affine_total": 23.77682246204888,
+                "bl_t_total": 58.23588953064026,
+                "bl_phi_total": 9.086000402649372,
+                "constraint_radial_scaled": 9.466845697000768e-15,
+                "constraint_polar_scaled": 3.0623435669785213e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 0.8486475346060911,
+                "radial_turn": null,
+                "r_final": 2.0800000000000014,
+                "mu_final": 0.4251807555084957,
+                "affine_total": 23.776822539809306,
+                "bl_t_total": 58.23588976493999,
+                "bl_phi_total": 9.08600043435714,
+                "constraint_radial_scaled": 1.480425277308255e-13,
+                "constraint_polar_scaled": 1.4941273048564559e-15
+              }
+            },
+            {
+              "epsilon": 0.0001,
+              "quad_dwell": 1.287390921865856,
+              "quad_error_est": 9.308192452144918e-13,
+              "quad_turn": null,
+              "quad_relative_disagreement": 5.0364383774592625e-09,
+              "refinement_relative_disagreement": 6.654493178714915e-08,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 1.287390928349721,
+                "radial_turn": null,
+                "r_final": 2.0800000000000005,
+                "mu_final": -0.8025660766861046,
+                "affine_total": 27.768979461644935,
+                "bl_t_total": 70.20372348173306,
+                "bl_phi_total": 11.308848471441195,
+                "constraint_radial_scaled": 1.0443582196748563e-14,
+                "constraint_polar_scaled": 1.28305268928022e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 1.2873910140190623,
+                "radial_turn": null,
+                "r_final": 2.08,
+                "mu_final": -0.8025660097005911,
+                "affine_total": 27.768980234375356,
+                "bl_t_total": 70.2037258015192,
+                "bl_phi_total": 11.308849195410195,
+                "constraint_radial_scaled": 1.4812700049661137e-13,
+                "constraint_polar_scaled": 5.459142451985551e-15
+              }
+            },
+            {
+              "epsilon": 9.999999999999999e-06,
+              "quad_dwell": 1.7300671642040106,
+              "quad_error_est": 1.9221629105959086e-14,
+              "quad_turn": null,
+              "quad_relative_disagreement": 3.388291158756829e-08,
+              "refinement_relative_disagreement": 5.005373535649227e-07,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 1.7300672228237233,
+                "radial_turn": null,
+                "r_final": 2.080000000000001,
+                "mu_final": 0.6480179434675882,
+                "affine_total": 31.75768349103564,
+                "bl_t_total": 82.16873271859077,
+                "bl_phi_total": 13.211916838164163,
+                "constraint_radial_scaled": 9.428406371769961e-15,
+                "constraint_polar_scaled": 1.776374603146282e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 1.7300680887869926,
+                "radial_turn": null,
+                "r_final": 2.079999999999998,
+                "mu_final": 0.6480201791228197,
+                "affine_total": 31.75769128637294,
+                "bl_t_total": 82.16875610618801,
+                "bl_phi_total": 13.211921317857069,
+                "constraint_radial_scaled": 1.4831238244976915e-13,
+                "constraint_polar_scaled": 1.381624691335997e-15
+              }
+            },
+            {
+              "epsilon": 1e-06,
+              "quad_dwell": 2.173153183668379,
+              "quad_error_est": 7.98076467047048e-12,
+              "quad_turn": null,
+              "quad_relative_disagreement": 2.711094366780742e-07,
+              "refinement_relative_disagreement": 3.991263574310011e-06,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 2.173153772830714,
+                "radial_turn": null,
+                "r_final": 2.0800000000000005,
+                "mu_final": -0.06346483628006122,
+                "affine_total": 35.74594485380552,
+                "bl_t_total": 94.13338259449155,
+                "bl_phi_total": 15.75294552476015,
+                "constraint_radial_scaled": 9.467404098696942e-15,
+                "constraint_polar_scaled": 3.582062999665442e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 2.1731624464602093,
+                "radial_turn": null,
+                "r_final": 2.0800000000000005,
+                "mu_final": -0.06350152487815029,
+                "affine_total": 35.74602291808189,
+                "bl_t_total": 94.13361678914772,
+                "bl_phi_total": 15.752971651595336,
+                "constraint_radial_scaled": 1.4858203772946393e-13,
+                "constraint_polar_scaled": 2.1711049748163922e-15
+              }
+            },
+            {
+              "epsilon": 1e-07,
+              "quad_dwell": 2.616281125766137,
+              "quad_error_est": 7.839320990448401e-13,
+              "quad_turn": null,
+              "quad_relative_disagreement": 2.099512439457385e-06,
+              "refinement_relative_disagreement": 3.325266431186691e-05,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 2.6162866186809057,
+                "radial_turn": null,
+                "r_final": 2.08,
+                "mu_final": -0.5631963232773486,
+                "affine_total": 39.73419070916872,
+                "bl_t_total": 106.09810434645371,
+                "bl_phi_total": 18.34668598040819,
+                "constraint_radial_scaled": 8.837111190705405e-15,
+                "constraint_polar_scaled": 1.7763570170359523e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 2.6163736171815803,
+                "radial_turn": null,
+                "r_final": 2.0800000000000005,
+                "mu_final": -0.5629290243376167,
+                "affine_total": 39.734973697230124,
+                "bl_t_total": 106.10045331333825,
+                "bl_phi_total": 18.347068134567294,
+                "constraint_radial_scaled": 1.4830508227938504e-13,
+                "constraint_polar_scaled": 3.4540275331254625e-15
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spin": 0.5,
+      "critical_r": 3.0,
+      "horizon_r": 1.8660254037844386,
+      "xi": -1.0,
+      "eta": 27.0,
+      "band_half_width": 0.2,
+      "kappa_mino": 5.123475382979799,
+      "critical_residual": [
+        0.0,
+        0.0
+      ],
+      "branches": {
+        "scatter": {
+          "slope_fit": 0.19520164779514754,
+          "slope_predicted": 0.19518001458970666,
+          "slope_relative_error": 0.00011083719553139915,
+          "rows": [
+            {
+              "epsilon": 0.001,
+              "quad_dwell": 0.7271309830746047,
+              "quad_error_est": 8.072775593277511e-15,
+              "quad_turn": 3.0591165275730265,
+              "quad_relative_disagreement": 5.299434224781407e-10,
+              "refinement_relative_disagreement": 7.591146933272341e-09,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 0.7271309826892663,
+                "radial_turn": 3.0591165276269137,
+                "r_final": 11.999999999999998,
+                "mu_final": -0.20656860876577396,
+                "affine_total": 35.67116236751536,
+                "bl_t_total": 67.70282430118742,
+                "bl_phi_total": -8.24717051756785,
+                "constraint_radial_scaled": 1.1791289827844757e-13,
+                "constraint_polar_scaled": 1.3637993272488694e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 0.7271309771695083,
+                "radial_turn": 3.0591165283988233,
+                "r_final": 11.99999999999999,
+                "mu_final": -0.2065685816859742,
+                "affine_total": 35.67116231928682,
+                "bl_t_total": 67.70282415749487,
+                "bl_phi_total": -8.247170517263088,
+                "constraint_radial_scaled": 1.4776775281905397e-13,
+                "constraint_polar_scaled": 7.887032253969366e-16
+              }
+            },
+            {
+              "epsilon": 0.0001,
+              "quad_dwell": 1.1860127555256104,
+              "quad_error_est": 2.3967679425751383e-11,
+              "quad_turn": 3.0184129853459445,
+              "quad_relative_disagreement": 3.0654820903919244e-09,
+              "refinement_relative_disagreement": 4.50748538494139e-08,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 1.1860127518899095,
+                "radial_turn": 3.0184129855143493,
+                "r_final": 11.999999999999972,
+                "mu_final": -0.5107066954933758,
+                "affine_total": 39.780423111751325,
+                "bl_t_total": 79.90157780334795,
+                "bl_phi_total": -10.787341921529176,
+                "constraint_radial_scaled": 3.255102521675453e-14,
+                "constraint_polar_scaled": 3.725042533933243e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 1.1860126984305581,
+                "radial_turn": 3.0184129879905814,
+                "r_final": 12.000000000000005,
+                "mu_final": -0.510706932264289,
+                "affine_total": 39.780422628453486,
+                "bl_t_total": 79.90157636160531,
+                "bl_phi_total": -10.787341902631736,
+                "constraint_radial_scaled": 1.4685128984505786e-13,
+                "constraint_polar_scaled": 2.573815260752991e-15
+              }
+            },
+            {
+              "epsilon": 9.999999999999999e-06,
+              "quad_dwell": 1.636358409200526,
+              "quad_error_est": 3.1729057756006446e-12,
+              "quad_turn": 3.0057946815867687,
+              "quad_relative_disagreement": 2.1995564591925643e-08,
+              "refinement_relative_disagreement": 3.281070051208701e-07,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 1.636358373207899,
+                "radial_turn": 3.005794682118321,
+                "r_final": 11.999999999999977,
+                "mu_final": 0.947952874033172,
+                "affine_total": 43.874343286439185,
+                "bl_t_total": 92.0850377898699,
+                "bl_phi_total": -12.988618337363711,
+                "constraint_radial_scaled": 2.7125399728471825e-14,
+                "constraint_polar_scaled": 2.3684521013459873e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 1.636357836307254,
+                "radial_turn": 3.005794690047475,
+                "r_final": 12.000000000000025,
+                "mu_final": 0.9479536063351304,
+                "affine_total": 43.87433833500051,
+                "bl_t_total": 92.08502317824673,
+                "bl_phi_total": -12.988613580033846,
+                "constraint_radial_scaled": 1.4769975768016335e-13,
+                "constraint_polar_scaled": 3.0263554628309837e-15
+              }
+            },
+            {
+              "epsilon": 1e-06,
+              "quad_dwell": 2.085870759143862,
+              "quad_error_est": 3.249000434084591e-12,
+              "quad_turn": 3.001829641461931,
+              "quad_relative_disagreement": 1.7074216873691483e-07,
+              "refinement_relative_disagreement": 2.575510489100097e-06,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 2.085870402997765,
+                "radial_turn": 3.0018296431285956,
+                "r_final": 12.000000000000018,
+                "mu_final": -0.8639628279062387,
+                "affine_total": 47.95791732643977,
+                "bl_t_total": 104.25814229095711,
+                "bl_phi_total": -13.483154105751192,
+                "constraint_radial_scaled": 3.2967738263488896e-14,
+                "constraint_polar_scaled": 4.079037552177838e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 2.085865030816663,
+                "radial_turn": 3.001829668269093,
+                "r_final": 11.999999999999975,
+                "mu_final": -0.8639495084158934,
+                "affine_total": 47.957867975543735,
+                "bl_t_total": 104.25799624503087,
+                "bl_phi_total": -13.483138292926318,
+                "constraint_radial_scaled": 2.096163915158288e-12,
+                "constraint_polar_scaled": 1.1842367086967916e-15
+              }
+            },
+            {
+              "epsilon": 1e-07,
+              "quad_dwell": 2.5352988601580986,
+              "quad_error_est": 4.737469500997325e-13,
+              "quad_turn": 3.000578303779451,
+              "quad_relative_disagreement": 1.4508223445952595e-06,
+              "refinement_relative_disagreement": 2.1119354616017105e-05,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 2.535295181889862,
+                "radial_turn": 3.0005783092260225,
+                "r_final": 11.999999999999977,
+                "mu_final": 0.3058345918279921,
+                "affine_total": 52.05954788140759,
+                "bl_t_total": 116.44924796059456,
+                "bl_phi_total": -15.903953497662412,
+                "constraint_radial_scaled": 1.1997750838281254e-13,
+                "constraint_polar_scaled": 4.2106231982567925e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 2.5352416380918594,
+                "radial_turn": 3.000578388516458,
+                "r_final": 12.000000000000009,
+                "mu_final": 0.30557008161321264,
+                "affine_total": 52.05906473736677,
+                "bl_t_total": 116.44780103260636,
+                "bl_phi_total": -15.903947977775907,
+                "constraint_radial_scaled": 3.706992024224431e-12,
+                "constraint_polar_scaled": 2.631639498910495e-15
+              }
+            }
+          ]
+        },
+        "capture": {
+          "slope_fit": 0.19516219895106734,
+          "slope_predicted": 0.19518001458970666,
+          "slope_relative_error": 9.127798600050419e-05,
+          "rows": [
+            {
+              "epsilon": 0.001,
+              "quad_dwell": 0.7635988599473766,
+              "quad_error_est": 6.384776742345847e-13,
+              "quad_turn": null,
+              "quad_relative_disagreement": 4.773121897727606e-10,
+              "refinement_relative_disagreement": 6.717771006137241e-09,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 0.7635988603118518,
+                "radial_turn": null,
+                "r_final": 1.9460254037844384,
+                "mu_final": 0.5494491112883974,
+                "affine_total": 23.45649770765148,
+                "bl_t_total": 57.6941437422026,
+                "bl_phi_total": -7.264841396614312,
+                "constraint_radial_scaled": 9.761840775260908e-15,
+                "constraint_polar_scaled": 3.3586993960409588e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 0.7635988654415341,
+                "radial_turn": null,
+                "r_final": 1.9460254037844393,
+                "mu_final": 0.5494490882548194,
+                "affine_total": 23.45649775597511,
+                "bl_t_total": 57.69414388734481,
+                "bl_phi_total": -7.26484139883184,
+                "constraint_radial_scaled": 1.470754673277476e-13,
+                "constraint_polar_scaled": 2.1283853747813166e-15
+              }
+            },
+            {
+              "epsilon": 0.0001,
+              "quad_dwell": 1.2057549867718924,
+              "quad_error_est": 1.1617956392349829e-10,
+              "quad_turn": null,
+              "quad_relative_disagreement": 3.009462679059993e-09,
+              "refinement_relative_disagreement": 4.450590540550081e-08,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 1.205754990400567,
+                "radial_turn": null,
+                "r_final": 1.9460254037844382,
+                "mu_final": -0.95863963332283,
+                "affine_total": 27.555158381751376,
+                "bl_t_total": 69.8816680838856,
+                "bl_phi_total": -9.383681768957699,
+                "constraint_radial_scaled": 9.421971088987646e-15,
+                "constraint_polar_scaled": 1.9739272142772616e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 1.2057550440637845,
+                "radial_turn": null,
+                "r_final": 1.9460254037844378,
+                "mu_final": -0.9586395721932848,
+                "affine_total": 27.555158878914156,
+                "bl_t_total": 69.88166955209462,
+                "bl_phi_total": -9.383682380158149,
+                "constraint_radial_scaled": 1.483112795137306e-13,
+                "constraint_polar_scaled": 1.6120405583264304e-15
+              }
+            },
+            {
+              "epsilon": 9.999999999999999e-06,
+              "quad_dwell": 1.6544118723348644,
+              "quad_error_est": 1.9558371821107457e-12,
+              "quad_turn": null,
+              "quad_relative_disagreement": 2.260760068040213e-08,
+              "refinement_relative_disagreement": 3.2450414066964584e-07,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 1.6544119097371472,
+                "radial_turn": null,
+                "r_final": 1.946025403784438,
+                "mu_final": 0.8419716191525092,
+                "affine_total": 31.639916373060853,
+                "bl_t_total": 82.05588430911773,
+                "bl_phi_total": -9.941352386145164,
+                "constraint_radial_scaled": 9.656867158852259e-15,
+                "constraint_polar_scaled": 2.3684994708617093e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 1.6544124466006624,
+                "radial_turn": null,
+                "r_final": 1.9460254037844393,
+                "mu_final": 0.8419730605035937,
+                "affine_total": 31.639921301774745,
+                "bl_t_total": 82.05589890653546,
+                "bl_phi_total": -9.941353694050331,
+                "constraint_radial_scaled": 1.4814586215335807e-13,
+                "constraint_polar_scaled": 1.40629656082414e-15
+              }
+            },
+            {
+              "epsilon": 1e-06,
+              "quad_dwell": 2.1037527022135913,
+              "quad_error_est": 5.413174627787402e-13,
+              "quad_turn": null,
+              "quad_relative_disagreement": 1.7070479985115128e-07,
+              "refinement_relative_disagreement": 2.5478251464150503e-06,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 2.103753061334275,
+                "radial_turn": null,
+                "r_final": 1.9460254037844387,
+                "mu_final": -0.2635060712424897,
+                "affine_total": 35.74305350493122,
+                "bl_t_total": 94.24855319236394,
+                "bl_phi_total": -12.384224414715048,
+                "constraint_radial_scaled": 9.301515252731715e-15,
+                "constraint_polar_scaled": 1.907940735444708e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 2.1037584213292266,
+                "radial_turn": null,
+                "r_final": 1.9460254037844373,
+                "mu_final": -0.26353291078377666,
+                "affine_total": 35.74310183962981,
+                "bl_t_total": 94.24869801228624,
+                "bl_phi_total": -12.384224814539486,
+                "constraint_radial_scaled": 1.475070999280034e-13,
+                "constraint_polar_scaled": 2.105313914973471e-15
+              }
+            },
+            {
+              "epsilon": 1e-07,
+              "quad_dwell": 2.5531633794712723,
+              "quad_error_est": 2.937345945175087e-14,
+              "quad_turn": null,
+              "quad_relative_disagreement": 1.4375528167853702e-06,
+              "refinement_relative_disagreement": 2.103904617190011e-05,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 2.55316704977848,
+                "radial_turn": null,
+                "r_final": 1.946025403784439,
+                "mu_final": -0.4584650875282894,
+                "affine_total": 39.857268304234566,
+                "bl_t_total": 106.45236128088294,
+                "bl_phi_total": -14.927023568490728,
+                "constraint_radial_scaled": 9.472680370200325e-15,
+                "constraint_polar_scaled": 2.105312020190758e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 2.553220765977925,
+                "radial_turn": null,
+                "r_final": 1.9460254037844367,
+                "mu_final": -0.45821799587963663,
+                "affine_total": 39.85775457280207,
+                "bl_t_total": 106.45381444638699,
+                "bl_phi_total": -14.927037853980845,
+                "constraint_radial_scaled": 1.4797008132228942e-13,
+                "constraint_polar_scaled": 1.7105660164049909e-15
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spin": 0.9,
+      "critical_r": 1.9,
+      "horizon_r": 1.4358898943540672,
+      "xi": 2.0024691358024693,
+      "eta": 9.837401310775794,
+      "band_half_width": 0.11602752641148317,
+      "kappa_mino": 2.9364461597963465,
+      "critical_residual": [
+        -8.881784197001252e-16,
+        3.552713678800501e-15
+      ],
+      "branches": {
+        "scatter": {
+          "slope_fit": 0.3405541756042121,
+          "slope_predicted": 0.34054770480428415,
+          "slope_relative_error": 1.9001155599163155e-05,
+          "rows": [
+            {
+              "epsilon": 0.001,
+              "quad_dwell": 1.428607938255566,
+              "quad_error_est": 1.5860734262136035e-14,
+              "quad_turn": 1.9273177059919826,
+              "quad_relative_disagreement": 7.780166844106873e-09,
+              "refinement_relative_disagreement": 1.1282869583073563e-07,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 1.428607927140758,
+                "radial_turn": 1.927317706408627,
+                "r_final": 12.000000000000025,
+                "mu_final": 0.1396638010311864,
+                "affine_total": 34.812267498083884,
+                "bl_t_total": 85.09776529373926,
+                "bl_phi_total": 19.32845199373345,
+                "constraint_radial_scaled": 2.498943510107941e-13,
+                "constraint_polar_scaled": 2.222477997416805e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 1.4286077659527887,
+                "radial_turn": 1.9273177124508378,
+                "r_final": 11.999999999999986,
+                "mu_final": 0.13966331237219523,
+                "affine_total": 34.81226692406069,
+                "bl_t_total": 85.09776220400163,
+                "bl_phi_total": 19.328451219437788,
+                "constraint_radial_scaled": 3.0013967368166205e-13,
+                "constraint_polar_scaled": 1.0823481940495284e-15
+              }
+            },
+            {
+              "epsilon": 0.0001,
+              "quad_dwell": 2.2244402709568654,
+              "quad_error_est": 2.4696248057235814e-14,
+              "quad_turn": 1.908482072482967,
+              "quad_relative_disagreement": 4.497646366452557e-08,
+              "refinement_relative_disagreement": 7.252148964687066e-07,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 2.2244401709094084,
+                "radial_turn": 1.9084820737073653,
+                "r_final": 11.999999999999975,
+                "mu_final": 0.042345615223857797,
+                "affine_total": 37.8851123732323,
+                "bl_t_total": 100.75295581186683,
+                "bl_phi_total": 24.67385173667101,
+                "constraint_radial_scaled": 6.147095124199282e-14,
+                "constraint_polar_scaled": 2.979136077562083e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 2.22443855771226,
+                "radial_turn": 1.9084820934499818,
+                "r_final": 11.999999999999954,
+                "mu_final": 0.04235065887012929,
+                "affine_total": 37.88510655662737,
+                "bl_t_total": 100.75292418847405,
+                "bl_phi_total": 24.67384384639333,
+                "constraint_radial_scaled": 5.159373028391409e-13,
+                "constraint_polar_scaled": 3.0694129283972975e-15
+              }
+            },
+            {
+              "epsilon": 9.999999999999999e-06,
+              "quad_dwell": 3.009746967103653,
+              "quad_error_est": 1.5342509484010322e-10,
+              "quad_turn": 1.902666743275498,
+              "quad_relative_disagreement": 3.4875408483348025e-07,
+              "refinement_relative_disagreement": 5.327143792754896e-06,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 3.0097459174421037,
+                "radial_turn": 1.9026667473641068,
+                "r_final": 11.999999999999957,
+                "mu_final": -0.2222069733539238,
+                "affine_total": 40.959585014083316,
+                "bl_t_total": 116.40870524252253,
+                "bl_phi_total": 30.01828047132508,
+                "constraint_radial_scaled": 1.6595160852945383e-13,
+                "constraint_polar_scaled": 1.4445596107286631e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 3.0097298840928217,
+                "radial_turn": 1.9026668098174864,
+                "r_final": 12.000000000000018,
+                "mu_final": -0.2222555729432822,
+                "affine_total": 40.95952650118249,
+                "bl_t_total": 116.40838956609167,
+                "bl_phi_total": 30.018200227063144,
+                "constraint_radial_scaled": 1.7546718241302344e-13,
+                "constraint_polar_scaled": 4.153108880844907e-15
+              }
+            },
+            {
+              "epsilon": 1e-06,
+              "quad_dwell": 3.794005799807127,
+              "quad_error_est": 3.945850379167694e-12,
+              "quad_turn": 1.9008417501391845,
+              "quad_relative_disagreement": 2.618717428015671e-06,
+              "refinement_relative_disagreement": 4.232829889128098e-05,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 3.793995864378017,
+                "radial_turn": 1.9008417623985547,
+                "r_final": 11.999999999999995,
+                "mu_final": 0.39222766277095694,
+                "affine_total": 44.03070862385139,
+                "bl_t_total": 132.06080554137208,
+                "bl_phi_total": 35.35247367556836,
+                "constraint_radial_scaled": 1.176124273921444e-13,
+                "constraint_polar_scaled": 3.340574164676867e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 3.7938352709870773,
+                "radial_turn": 1.900841960580241,
+                "r_final": 12.000000000000021,
+                "mu_final": 0.39267646002358997,
+                "affine_total": 44.030108855503876,
+                "bl_t_total": 132.05762923129973,
+                "bl_phi_total": 35.351627854309505,
+                "constraint_radial_scaled": 1.598347892585749e-13,
+                "constraint_polar_scaled": 2.5280020705662776e-15
+              }
+            },
+            {
+              "epsilon": 1e-07,
+              "quad_dwell": 4.578157977565008,
+              "quad_error_est": 5.807678643374587e-12,
+              "quad_turn": 1.9002660300876149,
+              "quad_relative_disagreement": 2.2306769912994184e-05,
+              "refinement_relative_disagreement": 0.0003472243729907287,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 4.578055853648377,
+                "radial_turn": 1.9002660699592202,
+                "r_final": 12.000000000000036,
+                "mu_final": -0.5448753675557927,
+                "affine_total": 47.095638797107064,
+                "bl_t_total": 147.70535186371055,
+                "bl_phi_total": 40.66507109199608,
+                "constraint_radial_scaled": 4.929064237883359e-14,
+                "constraint_polar_scaled": 4.5820078767043435e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 4.576466241075077,
+                "radial_turn": 1.9002666913529689,
+                "r_final": 11.999999999999856,
+                "mu_final": -0.5487256727782881,
+                "affine_total": 47.089515323932936,
+                "bl_t_total": 147.67372403638097,
+                "bl_phi_total": 40.655920405873296,
+                "constraint_radial_scaled": 1.3911760455184306e-12,
+                "constraint_polar_scaled": 3.792006518651871e-15
+              }
+            }
+          ]
+        },
+        "capture": {
+          "slope_fit": 0.34054816229621465,
+          "slope_predicted": 0.34054770480428415,
+          "slope_relative_error": 1.3434004224599505e-06,
+          "rows": [
+            {
+              "epsilon": 0.001,
+              "quad_dwell": 1.485724690318214,
+              "quad_error_est": 1.0462810950713305e-11,
+              "quad_turn": null,
+              "quad_relative_disagreement": 6.575512800921501e-09,
+              "refinement_relative_disagreement": 1.0481281220720007e-07,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 1.4857247000876157,
+                "radial_turn": null,
+                "r_final": 1.515889894354067,
+                "mu_final": -0.8437752891902397,
+                "affine_total": 21.60056255003661,
+                "bl_t_total": 71.0886522325964,
+                "bl_phi_total": 19.3639525995216,
+                "constraint_radial_scaled": 9.384145486423474e-15,
+                "constraint_polar_scaled": 2.1690301146017574e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 1.4857248558105995,
+                "radial_turn": null,
+                "r_final": 1.5158898943540675,
+                "mu_final": -0.8437753493532776,
+                "affine_total": 21.60056321716766,
+                "bl_t_total": 71.08865548197704,
+                "bl_phi_total": 19.363954179314852,
+                "constraint_radial_scaled": 1.586295239401793e-13,
+                "constraint_polar_scaled": 1.8075250955014648e-15
+              }
+            },
+            {
+              "epsilon": 0.0001,
+              "quad_dwell": 2.26158167538574,
+              "quad_error_est": 1.0875052143005704e-12,
+              "quad_turn": null,
+              "quad_relative_disagreement": 4.0216825869521244e-08,
+              "refinement_relative_disagreement": 7.105314911992622e-07,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 2.2615817663393765,
+                "radial_turn": null,
+                "r_final": 1.5158898943540675,
+                "mu_final": 0.8021960794799282,
+                "affine_total": 24.647463743844114,
+                "bl_t_total": 86.7129928927701,
+                "bl_phi_total": 24.459115801327123,
+                "constraint_radial_scaled": 8.58774669992157e-15,
+                "constraint_polar_scaled": 3.2506166883995737e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 2.2615833732644415,
+                "radial_turn": null,
+                "r_final": 1.5158898943540673,
+                "mu_final": 0.8021977782313198,
+                "affine_total": 24.64747039760637,
+                "bl_t_total": 86.71302542286548,
+                "bl_phi_total": 24.45912953247051,
+                "constraint_radial_scaled": 1.5944275767882433e-13,
+                "constraint_polar_scaled": 2.189651519269157e-15
+              }
+            },
+            {
+              "epsilon": 9.999999999999999e-06,
+              "quad_dwell": 3.0448539693172805,
+              "quad_error_est": 3.3879883422918636e-14,
+              "quad_turn": null,
+              "quad_relative_disagreement": 3.3737567717295747e-07,
+              "refinement_relative_disagreement": 5.243146097066997e-06,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 3.0448549965769502,
+                "radial_turn": null,
+                "r_final": 1.5158898943540673,
+                "mu_final": -0.7225012773651089,
+                "affine_total": 27.69606855720575,
+                "bl_t_total": 102.34226461171252,
+                "bl_phi_total": 29.639084150403995,
+                "constraint_radial_scaled": 9.63599338394011e-15,
+                "constraint_polar_scaled": 2.528029878867137e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 3.0448709611965414,
+                "radial_turn": null,
+                "r_final": 1.515889894354067,
+                "mu_final": -0.7225280495990715,
+                "affine_total": 27.696132954152922,
+                "bl_t_total": 102.34258525283141,
+                "bl_phi_total": 29.639197372427244,
+                "constraint_radial_scaled": 1.5924887816186657e-13,
+                "constraint_polar_scaled": 1.4671601975568206e-15
+              }
+            },
+            {
+              "epsilon": 1e-06,
+              "quad_dwell": 3.8289047428825014,
+              "quad_error_est": 2.583053083183742e-12,
+              "quad_turn": null,
+              "quad_relative_disagreement": 2.688130057437732e-06,
+              "refinement_relative_disagreement": 4.175020687569031e-05,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 3.8289150354764274,
+                "radial_turn": null,
+                "r_final": 1.5158898943540673,
+                "mu_final": 0.6090441146344828,
+                "affine_total": 30.75086468676873,
+                "bl_t_total": 117.97824971575136,
+                "bl_phi_total": 34.8903953518056,
+                "constraint_radial_scaled": 9.676142575521174e-15,
+                "constraint_polar_scaled": 1.6251474385128054e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 3.829074893471268,
+                "radial_turn": null,
+                "r_final": 1.5158898943540668,
+                "mu_final": 0.6093975156983283,
+                "affine_total": 30.75148984563297,
+                "bl_t_total": 117.98143981535615,
+                "bl_phi_total": 34.891368020572635,
+                "constraint_radial_scaled": 1.5940954246728305e-13,
+                "constraint_polar_scaled": 3.792010689863213e-15
+              }
+            },
+            {
+              "epsilon": 1e-07,
+              "quad_dwell": 4.613035644961079,
+              "quad_error_est": 9.054416817182636e-13,
+              "quad_turn": null,
+              "quad_relative_disagreement": 2.2023570432683215e-05,
+              "refinement_relative_disagreement": 0.0003468209056920468,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 4.613137240476514,
+                "radial_turn": null,
+                "r_final": 1.5158898943540668,
+                "mu_final": -0.4678354026236837,
+                "affine_total": 33.81318118310996,
+                "bl_t_total": 133.62311699222522,
+                "bl_phi_total": 40.18882053618478,
+                "constraint_radial_scaled": 9.52746236836899e-15,
+                "constraint_polar_scaled": 3.1148631204365983e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 4.614737172912338,
+                "radial_turn": null,
+                "r_final": 1.5158898943540673,
+                "mu_final": -0.4720437690228328,
+                "affine_total": 33.81924315557876,
+                "bl_t_total": 133.65484910682414,
+                "bl_phi_total": 40.19757230318074,
+                "constraint_radial_scaled": 1.5903487590047139e-13,
+                "constraint_polar_scaled": 4.604580264993233e-15
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spin": 0.9,
+      "critical_r": 3.5,
+      "horizon_r": 1.4358898943540672,
+      "xi": -4.342222222222222,
+      "eta": 20.029506172839508,
+      "band_half_width": 0.2,
+      "kappa_mino": 5.951940859921241,
+      "critical_residual": [
+        -5.684341886080802e-14,
+        -2.842170943040401e-14
+      ],
+      "branches": {
+        "scatter": {
+          "slope_fit": 0.16802922126510816,
+          "slope_predicted": 0.1680124220880166,
+          "slope_relative_error": 9.99877085443579e-05,
+          "rows": [
+            {
+              "epsilon": 0.001,
+              "quad_dwell": 0.6245957972623255,
+              "quad_error_est": 6.9344063520474006e-15,
+              "quad_turn": 3.559272321623435,
+              "quad_relative_disagreement": 3.65338870267351e-10,
+              "refinement_relative_disagreement": 4.9260197032552355e-09,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 0.6245957970341364,
+                "radial_turn": 3.5592723216609836,
+                "r_final": 12.000000000000004,
+                "mu_final": -0.30120376067975596,
+                "affine_total": 37.93606401894606,
+                "bl_t_total": 69.05620962851935,
+                "bl_phi_total": -7.962935692224375,
+                "constraint_radial_scaled": 1.7351329035631742e-13,
+                "constraint_polar_scaled": 1.5947712516193088e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 0.6245957939573652,
+                "radial_turn": 3.5592723221672733,
+                "r_final": 12.000000000000014,
+                "mu_final": -0.3012037486066375,
+                "affine_total": 37.936063982288836,
+                "bl_t_total": 69.056209533862,
+                "bl_phi_total": -7.96293568283525,
+                "constraint_radial_scaled": 8.183562164244497e-13,
+                "constraint_polar_scaled": 1.151779237280612e-15
+              }
+            },
+            {
+              "epsilon": 0.0001,
+              "quad_dwell": 1.0188615988709826,
+              "quad_error_est": 1.5136740120552922e-11,
+              "quad_turn": 3.518583960153767,
+              "quad_relative_disagreement": 2.0230898067907788e-09,
+              "refinement_relative_disagreement": 2.9289762393247543e-08,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 1.018861596809734,
+                "radial_turn": 3.5185839602661395,
+                "r_final": 11.999999999999996,
+                "mu_final": -0.2156022107350137,
+                "affine_total": 42.7761713175858,
+                "bl_t_total": 81.4781967171627,
+                "bl_phi_total": -9.974211752074284,
+                "constraint_radial_scaled": 3.198795292867071e-14,
+                "constraint_polar_scaled": 3.015056537546887e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 1.01886156696752,
+                "radial_turn": 3.5185839618930315,
+                "r_final": 11.999999999999986,
+                "mu_final": -0.21560233780783444,
+                "affine_total": 42.7761709520174,
+                "bl_t_total": 81.47819576888502,
+                "bl_phi_total": -9.974211664778084,
+                "constraint_radial_scaled": 3.955177096492931e-13,
+                "constraint_polar_scaled": 1.6848845356879662e-15
+              }
+            },
+            {
+              "epsilon": 9.999999999999999e-06,
+              "quad_dwell": 1.4064434935050238,
+              "quad_error_est": 3.166344006969937e-12,
+              "quad_turn": 3.5058608282401833,
+              "quad_relative_disagreement": 1.4305297391103977e-08,
+              "refinement_relative_disagreement": 2.1183316145645392e-07,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 1.4064434733854314,
+                "radial_turn": 3.5058608285897472,
+                "r_final": 12.000000000000025,
+                "mu_final": 0.6213500962741034,
+                "affine_total": 47.60139274686328,
+                "bl_t_total": 93.88585165867549,
+                "bl_phi_total": -11.854631647308123,
+                "constraint_radial_scaled": 1.2206351664670977e-13,
+                "constraint_polar_scaled": 1.827765389157527e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 1.406443175454064,
+                "radial_turn": 3.505860833766111,
+                "r_final": 11.99999999999997,
+                "mu_final": 0.621350776029793,
+                "affine_total": 47.60138900514158,
+                "bl_t_total": 93.8858420797295,
+                "bl_phi_total": -11.854630023221581,
+                "constraint_radial_scaled": 4.284995880100148e-13,
+                "constraint_polar_scaled": 1.5963500593703344e-15
+              }
+            },
+            {
+              "epsilon": 1e-06,
+              "quad_dwell": 1.793378487191311,
+              "quad_error_est": 2.599505967161636e-12,
+              "quad_turn": 3.5018517638119944,
+              "quad_relative_disagreement": 1.237250059071826e-07,
+              "refinement_relative_disagreement": 1.6403895461980511e-06,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 1.793378265305547,
+                "radial_turn": 3.5018517650333467,
+                "r_final": 11.999999999999982,
+                "mu_final": -0.7064021368556278,
+                "affine_total": 52.40030819669388,
+                "bl_t_total": 106.26726650683277,
+                "bl_phi_total": -13.391730605933512,
+                "constraint_radial_scaled": 2.638967514939758e-13,
+                "constraint_polar_scaled": 3.23707230930485e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 1.7933753234665881,
+                "radial_turn": 3.5018517812265366,
+                "r_final": 11.99999999999998,
+                "mu_final": -0.7063994590375334,
+                "affine_total": 52.40027097116231,
+                "bl_t_total": 106.26717162350312,
+                "bl_phi_total": -13.391709875011525,
+                "constraint_radial_scaled": 2.2972123363425508e-12,
+                "constraint_polar_scaled": 2.156200562191073e-15
+              }
+            },
+            {
+              "epsilon": 1e-07,
+              "quad_dwell": 2.180248636717248,
+              "quad_error_est": 3.56291388067594e-13,
+              "quad_turn": 3.500585419877869,
+              "quad_relative_disagreement": 9.187883021066767e-07,
+              "refinement_relative_disagreement": 1.3589475799880013e-05,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 2.180246633530305,
+                "radial_turn": 3.5005854233665605,
+                "r_final": 12.000000000000007,
+                "mu_final": 0.42585676208231643,
+                "affine_total": 57.21131676699899,
+                "bl_t_total": 118.66075187270646,
+                "bl_phi_total": -15.112011051388341,
+                "constraint_radial_scaled": 3.998435097000931e-14,
+                "constraint_polar_scaled": 2.305861802449605e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 2.180217005121441,
+                "radial_turn": 3.500585474968953,
+                "r_final": 11.999999999999975,
+                "mu_final": 0.4257495269530767,
+                "affine_total": 57.21094946877929,
+                "bl_t_total": 118.6598038599785,
+                "bl_phi_total": -15.111901904906594,
+                "constraint_radial_scaled": 1.3955302078569133e-13,
+                "constraint_polar_scaled": 4.345662627693486e-15
+              }
+            }
+          ]
+        },
+        "capture": {
+          "slope_fit": 0.16799715261139506,
+          "slope_predicted": 0.1680124220880166,
+          "slope_relative_error": 9.088302181325947e-05,
+          "rows": [
+            {
+              "epsilon": 0.001,
+              "quad_dwell": 0.6531153824696895,
+              "quad_error_est": 4.4437660555467314e-13,
+              "quad_turn": null,
+              "quad_relative_disagreement": 3.260895997669877e-10,
+              "refinement_relative_disagreement": 4.300525047185033e-09,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 0.6531153826826637,
+                "radial_turn": null,
+                "r_final": 1.5158898943540668,
+                "mu_final": -0.31967510884185035,
+                "affine_total": 26.338924593841913,
+                "bl_t_total": 64.83688396780698,
+                "bl_phi_total": -5.329660033974785,
+                "constraint_radial_scaled": 9.795065698296128e-15,
+                "constraint_polar_scaled": 1.0653093245718573e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 0.6531153854914027,
+                "radial_turn": null,
+                "r_final": 1.515889894354068,
+                "mu_final": -0.3196751206104382,
+                "affine_total": 26.338924629878246,
+                "bl_t_total": 64.83688406154344,
+                "bl_phi_total": -5.329660043332039,
+                "constraint_radial_scaled": 1.386752259712713e-13,
+                "constraint_polar_scaled": 8.877577704765477e-16
+              }
+            },
+            {
+              "epsilon": 0.0001,
+              "quad_dwell": 1.0336775135809566,
+              "quad_error_est": 1.1476140040108143e-14,
+              "quad_turn": null,
+              "quad_relative_disagreement": 2.0643318165980418e-09,
+              "refinement_relative_disagreement": 2.8762645376545493e-08,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 1.03367751571481,
+                "radial_turn": null,
+                "r_final": 1.515889894354067,
+                "mu_final": -0.19407492732906206,
+                "affine_total": 31.185349237175448,
+                "bl_t_total": 77.26630378634644,
+                "bl_phi_total": -7.340166097304451,
+                "constraint_radial_scaled": 9.453842381647791e-15,
+                "constraint_polar_scaled": 1.884787255725974e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 1.0336775454461098,
+                "radial_turn": null,
+                "r_final": 1.5158898943540666,
+                "mu_final": -0.1940747985592009,
+                "affine_total": 31.18534960375808,
+                "bl_t_total": 77.26630473858452,
+                "bl_phi_total": -7.340166183575382,
+                "constraint_radial_scaled": 1.41134515031978e-13,
+                "constraint_polar_scaled": 1.0643504502923147e-15
+              }
+            },
+            {
+              "epsilon": 9.999999999999999e-06,
+              "quad_dwell": 1.4198864069419546,
+              "quad_error_est": 3.618402489140671e-13,
+              "quad_turn": null,
+              "quad_relative_disagreement": 1.3817924138237458e-08,
+              "refinement_relative_disagreement": 2.1054917542784324e-07,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 1.4198864265618372,
+                "radial_turn": null,
+                "r_final": 1.5158898943540673,
+                "mu_final": 0.6094859421043307,
+                "affine_total": 36.01281440700709,
+                "bl_t_total": 89.67634597322761,
+                "bl_phi_total": -9.23311558887789,
+                "constraint_radial_scaled": 8.684088267161031e-15,
+                "constraint_polar_scaled": 2.039821427438238e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 1.4198867255177534,
+                "radial_turn": null,
+                "r_final": 1.515889894354066,
+                "mu_final": 0.6094852234171698,
+                "affine_total": 36.01281816064868,
+                "bl_t_total": 89.67635558942438,
+                "bl_phi_total": -9.23311717050695,
+                "constraint_radial_scaled": 1.4061142441216133e-13,
+                "constraint_polar_scaled": 1.330318322242329e-15
+              }
+            },
+            {
+              "epsilon": 1e-06,
+              "quad_dwell": 1.8066832612802406,
+              "quad_error_est": 3.707184264216696e-13,
+              "quad_turn": null,
+              "quad_relative_disagreement": 1.0560426622063801e-07,
+              "refinement_relative_disagreement": 1.6551222687954947e-06,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 1.8066834520737007,
+                "radial_turn": null,
+                "r_final": 1.5158898943540686,
+                "mu_final": -0.7106622514648898,
+                "affine_total": 40.81234955348568,
+                "bl_t_total": 102.05840523604054,
+                "bl_phi_total": -10.779016171252769,
+                "constraint_radial_scaled": 8.43419766195884e-15,
+                "constraint_polar_scaled": 2.12849015898473e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 1.8066864423557147,
+                "radial_turn": null,
+                "r_final": 1.5158898943540675,
+                "mu_final": -0.7106645556420188,
+                "affine_total": 40.81238740917403,
+                "bl_t_total": 102.05850170435968,
+                "bl_phi_total": -10.779037561301589,
+                "constraint_radial_scaled": 1.4034609035396569e-13,
+                "constraint_polar_scaled": 1.7737417991539415e-15
+              }
+            },
+            {
+              "epsilon": 1e-07,
+              "quad_dwell": 2.1935395094445322,
+              "quad_error_est": 2.3972175228295378e-14,
+              "quad_turn": null,
+              "quad_relative_disagreement": 1.0921408908348695e-06,
+              "refinement_relative_disagreement": 1.3358775088123664e-05,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 2.1935419050987264,
+                "radial_turn": null,
+                "r_final": 1.5158898943540682,
+                "mu_final": 0.44400588686322623,
+                "affine_total": 45.622135776360736,
+                "bl_t_total": 114.45074843695159,
+                "bl_phi_total": -12.482253358976116,
+                "constraint_radial_scaled": 1.0593076002985312e-14,
+                "constraint_polar_scaled": 2.4832362839006276e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 2.193571208131683,
+                "radial_turn": null,
+                "r_final": 1.5158898943540673,
+                "mu_final": 0.444109448674824,
+                "affine_total": 45.62249942020067,
+                "bl_t_total": 114.45168642315687,
+                "bl_phi_total": -12.482364381540219,
+                "constraint_radial_scaled": 1.39841098348715e-13,
+                "constraint_polar_scaled": 2.5054080364354545e-15
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spin": 0.99,
+      "critical_r": 1.5,
+      "horizon_r": 1.141067359796659,
+      "xi": 1.8681818181818182,
+      "eta": 7.512396694214874,
+      "band_half_width": 0.08973316005083526,
+      "kappa_mino": 1.8648324321504073,
+      "critical_residual": [
+        1.3322676295501878e-15,
+        3.552713678800501e-15
+      ],
+      "branches": {
+        "scatter": {
+          "slope_fit": 0.5361762480344429,
+          "slope_predicted": 0.5362412100731555,
+          "slope_relative_error": 0.00012114331664991873,
+          "rows": [
+            {
+              "epsilon": 0.001,
+              "quad_dwell": 2.1344932733278172,
+              "quad_error_est": 2.3697635779560604e-14,
+              "quad_turn": 1.52295312337154,
+              "quad_relative_disagreement": 2.613516825178408e-08,
+              "refinement_relative_disagreement": 4.395095059006593e-07,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 2.1344932175424765,
+                "radial_turn": 1.5229531244719727,
+                "r_final": 12.000000000000021,
+                "mu_final": -0.7177719909166285,
+                "affine_total": 35.866909485644136,
+                "bl_t_total": 113.55157773388925,
+                "bl_phi_total": 32.93387268989077,
+                "constraint_radial_scaled": 1.0493823633302983e-13,
+                "constraint_polar_scaled": 2.952756505972443e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 2.134492279412417,
+                "radial_turn": 1.5229531429777279,
+                "r_final": 11.999999999999961,
+                "mu_final": -0.717770664676306,
+                "affine_total": 35.86690694923837,
+                "bl_t_total": 113.5515588514043,
+                "bl_phi_total": 32.93386469136854,
+                "constraint_radial_scaled": 3.1347030454784782e-12,
+                "constraint_polar_scaled": 3.307087286689136e-15
+              }
+            },
+            {
+              "epsilon": 0.0001,
+              "quad_dwell": 3.3901065050260293,
+              "quad_error_est": 3.763774297810472e-14,
+              "quad_turn": 1.5071156517596551,
+              "quad_relative_disagreement": 1.6566626104275173e-07,
+              "refinement_relative_disagreement": 2.7176049094412846e-06,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 3.3901059433997602,
+                "radial_turn": 1.5071156554034937,
+                "r_final": 11.999999999999973,
+                "mu_final": 0.7596966981059552,
+                "affine_total": 39.14916663042431,
+                "bl_t_total": 139.05268612917092,
+                "bl_phi_total": 43.81662437836536,
+                "constraint_radial_scaled": 1.6879036146128323e-13,
+                "constraint_polar_scaled": 3.901146111860322e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 3.390096730431205,
+                "radial_turn": 1.5071157151776309,
+                "r_final": 12.00000000000006,
+                "mu_final": 0.7597075826504281,
+                "affine_total": 39.14914073180763,
+                "bl_t_total": 139.05249498964238,
+                "bl_phi_total": 43.81653836544661,
+                "constraint_radial_scaled": 1.6823021645643385e-13,
+                "constraint_polar_scaled": 4.809935831100511e-15
+              }
+            },
+            {
+              "epsilon": 9.999999999999999e-06,
+              "quad_dwell": 4.626927552153741,
+              "quad_error_est": 4.9711994112185934e-11,
+              "quad_turn": 1.5022360214468737,
+              "quad_relative_disagreement": 1.2876669948092e-06,
+              "refinement_relative_disagreement": 2.0075888854775847e-05,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 4.6269215942118445,
+                "radial_turn": 1.5022360337840417,
+                "r_final": 12.000000000000048,
+                "mu_final": -0.14709935554505588,
+                "affine_total": 42.32693183050665,
+                "bl_t_total": 164.45505718392965,
+                "bl_phi_total": 53.9369711212411,
+                "constraint_radial_scaled": 1.5273223013527597e-13,
+                "constraint_polar_scaled": 2.837452517454104e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 4.6268287046481795,
+                "radial_turn": 1.5022362261401945,
+                "r_final": 12.000000000000039,
+                "mu_final": -0.14735018554237717,
+                "affine_total": 42.32672088323869,
+                "bl_t_total": 164.45317489943395,
+                "bl_phi_total": 53.93633422080428,
+                "constraint_radial_scaled": 1.635704069948525e-13,
+                "constraint_polar_scaled": 4.019724399726648e-15
+              }
+            },
+            {
+              "epsilon": 1e-06,
+              "quad_dwell": 5.861880876945595,
+              "quad_error_est": 1.3234629226197055e-11,
+              "quad_turn": 1.5007056817810784,
+              "quad_relative_disagreement": 9.75829603799827e-06,
+              "refinement_relative_disagreement": 0.00015702443782772413,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 5.861823674976658,
+                "radial_turn": 1.5007057193397504,
+                "r_final": 12.000000000000085,
+                "mu_final": -0.5863877475059706,
+                "affine_total": 45.456358396845616,
+                "bl_t_total": 189.80883741095653,
+                "bl_phi_total": 63.877430912393635,
+                "constraint_radial_scaled": 7.188494366319813e-14,
+                "constraint_polar_scaled": 6.384325622627755e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 5.86090322540945,
+                "radial_turn": 1.5007063239798675,
+                "r_final": 11.999999999999963,
+                "mu_final": -0.584555703216883,
+                "affine_total": 45.45397818414802,
+                "bl_t_total": 189.7898898536808,
+                "bl_phi_total": 63.870258601561396,
+                "constraint_radial_scaled": 1.5286286591444239e-12,
+                "constraint_polar_scaled": 7.33015164079483e-15
+              }
+            },
+            {
+              "epsilon": 1e-07,
+              "quad_dwell": 7.09664360270748,
+              "quad_error_est": 5.335261856281682e-12,
+              "quad_turn": 1.5002230152793747,
+              "quad_relative_disagreement": 7.597064790643149e-05,
+              "refinement_relative_disagreement": 0.001283726789925499,
+              "fine": {
+                "kind": "scatter",
+                "dwell_mino": 7.096104466095021,
+                "radial_turn": 1.50022312734139,
+                "r_final": 12.000000000000055,
+                "mu_final": 0.8245197501660261,
+                "affine_total": 48.723846179633895,
+                "bl_t_total": 215.29298257410838,
+                "bl_phi_total": 74.62084214560763,
+                "constraint_radial_scaled": 1.2043061484749137e-13,
+                "constraint_polar_scaled": 4.137992553670526e-15
+              },
+              "coarse": {
+                "kind": "scatter",
+                "dwell_mino": 7.0869950066877845,
+                "radial_turn": 1.5002250293230228,
+                "r_final": 11.999999999999957,
+                "mu_final": 0.8286473512627793,
+                "affine_total": 48.697248863824335,
+                "bl_t_total": 215.1024158130505,
+                "bl_phi_total": 74.52200453152994,
+                "constraint_radial_scaled": 1.6110512144157386e-13,
+                "constraint_polar_scaled": 3.1921656842601202e-15
+              }
+            }
+          ]
+        },
+        "capture": {
+          "slope_fit": 0.5363328233994857,
+          "slope_predicted": 0.5362412100731555,
+          "slope_relative_error": 0.00017084350215790245,
+          "rows": [
+            {
+              "epsilon": 0.001,
+              "quad_dwell": 2.2580295662931507,
+              "quad_error_est": 1.0488490447039967e-11,
+              "quad_turn": null,
+              "quad_relative_disagreement": 2.2805277444248873e-08,
+              "refinement_relative_disagreement": 4.0186488692306455e-07,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 2.258029617788141,
+                "radial_turn": null,
+                "r_final": 1.221067359796659,
+                "mu_final": 0.7347089089836406,
+                "affine_total": 22.380918815490034,
+                "bl_t_total": 104.62995818799205,
+                "bl_phi_total": 36.97380274701825,
+                "constraint_radial_scaled": 8.73394835050307e-15,
+                "constraint_polar_scaled": 1.4201606065962357e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 2.258030525210958,
+                "radial_turn": null,
+                "r_final": 1.221067359796659,
+                "mu_final": 0.7347076491944885,
+                "affine_total": 22.38092140706965,
+                "bl_t_total": 104.62997783814605,
+                "bl_phi_total": 36.973811274932245,
+                "constraint_radial_scaled": 1.6257082868472618e-13,
+                "constraint_polar_scaled": 2.239804081692305e-15
+              }
+            },
+            {
+              "epsilon": 0.0001,
+              "quad_dwell": 3.4775533889931487,
+              "quad_error_est": 3.147575381358373e-13,
+              "quad_turn": null,
+              "quad_relative_disagreement": 1.6859179163830618e-07,
+              "refinement_relative_disagreement": 2.6403221551341005e-06,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 3.477553975280105,
+                "radial_turn": null,
+                "r_final": 1.2210673597966593,
+                "mu_final": -0.09435236175138224,
+                "affine_total": 25.550772950652334,
+                "bl_t_total": 130.01971331050618,
+                "bl_phi_total": 47.049091242368924,
+                "constraint_radial_scaled": 9.728052572067401e-15,
+                "constraint_polar_scaled": 5.202568558817893e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 3.477563157142912,
+                "radial_turn": null,
+                "r_final": 1.2210673597966593,
+                "mu_final": -0.0943272679077043,
+                "affine_total": 25.550793743420517,
+                "bl_t_total": 130.01990019222146,
+                "bl_phi_total": 47.04915433160478,
+                "constraint_radial_scaled": 1.6199709198433308e-13,
+                "constraint_polar_scaled": 2.246563695853181e-15
+              }
+            },
+            {
+              "epsilon": 9.999999999999999e-06,
+              "quad_dwell": 4.7106903577135055,
+              "quad_error_est": 5.342607119348634e-14,
+              "quad_turn": null,
+              "quad_relative_disagreement": 1.193815004407739e-06,
+              "refinement_relative_disagreement": 1.9634007141888787e-05,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 4.710695981406336,
+                "radial_turn": null,
+                "r_final": 1.2210673597966588,
+                "mu_final": -0.6238519718528962,
+                "affine_total": 28.68735906439305,
+                "bl_t_total": 155.3811705778128,
+                "bl_phi_total": 57.01059545085825,
+                "constraint_radial_scaled": 9.324032551372034e-15,
+                "constraint_polar_scaled": 3.1663352107821104e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 4.710788471244878,
+                "radial_turn": null,
+                "r_final": 1.2210673597966593,
+                "mu_final": -0.6240241195159805,
+                "affine_total": 28.687602517492795,
+                "bl_t_total": 155.38307974852898,
+                "bl_phi_total": 57.01133661335002,
+                "constraint_radial_scaled": 1.6235077830140872e-13,
+                "constraint_polar_scaled": 6.384395850911886e-15
+              }
+            },
+            {
+              "epsilon": 1e-06,
+              "quad_dwell": 5.945265780663154,
+              "quad_error_est": 6.6237227399052404e-12,
+              "quad_turn": null,
+              "quad_relative_disagreement": 9.132944682299637e-06,
+              "refinement_relative_disagreement": 0.00015543778545357156,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 5.945320078446651,
+                "radial_turn": null,
+                "r_final": 1.2210673597966588,
+                "mu_final": 0.8127479008793195,
+                "affine_total": 31.962227545784614,
+                "bl_t_total": 180.88219642172828,
+                "bl_phi_total": 67.8126639843414,
+                "constraint_radial_scaled": 8.983007406858762e-15,
+                "constraint_polar_scaled": 2.8965979738268208e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 5.946244205833457,
+                "radial_turn": null,
+                "r_final": 1.2210673597966588,
+                "mu_final": 0.8121142235717486,
+                "affine_total": 31.96490472542393,
+                "bl_t_total": 180.90150887209114,
+                "bl_phi_total": 67.82231736515403,
+                "constraint_radial_scaled": 1.617586126021494e-13,
+                "constraint_polar_scaled": 4.137997105466887e-15
+              }
+            },
+            {
+              "epsilon": 1e-07,
+              "quad_dwell": 7.1799897506672465,
+              "quad_error_est": 2.8383952325824547e-13,
+              "quad_turn": null,
+              "quad_relative_disagreement": 8.498045908278407e-05,
+              "refinement_relative_disagreement": 0.0012861389993819028,
+              "fine": {
+                "kind": "capture",
+                "dwell_mino": 7.180599909492468,
+                "radial_turn": null,
+                "r_final": 1.221067359796659,
+                "mu_final": -0.2956109862506309,
+                "affine_total": 35.173260173261255,
+                "bl_t_total": 206.32856702240778,
+                "bl_phi_total": 78.10731756404047,
+                "constraint_radial_scaled": 1.009131523428432e-14,
+                "constraint_polar_scaled": 3.960650807786157e-15
+              },
+              "coarse": {
+                "kind": "capture",
+                "dwell_mino": 7.189835159075024,
+                "radial_turn": null,
+                "r_final": 1.221067359796659,
+                "mu_final": -0.27170794516298086,
+                "affine_total": 35.19476837150767,
+                "bl_t_total": 206.51631076019305,
+                "bl_phi_total": 78.17179687409617,
+                "constraint_radial_scaled": 1.6142603484921075e-13,
+                "constraint_polar_scaled": 5.320277204488868e-15
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

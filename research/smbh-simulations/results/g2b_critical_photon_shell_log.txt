@@ -1,0 +1,10 @@
+a=0.0 r*=3.0 scatter: slope=0.192462784 pred=0.192450090 rel=6.596e-05 dwell_last=2.599152
+a=0.0 r*=3.0 capture: slope=0.192440097 pred=0.192450090 rel=5.193e-05 dwell_last=2.616287
+a=0.5 r*=3.0 scatter: slope=0.195201648 pred=0.195180015 rel=1.108e-04 dwell_last=2.535295
+a=0.5 r*=3.0 capture: slope=0.195162199 pred=0.195180015 rel=9.128e-05 dwell_last=2.553167
+a=0.9 r*=1.9 scatter: slope=0.340554176 pred=0.340547705 rel=1.900e-05 dwell_last=4.578056
+a=0.9 r*=1.9 capture: slope=0.340548162 pred=0.340547705 rel=1.343e-06 dwell_last=4.613137
+a=0.9 r*=3.5 scatter: slope=0.168029221 pred=0.168012422 rel=9.999e-05 dwell_last=2.180247
+a=0.9 r*=3.5 capture: slope=0.167997153 pred=0.168012422 rel=9.088e-05 dwell_last=2.193542
+a=0.99 r*=1.5 scatter: slope=0.536176248 pred=0.536241210 rel=1.211e-04 dwell_last=7.096104
+a=0.99 r*=1.5 capture: slope=0.536332823 pred=0.536241210 rel=1.708e-04 dwell_last=7.180600
