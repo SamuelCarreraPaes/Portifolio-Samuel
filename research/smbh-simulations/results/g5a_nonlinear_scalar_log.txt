@@ -1,0 +1,8 @@
+alpha/ac=1.010 phi_h=0.107959544 FEM err=8.34e-05 E=-9.23448e-06 spectra=[]
+alpha/ac=1.025 phi_h=0.170525117 FEM err=4.03e-05 E=-5.77734e-05 spectra=[]
+alpha/ac=1.050 phi_h=0.240752886 FEM err=2.54e-05 E=-0.000231425 spectra=[]
+alpha/ac=1.100 phi_h=0.339347722 FEM err=1.68e-05 E=-0.00092824 spectra=[]
+alpha/ac=1.250 phi_h=0.531450051 FEM err=8.64e-06 E=-0.00584724 spectra=[{'box': (-120, 200, 0.2), 'trivial_omega2': -0.0008007819197408372, 'nontrivial_omega2': 0.0002533752476267182}, {'box': (-180, 300, 0.1), 'trivial_omega2': -0.0008035128307209297, 'nontrivial_omega2': 0.0001124019663465137}]
+alpha/ac=1.500 phi_h=0.740623205 FEM err=2.31e-06 E=-0.0236746 spectra=[{'box': (-120, 200, 0.2), 'trivial_omega2': -0.0026525508450809775, 'nontrivial_omega2': 0.0002574769550982276}, {'box': (-180, 300, 0.1), 'trivial_omega2': -0.002652334754404337, 'nontrivial_omega2': 0.00011352649488404992}]
+alpha/ac=2.000 phi_h=1.021257091 FEM err=4.26e-06 E=-0.0967356 spectra=[{'box': (-120, 200, 0.2), 'trivial_omega2': -0.008090737734178309, 'nontrivial_omega2': 0.0002596029941854351}, {'box': (-180, 300, 0.1), 'trivial_omega2': -0.008090023867437107, 'nontrivial_omega2': 0.00011411651685377976}]
+near-onset slope 0.4983493062083429 beta scaling error 8.878049177880222e-13
