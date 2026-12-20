@@ -220,3 +220,11 @@ sorteada num intervalo de 100×. (`figures/self_regulation.png`)
   modelo que são acessíveis em uma máquina comum.
 - As simulações são 2D e em unidades de código. Os resultados quantitativos
   servem para comparar cenários entre si, não para prever valores observados.
+
+## Continuação de 20/12/2026
+
+Consultar `RETORNO_CODEX.md` para reprodução, resultados novos e limitações.
+- Tarefa A: ligação parametrizada de geometria e autorregulação testada.
+- Tarefa B: piloto com catálogos observacionais reais, inconclusivo.
+- Tarefa C: diagnóstico de orçamento de massa; razão M_BH/M* não corrigida.
+- D/E/F permanecem pendentes; nenhuma alegação de validação observacional.

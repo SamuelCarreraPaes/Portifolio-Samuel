@@ -1,0 +1,52 @@
+{'radio_server_prefilter': 1576, 'filament_points': 275599, 'sn_gt_5': 1503, 'size_gt_10_confirm_redshift': 1503, 'valid_optical_coordinates_and_PA': 1503, 'elongation_gt_1_5': 1112, 'reliable_stellar_mass': 310, 'distance_lt_1_Mpc_h07': 13, 'projected_filament_non_degenerate': 13}
+{
+  "counts": {
+    "radio_server_prefilter": 1576,
+    "filament_points": 275599,
+    "sn_gt_5": 1503,
+    "size_gt_10_confirm_redshift": 1503,
+    "valid_optical_coordinates_and_PA": 1503,
+    "elongation_gt_1_5": 1112,
+    "reliable_stellar_mass": 310,
+    "distance_lt_1_Mpc_h07": 13,
+    "projected_filament_non_degenerate": 13
+  },
+  "catalogs": {
+    "radio": "VizieR J/A+A/678/A151/catalog (Hardcastle 2023), prefilter zspecSDSS=0.009..0.15, zwarnSDSS=0, CompSize>10",
+    "filaments": "VizieR J/MNRAS/438/3465/table2 (Tempel 2014)"
+  },
+  "sha256": {
+    "radio.tsv": "6b34af14a06b79637dbf373c3699f174f44deeb6c17c24b50e91001747d9b22a",
+    "filaments.tsv": "296c52eaefeba6ce39d573064c2dabf176e552973c00bab38472dd8215fab4c5"
+  },
+  "cosmology": {
+    "Omega_m": 0.27,
+    "Omega_Lambda": 0.73,
+    "h_for_distance_cut": 0.7
+  },
+  "method": "nearest sampled spine point; composite bounding-hull PA, not confirmed jet; exploratory",
+  "bins": {
+    "all": {
+      "N": 13,
+      "mean_cos2psi": 0.08957892723124401,
+      "mean_cospsi": 0.6692188853391734,
+      "ks_uniform_pvalue": 0.9656411166885456,
+      "watson_kappa_grid_mle": 1.0,
+      "kappa_profile_approx_68": [
+        -1.0,
+        2.0
+      ],
+      "permutation_pvalue_two_sided_centered": 0.7432567432567433,
+      "permutation_null_mean_cos2psi": 0.019984383679964166,
+      "permutation_null_sd": 0.19687135912745216
+    },
+    "logM_lt_11": {
+      "N": 4,
+      "status": "amostra insuficiente"
+    },
+    "logM_ge_11": {
+      "N": 9,
+      "status": "amostra insuficiente"
+    }
+  }
+}

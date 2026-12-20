@@ -1,0 +1,210 @@
+{
+  "N": 300,
+  "recycle_tau_years": 1400000000.0,
+  "runs": {
+    "200000": {
+      "baseline": {
+        "slope_sigma": 3.9647109577259814,
+        "dlogM_dlogeps": 0.21955542955937768,
+        "norm_at_200": 207339269.51524666,
+        "slope_sigma_only": 4.040220348158721,
+        "scatter_dex": 0.16568364907937747,
+        "scatter_after_eps_dex": 0.1086812415977494,
+        "median_MBH_over_Mstar": 0.024774480025710935,
+        "scatter_MBH_over_Mstar_dex": 0.40157353570154236,
+        "budget_median_fractions": {
+          "stars": 0.12488184340245986,
+          "gas": 0.00032540387846389737,
+          "BH_growth": 0.002884686829129614,
+          "SN_loss": 0.12955293857351005,
+          "AGN_loss": 0.7066398529549958,
+          "reservoir": 0.0,
+          "radiated": 0.0003205207587921713
+        },
+        "max_mass_closure_error": 4.973799150320701e-14
+      },
+      "no_SN_upper_bound": {
+        "slope_sigma": 3.761461029673961,
+        "dlogM_dlogeps": 0.13013667372750215,
+        "norm_at_200": 236029380.25307247,
+        "slope_sigma_only": 3.8062175675825425,
+        "scatter_dex": 0.12932158116895018,
+        "scatter_after_eps_dex": 0.10596939743391527,
+        "median_MBH_over_Mstar": 0.024502982839171655,
+        "scatter_MBH_over_Mstar_dex": 0.40006170206888664,
+        "budget_median_fractions": {
+          "stars": 0.15826917194984552,
+          "gas": 0.00040245250756231344,
+          "BH_growth": 0.0033459177172444183,
+          "SN_loss": 0.0,
+          "AGN_loss": 0.8354108462990015,
+          "reservoir": 0.0,
+          "radiated": 0.0003717686352493781
+        },
+        "max_mass_closure_error": 4.4853010194856324e-14
+      },
+      "recycle_SN_upper_bound": {
+        "slope_sigma": 3.7658398497394403,
+        "dlogM_dlogeps": 0.12821291126429663,
+        "norm_at_200": 236922819.5284587,
+        "slope_sigma_only": 3.809934768250928,
+        "scatter_dex": 0.12895137422751712,
+        "scatter_after_eps_dex": 0.10627862485702544,
+        "median_MBH_over_Mstar": 0.025235231041309772,
+        "scatter_MBH_over_Mstar_dex": 0.3926771812757567,
+        "budget_median_fractions": {
+          "stars": 0.1525216619549291,
+          "gas": 0.0006170883342465233,
+          "BH_growth": 0.003360781607053902,
+          "SN_loss": 0.0,
+          "AGN_loss": 0.8343560419446356,
+          "reservoir": 0.002460519252471195,
+          "radiated": 0.000373420178561538
+        },
+        "max_mass_closure_error": 3.375077994860476e-14
+      },
+      "no_AGN_control": {
+        "slope_sigma": 3.878765182405184,
+        "dlogM_dlogeps": 0.9194001044689105,
+        "norm_at_200": 1467718654.2425003,
+        "slope_sigma_only": 4.194964793553775,
+        "scatter_dex": 0.5390958736970632,
+        "scatter_after_eps_dex": 0.12797262560327727,
+        "median_MBH_over_Mstar": 0.047094378968992955,
+        "scatter_MBH_over_Mstar_dex": 0.5626314296974304,
+        "budget_median_fractions": {
+          "stars": 0.48393902661382093,
+          "gas": 0.0019102389466456567,
+          "BH_growth": 0.02067905086384021,
+          "SN_loss": 0.45251575719328374,
+          "AGN_loss": 0.0,
+          "reservoir": 0.0,
+          "radiated": 0.002297672318204462
+        },
+        "max_mass_closure_error": 4.0190073491430667e-14
+      },
+      "recycle_SN_no_AGN_control": {
+        "slope_sigma": 3.029096604457302,
+        "dlogM_dlogeps": 0.9006542777277244,
+        "norm_at_200": 2382044025.522889,
+        "slope_sigma_only": 3.3388491605126758,
+        "scatter_dex": 0.5274322124412262,
+        "scatter_after_eps_dex": 0.12250194309372406,
+        "median_MBH_over_Mstar": 0.05027430224846067,
+        "scatter_MBH_over_Mstar_dex": 0.5605456395180944,
+        "budget_median_fractions": {
+          "stars": 0.8546102255396077,
+          "gas": 0.011018024966363244,
+          "BH_growth": 0.04387712547896562,
+          "SN_loss": 0.0,
+          "AGN_loss": 0.0,
+          "reservoir": 0.028837163133159267,
+          "radiated": 0.004875236164329475
+        },
+        "max_mass_closure_error": 5.062616992290714e-14
+      }
+    },
+    "100000": {
+      "baseline": {
+        "slope_sigma": 3.9804738476993866,
+        "dlogM_dlogeps": 0.22067470300495862,
+        "norm_at_200": 206679445.58005697,
+        "slope_sigma_only": 4.056368178079969,
+        "scatter_dex": 0.16519872395468382,
+        "scatter_after_eps_dex": 0.107197460753198,
+        "median_MBH_over_Mstar": 0.024993579832110344,
+        "scatter_MBH_over_Mstar_dex": 0.40320669881014337,
+        "budget_median_fractions": {
+          "stars": 0.1298510563171897,
+          "gas": 0.00039079111464307957,
+          "BH_growth": 0.0028567391750114715,
+          "SN_loss": 0.12733968220473826,
+          "AGN_loss": 0.6988300581955573,
+          "reservoir": 0.0,
+          "radiated": 0.00031741546389017143
+        },
+        "max_mass_closure_error": 7.482903185973555e-14
+      },
+      "no_SN_upper_bound": {
+        "slope_sigma": 3.7768751070610804,
+        "dlogM_dlogeps": 0.13035581411774907,
+        "norm_at_200": 235338526.55109093,
+        "slope_sigma_only": 3.8217070116199876,
+        "scatter_dex": 0.1281578610270575,
+        "scatter_after_eps_dex": 0.1044574494810363,
+        "median_MBH_over_Mstar": 0.024364140134249382,
+        "scatter_MBH_over_Mstar_dex": 0.40093758840866983,
+        "budget_median_fractions": {
+          "stars": 0.16034132935730355,
+          "gas": 0.0004997603270008196,
+          "BH_growth": 0.0033741712454979046,
+          "SN_loss": 0.0,
+          "AGN_loss": 0.8329632509877989,
+          "reservoir": 0.0,
+          "radiated": 0.00037490791616644664
+        },
+        "max_mass_closure_error": 5.750955267558311e-14
+      },
+      "recycle_SN_upper_bound": {
+        "slope_sigma": 3.780201311171843,
+        "dlogM_dlogeps": 0.1285293708710427,
+        "norm_at_200": 236111004.20643967,
+        "slope_sigma_only": 3.824405066308548,
+        "scatter_dex": 0.12766945324808565,
+        "scatter_after_eps_dex": 0.10459358612114038,
+        "median_MBH_over_Mstar": 0.025160579999710313,
+        "scatter_MBH_over_Mstar_dex": 0.39381267633359485,
+        "budget_median_fractions": {
+          "stars": 0.1558549548482847,
+          "gas": 0.0006833263928998307,
+          "BH_growth": 0.003369689868433335,
+          "SN_loss": 0.0,
+          "AGN_loss": 0.8337770591014537,
+          "reservoir": 0.002447729189819509,
+          "radiated": 0.000374409985381489
+        },
+        "max_mass_closure_error": 5.262457136723242e-14
+      },
+      "no_AGN_control": {
+        "slope_sigma": 3.9094598689999733,
+        "dlogM_dlogeps": 0.920163797780146,
+        "norm_at_200": 1470192196.1358275,
+        "slope_sigma_only": 4.225922129159449,
+        "scatter_dex": 0.5377955917664614,
+        "scatter_after_eps_dex": 0.12050285401167267,
+        "median_MBH_over_Mstar": 0.04563206752234081,
+        "scatter_MBH_over_Mstar_dex": 0.5648281471705004,
+        "budget_median_fractions": {
+          "stars": 0.4824924345190026,
+          "gas": 0.0021068354760767423,
+          "BH_growth": 0.021437210017379308,
+          "SN_loss": 0.44965693747421365,
+          "AGN_loss": 0.0,
+          "reservoir": 0.0,
+          "radiated": 0.0023819122241532232
+        },
+        "max_mass_closure_error": 5.162537064506978e-14
+      },
+      "recycle_SN_no_AGN_control": {
+        "slope_sigma": 3.0395799840363615,
+        "dlogM_dlogeps": 0.9004106693210803,
+        "norm_at_200": 2374413686.25015,
+        "slope_sigma_only": 3.3492487584137924,
+        "scatter_dex": 0.5261538589531846,
+        "scatter_after_eps_dex": 0.1174828490785312,
+        "median_MBH_over_Mstar": 0.05179379898014063,
+        "scatter_MBH_over_Mstar_dex": 0.5612965333857077,
+        "budget_median_fractions": {
+          "stars": 0.8475169888556258,
+          "gas": 0.011484572894871314,
+          "BH_growth": 0.04264072550275903,
+          "SN_loss": 0.0,
+          "AGN_loss": 0.0,
+          "reservoir": 0.028908783558775807,
+          "radiated": 0.00473785838919546
+        },
+        "max_mass_closure_error": 6.52811138479592e-14
+      }
+    }
+  }
+}

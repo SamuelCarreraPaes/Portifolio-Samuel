@@ -12,3 +12,6 @@ python3 05_inference/h1_alignment.py            | tee results/h1_log.txt
 python3 05_inference/h2_kinematics.py           | tee results/h2_log.txt
 python3 06_self_regulation/self_regulation.py   | tee results/self_regulation_log.txt
 python3 06_self_regulation/robustness.py        | tee results/self_regulation_robustness_log.txt
+# Extensões da continuação; H1 observacional é reproduzido separadamente.
+python3 06_self_regulation/geometry_coupling.py | tee results/geometry_coupling_log.txt
+python3 06_self_regulation/stellar_mass_diagnostic.py | tee results/stellar_mass_diagnostic_log.txt

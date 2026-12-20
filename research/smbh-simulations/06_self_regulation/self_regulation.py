@@ -77,11 +77,13 @@ def mdot_edd(mbh):
     return mbh / (EPS_R * T_EDD)
 
 
-def run(sigma, eps_bh, mode, rng, seed_mass=1e5, *, coupling=1.0, dt=None, record_history=True):
+def run(sigma, eps_bh, mode, rng, seed_mass=1e5, *, coupling=1.0, dt=None, record_history=True, recycle_sn=False, recycle_tau=1.4e9, audit_budget=False):
     """Evolui N galaxias ao mesmo tempo (vetorizado). sigma em km/s."""
     dt = DT if dt is None else float(dt)
     if dt <= 0 or dt > DT or np.any(np.asarray(coupling) < 0):
         raise ValueError("passo temporal ou acoplamento invalido")
+    if recycle_tau <= 0:
+        raise ValueError("tempo de reciclagem invalido")
     n = len(sigma)
     R_kpc = 2.0 * (sigma / 200.0)
     t_dyn = R_kpc * 3.086e16 / sigma / YR  # anos (km -> kpc: 3.086e16 km)
@@ -89,6 +91,8 @@ def run(sigma, eps_bh, mode, rng, seed_mass=1e5, *, coupling=1.0, dt=None, recor
     eta_sn = (V_SN / sigma) ** 2
     mg = np.zeros(n); ms = np.zeros(n)
     mbh = seed_mass * 10 ** rng.normal(0, 0.3, n)
+    initial_bh = mbh.copy()
+    reservoir = np.zeros(n); total_in = np.zeros(n); lost_sn = np.zeros(n); lost_agn = np.zeros(n); radiated = np.zeros(n)
     lx_in = np.zeros(n)  # log das flutuacoes (Ornstein-Uhlenbeck)
     lx_bh = np.zeros(n)
     corr_in, corr_bh = 1.0e8, 1.0e7
@@ -116,13 +120,24 @@ def run(sigma, eps_bh, mode, rng, seed_mass=1e5, *, coupling=1.0, dt=None, recor
             mdot_agn = 2 * EPS_F * L_cgs / (sigma * KMS) ** 2 / MSUN * YR
         sinks = (1 - R_RET) * sfr + eta_sn * sfr + mdot_bh + mdot_agn
         # nao remover mais gas do que existe
-        avail = mg + mdot_in * dt
+        returned = np.minimum(reservoir, reservoir * dt / recycle_tau) if recycle_sn else 0.0
+        avail = mg + mdot_in * dt + returned
+        reservoir -= returned
         scale = np.where(sinks * dt > avail, avail / np.maximum(sinks * dt, 1e-30), 1.0)
         sfr *= scale; mdot_bh *= scale; mdot_agn *= scale
         mg = avail - ((1 - R_RET) * sfr + eta_sn * sfr + mdot_bh + mdot_agn) * dt
         mg = np.maximum(mg, 0.0)
         ms += (1 - R_RET) * sfr * dt
         mbh += (1 - EPS_R) * mdot_bh * dt
+        if audit_budget or recycle_sn:
+            wind = eta_sn * sfr * dt
+            if recycle_sn:
+                reservoir += wind
+            else:
+                lost_sn += wind
+            total_in += mdot_in * dt
+            lost_agn += mdot_agn * dt
+            radiated += EPS_R * mdot_bh * dt
         e_agn += L_cgs * dt * YR
         if record_history and k % rec_every == 0:
             hist["t"].append(t)
@@ -130,7 +145,10 @@ def run(sigma, eps_bh, mode, rng, seed_mass=1e5, *, coupling=1.0, dt=None, recor
             hist["lam"].append(mdot_bh / mdot_edd(mbh))
             hist["mg"].append(mg.copy())
     hist = {k: np.array(v) for k, v in hist.items()}
-    return dict(mbh=mbh, ms=ms, mg=mg, e_agn=e_agn, hist=hist)
+    result = dict(mbh=mbh, ms=ms, mg=mg, e_agn=e_agn, hist=hist)
+    if audit_budget or recycle_sn:
+        result["budget"] = dict(inflow=total_in, reservoir=reservoir, lost_sn=lost_sn, lost_agn=lost_agn, radiated=radiated, initial_bh=initial_bh)
+    return result
 
 
 def king_mass(sigma, f_g=0.16):
