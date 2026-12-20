@@ -1,0 +1,11 @@
+98x64 am=0.0 alpha=1.0 0.5/5.0 periods 4.1s
+98x64 am=0.0 alpha=1.0 1.0/5.0 periods 7.5s
+98x64 am=0.0 alpha=1.0 1.5/5.0 periods 10.5s
+98x64 am=0.0 alpha=1.0 2.0/5.0 periods 13.5s
+98x64 am=0.0 alpha=1.0 2.5/5.0 periods 16.2s
+98x64 am=0.0 alpha=1.0 3.0/5.0 periods 18.8s
+98x64 am=0.0 alpha=1.0 3.5/5.0 periods 21.8s
+98x64 am=0.0 alpha=1.0 4.0/5.0 periods 24.9s
+98x64 am=0.0 alpha=1.0 4.5/5.0 periods 28.0s
+98x64 am=0.0 alpha=1.0 5.0/5.0 periods 31.3s
+{"nr": 98, "nphi": 64, "am": 0.0, "alpha": 1.0, "cfl": 0.35, "source_sha256": "a293490d1731a0988727af26a82d83837e14c195d190296526fe36337d12ab93", "sink_face": 0.06, "cut_face": 0.3, "sink_cells": 1, "cut_cells": 13, "complete": true, "target_periods": 5.0, "periods_reached": 5.0, "steps": 21978, "elapsed_seconds": 31.276632701999915, "min_density_chunk_ends": 0.004259515350812434, "radial_edges": [0.04, 0.06, 0.1, 0.14, 0.2, 0.3, 0.5, 1.0, 2.0], "windows": {"1.5-2.5": {"complete": true, "window_start": 1.5, "window_end": 2.5, "window_time": 7.5398223686155035, "initial_mass": 0.45338885828950987, "initial_J": 0.08843122404982977, "delta_M": 0.10538482961952039, "delta_J": 0.019192251846715122, "outer_M": -0.2276539980848219, "outer_J": -0.06727775358846835, "inner_M": 0.0, "inner_J": 0.0, "gravity_torque": 0.0, "sink_M": 0.1222691684652987, "sink_J": 0.005637449596142519, "floor_M": 0.0, "viscous_J": 0.04244805214561065, "dissipation_global": 0.44023569686802244, "mass_closure_rel": -6.1830216731714975e-15, "J_closure_rel": -7.061990355349522e-16}, "4-5": {"complete": true, "window_start": 4.0, "window_end": 5.0, "window_time": 7.5398223686155035, "initial_mass": 0.6629235293291313, "initial_J": 0.12576229130587915, "delta_M": 0.030403969543902676, "delta_J": 0.004801876589732218, "outer_M": -0.21743425438081526, "outer_J": -0.06418612218545194, "inner_M": 0.0, "inner_J": 0.0, "gravity_torque": 0.0, "sink_M": 0.18703028483691314, "sink_J": 0.008622060107620977, "floor_M": 0.0, "viscous_J": 0.05076218548809873, "dissipation_global": 0.4224760764790311, "mass_closure_rel": 8.373688483713088e-16, "J_closure_rel": -1.6552403344092495e-16}}}

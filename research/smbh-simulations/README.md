@@ -298,3 +298,28 @@ e repetir com `--am 0`. Ele altera o domínio interno e a área do sink,
 não isola uma única condição física. `audit_d34.py` verifica os
 artefatos registrados e os critérios; `polar_radial_profiles.py` gera
 perfis instantâneos dos checkpoints D4 locais, não médias temporais.
+
+## D5 e E — transporte viscoso experimental e r-z
+
+```sh
+python 03_bar_inflow/viscosity_validation.py --output results/d5_validation_repro.json
+python 03_bar_inflow/viscosity_experiment.py --nr 98 --nphi 64 --am .04 --alpha .1 --periods 5 \
+  --checkpoint data/d5_example.npz --output results/d5_example_repro.json
+# repetir com controles --am 0, alpha 0 e 1; malha fina 196x128, alpha 1.
+# --resume permite estender checkpoint de 2.5 a 5 com os mesmos parâmetros.
+python 03_bar_inflow/audit_d5.py
+python 02_hydro/axisym_validation.py --suite sedov --output results/e1_sedov_repro.json
+python 02_hydro/axisym_validation.py --suite atmosphere --output results/e1_atmosphere_repro.json
+```
+
+E2 é código experimental bloqueado, não execução de feedback validada.
+`04_feedback_geometry/axisym_feedback.py` pode interromper no caso
+cinético. Os resultados originais e logs e2_80/e2_160 se referem
+ao solver prefixo E2 antes do fallback; o código atual contém a
+tentativa de fallback. O diagnóstico sem gravidade executa por
+`python 04_feedback_geometry/axisym_diagnostic.py results/e2_nogravity_repro.json`.
+A versão pré-fallback está preservada em
+`02_hydro/axisym_hydro_e1_reference.py` e
+`04_feedback_geometry/axisym_feedback_e1_reference.py`;
+os arquivos de E1 original e regressão e2_audit.json preservam
+as evidências. Leia os protocolos e RETORNO_CODEX.md.

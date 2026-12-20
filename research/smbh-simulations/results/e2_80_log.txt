@@ -1,0 +1,16 @@
+{"n": 80, "mode": "control", "steps": 597, "rejected_steps": 0, "elapsed_seconds": 1.0981039970001802, "injected_mass_hemi": 0.0, "injected_energy_hemi": 0.0, "injected_potential_energy_hemi": 0.0, "injection_volume_hemi": 0.0, "boundary_mass": 0.0, "boundary_energy_total": 0.0, "closure": [0.0, 0.0]}
+{"n": 80, "mode": "iso_thermal", "steps": 2476, "rejected_steps": 0, "elapsed_seconds": 3.4981121790001453, "injected_mass_hemi": 0.004, "injected_energy_hemi": 0.05, "injected_potential_energy_hemi": -0.008930146143906465, "injection_volume_hemi": 0.0002761165418194155, "boundary_mass": 0.01852882042244503, "boundary_energy_total": 0.03448418146235521, "closure": [2.244867369444128e-16, 1.38777878075369e-15]}
+{"mode": "iso_thermal", "R0p5": {"raw_retention": 0.22365108242170034, "corrected_retention": 0.4022540052998297, "thermal_excess": -0.22519110259933564, "kinetic_excess": 0.03039688898636666, "potential_excess": 0.41844529603466935}, "escape": 0.6896836292471042}
+Traceback (most recent call last):
+  File "./04_feedback_geometry/axisym_feedback.py", line 81, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "./04_feedback_geometry/axisym_feedback.py", line 77, in main
+    U,info,geom=run(a.n,mode);info["diagnostics"]=diagnose(U,C,info,ctrl,geom)
+                ^^^^^^^^^^^^^
+  File "./04_feedback_geometry/axisym_feedback.py", line 31, in run
+    U,b,ns,nr=A.evolve(U,r,rf,z,zf,phi,pr,pz,gr,gz,G,False,0.,TON,.3,src,TON)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./02_hydro/axisym_hydro.py", line 112, in evolve
+    if dt<1e-12:raise ValueError("step collapsed")
+ValueError: step collapsed

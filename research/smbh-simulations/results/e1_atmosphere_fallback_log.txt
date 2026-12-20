@@ -1,0 +1,5 @@
+{"n": 80, "mode": "atmosphere", "t": 0.4, "closure": [1.122433684722064e-16, 0.0], "steps": 198, "rejected_steps": 0, "fallback_steps": 0, "min_density": 0.0050788032189889865, "min_pressure": 0.0025185742207042686, "Mach_rms": 0.0008880981106590089}
+{"n": 80, "mode": "atmosphere", "t": 1.2, "closure": [0.0, 0.0], "steps": 597, "rejected_steps": 0, "fallback_steps": 0, "min_density": 0.005095318948778559, "min_pressure": 0.002517752200680454, "Mach_rms": 0.0010815107255338094}
+{"n": 160, "mode": "atmosphere", "t": 0.4, "closure": [0.0, 0.0], "steps": 391, "rejected_steps": 0, "fallback_steps": 0, "min_density": 0.005031791703506284, "min_pressure": 0.0025030200963986524, "Mach_rms": 0.00028919015363644237}
+{"n": 160, "mode": "atmosphere", "t": 1.2, "closure": [0.0, 1.6468292208650314e-16], "steps": 1175, "rejected_steps": 0, "fallback_steps": 0, "min_density": 0.0050417731557111265, "min_pressure": 0.002502789177977565, "Mach_rms": 0.0003184923335350569}
+GATE True

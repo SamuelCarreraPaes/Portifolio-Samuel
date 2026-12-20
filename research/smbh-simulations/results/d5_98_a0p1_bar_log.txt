@@ -1,0 +1,11 @@
+98x64 am=0.04 alpha=0.1 0.5/5.0 periods 4.2s
+98x64 am=0.04 alpha=0.1 1.0/5.0 periods 6.7s
+98x64 am=0.04 alpha=0.1 1.5/5.0 periods 9.2s
+98x64 am=0.04 alpha=0.1 2.0/5.0 periods 12.6s
+98x64 am=0.04 alpha=0.1 2.5/5.0 periods 15.2s
+98x64 am=0.04 alpha=0.1 3.0/5.0 periods 18.0s
+98x64 am=0.04 alpha=0.1 3.5/5.0 periods 20.9s
+98x64 am=0.04 alpha=0.1 4.0/5.0 periods 24.2s
+98x64 am=0.04 alpha=0.1 4.5/5.0 periods 26.9s
+98x64 am=0.04 alpha=0.1 5.0/5.0 periods 29.0s
+{"nr": 98, "nphi": 64, "am": 0.04, "alpha": 0.1, "cfl": 0.35, "source_sha256": "a293490d1731a0988727af26a82d83837e14c195d190296526fe36337d12ab93", "sink_face": 0.06, "cut_face": 0.3, "sink_cells": 1, "cut_cells": 13, "complete": true, "target_periods": 5.0, "periods_reached": 5.0, "steps": 19621, "elapsed_seconds": 29.032947090000107, "min_density_chunk_ends": 1e-06, "radial_edges": [0.04, 0.06, 0.1, 0.14, 0.2, 0.3, 0.5, 1.0, 2.0], "windows": {"1.5-2.5": {"complete": true, "window_start": 1.5, "window_end": 2.5, "window_time": 7.5398223686155035, "initial_mass": 0.41163291529975715, "initial_J": 0.08881956795070106, "delta_M": 0.1294431708510308, "delta_J": 0.019979417488622725, "outer_M": -0.13592565942262608, "outer_J": -0.025586990144208926, "inner_M": 0.0014612041193787489, "inner_J": 5.956334239223827e-05, "gravity_torque": -0.0033289732085772517, "sink_M": 0.005021294754584506, "sink_J": 0.0002836178049127033, "floor_M": 1.0302368023057177e-08, "viscous_J": 0.0019354182997040389, "dissipation_global": 0.04232560022641625, "mass_closure_rel": -1.1622170424936915e-16, "J_closure_rel": 3.4179023305364446e-16}, "4-5": {"complete": true, "window_start": 4.0, "window_end": 5.0, "window_time": 7.5398223686155035, "initial_mass": 0.6666298520748056, "initial_J": 0.12415164818857566, "delta_M": 0.056281643271872794, "delta_J": 0.0071831331245153784, "outer_M": -0.07625410742916032, "outer_J": -0.012276041898679849, "inner_M": 0.006256606560929687, "inner_J": 0.0002620890775029255, "gravity_torque": -0.002727139388556439, "sink_M": 0.013715857596358011, "sink_J": 0.0008100125277208741, "floor_M": 0.0, "viscous_J": 0.0012936677803842575, "dissipation_global": 0.04378235703993465, "mass_closure_rel": 2.5762066248187224e-16, "J_closure_rel": 1.9910979752054712e-16}}}

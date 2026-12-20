@@ -1,0 +1,9 @@
+collapse t, dt, steps, rejects, fallback 0.25384699746145734 8.263305324178691e-13 563 266 66 rho_min 0.004326259749312745 p_min 1.5265566588595905e-16
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "./04_feedback_geometry/axisym_feedback.py", line 31, in run
+    U,b,ns,nr,nf=A.evolve(U,r,rf,z,zf,phi,pr,pz,gr,gz,G,False,0.,TON,.3,src,TON)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./02_hydro/axisym_hydro.py", line 116, in evolve
+    raise ValueError("step collapsed")
+ValueError: step collapsed

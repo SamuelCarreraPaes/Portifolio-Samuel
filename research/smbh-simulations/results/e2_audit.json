@@ -1,0 +1,74 @@
+{
+  "E1": {
+    "sedov": {
+      "pass": true,
+      "fallback_regression_same_metrics": true,
+      "fallback_steps": 0
+    },
+    "atmosphere": {
+      "pass": true,
+      "fallback_regression_same_metrics": true,
+      "fallback_steps": 0
+    }
+  },
+  "E2": {
+    "complete": false,
+    "factorial_gate": "not_evaluable",
+    "original": {
+      "80": {
+        "completed_modes": [
+          "control",
+          "iso_thermal"
+        ],
+        "failed_mode": "iso_kinetic",
+        "error": "step collapsed",
+        "iso_thermal_R0p5": 0.4022540052998297
+      },
+      "160": {
+        "completed_modes": [
+          "control",
+          "iso_thermal"
+        ],
+        "failed_mode": "iso_kinetic",
+        "error": "step collapsed",
+        "iso_thermal_R0p5": 0.4336634127152735
+      }
+    },
+    "fallback_diagnostic": {
+      "complete": false
+    },
+    "gravity_off": {
+      "gravity": false,
+      "mode": "iso_kinetic",
+      "n": 80,
+      "complete": true,
+      "steps": 8159,
+      "fallback_steps": 256,
+      "rejected_steps": 256,
+      "closure": [
+        -1.0663120004859606e-15,
+        -4.163336342344337e-15
+      ],
+      "min_pressure": 0.00012650219931742527,
+      "elapsed": 12.50604814799999
+    },
+    "first_order_diagnostic": {
+      "n": 80,
+      "mode": "iso_kinetic",
+      "complete": false,
+      "t_reached": 0.25384699746145734,
+      "pressure_min": 1.5265566588595905e-16,
+      "fallback_steps": 66,
+      "rejected_steps": 266
+    },
+    "original_diagnostic": {
+      "n": 80,
+      "mode": "iso_kinetic",
+      "complete": false,
+      "t_reached": 0.031887859214658996,
+      "pressure_min": 3.207804392483619e-13,
+      "rejected_steps": 281
+    },
+    "conclusion": "Cold kinetic case remains blocked with gravity; gravity-off isolation passed, so dependence on gravity or resulting flow is evidenced, not exclusive cause."
+  }
+}

@@ -408,3 +408,140 @@ Checkpoints binários D4 foram guardados localmente em data/
 para verificação/reinício e não enviados ao repositório. Os
 perfis derivados, resultados JSON, logs, protocolos e código
 permitem reproduzir as rodadas. Não editar nem publicar manuscritos.
+
+# Continuação D5/E — 20/12/2026
+
+Base f56439bc5fe3ef1f2024b67770b2f31d6bfe6b0c.
+Protocolos prévios D5, E1, E2 em PROTOCOLO_D5.md,
+02_hydro/PROTOCOLO_E.md e 04_feedback_geometry/PROTOCOLO_E2.md.
+Nenhuma calibração observacional nova.
+
+## D5a — cisalhamento radial conservativo
+
+Implementação polar_viscosity.py separada de polar_hydro.py.
+Fluxo radial de momento angular F_v=-r³ Sigma nu dOmega/dr,
+Sigma de face harmônica, nu=alpha c_s²/Omega_circ;
+torque viscoso nulo nas fronteiras. Lei experimental de tensão
+r-phi, não viscosidade Navier–Stokes completa; sem tensões
+normais, aquecimento explícito (isotérmico), MHD, SG.
+Referências: Lynden-Bell & Pringle (1974), DOI 10.1093/mnras/168.3.603;
+Kim & Stone (2012), https://arxiv.org/abs/1204.0073.
+Motivação qualitativa, não reprodução de MHD.
+
+viscosity_validation.py: sólido sem fluxo, fluxo positivo para
+Omega decrescente, dissipação não negativa, difusão analítica
+J1(kr)/r exp(-nu*k²*t) em anel com torque zero nas faces.
+Erros L1 relativos 6,04246e-4, 1,51048e-4, 3,77614e-5
+em 32/64/128; ordem 2,00002. CFL fino .2 vs .4: 3,826e-10
+de diferença relativa. Energia rotacional decresce em cada passo;
+J global fecha <2e-15. Quatro regressões invíscidas bit a bit.
+Também reproduzimos todos os campos do orçamento D4 (98x64,
+ambos modos) exatamente na janela 1,5–2,5 para alpha=0.
+Gate D5a passa.
+
+## D5b — oito cenários a cinco períodos (duas janelas)
+
+98x64: 3 alphas, barra/controle. 196x128: alpha=1, barra/controle.
+Todos os oito atingiram 5 períodos; os dois finos foram
+retomados dos checkpoints de 2,5 períodos, cópias intermediárias
+JSON preservadas. Checkpoints locais não publicados. Todas
+as janelas fecham M/J <1e-9 e piso relativo <1e-5.
+Tabela de captura M_sink integrada por janela (unidades de código):
+
+| malha | alpha | janela | controle | barra | excesso |
+|---|---:|---|---:|---:|---:|
+| 98x64 | 0 | 1,5–2,5 | .00520765 | .00294964 | -.00225800 |
+| 98x64 | .1 | 1,5–2,5 | .00644875 | .00502129 | -.00142746 |
+| 98x64 | 1 | 1,5–2,5 | .12226917 | .11891561 | -.00335355 |
+| 196x128 | 1 | 1,5–2,5 | .12112629 | .08921055 | -.03191575 |
+| 98x64 | 0 | 4–5 | .00017057 | .00009636 | -.00007421 |
+| 98x64 | .1 | 4–5 | .00768318 | .01371586 | +.00603268 |
+| 98x64 | 1 | 4–5 | .18703028 | .24380566 | +.05677538 |
+| 196x128 | 1 | 4–5 | .18579969 | .22608619 | +.04028650 |
+
+A janela antiga mostra excesso negativo para todos os alphas
+testados, inclusive quando a viscosidade eleva muito a captura
+em ambos os modos. Na janela 4–5 o excesso positivo aparece
+para alpha=.1 e 1 na malha grossa e para alpha=1 na fina.
+Para alpha=1 a barra aumenta captura 30,36% (grossa) e 21,68%
+(fina) na janela tardia. Para .1 o aumento é 78,52% na grossa;
+não há resultado fino para .1, não chamar de convergência.
+Interação versus alpha=0 explicitada em d5_audit.json.
+Na malha fina tardia, excesso de massa entrando em .30
+é +.06471877, torque gravitacional -.00566874, excesso de
+massa armazenada +.02443227, excesso J advectivo de entrada
+-.00509448; fluxo viscoso de J para fora é .03523573 (barra)
+e .05083900 (controle). Fluxo físico parametrizado não é
+torque externo; J advectivo contém a discretização hidro.
+
+Gate D5b REPROVADO: para alpha=1, janela antiga, excesso
+negativo e diferença relativa coarse/fine 89,49% no sink;
+janela tardia, sinais concordam, mas diferença sink 40,93%,
+fluxo de entrada 16,19%, torque 20,58% (todos >10%).
+O sinal tardio constitui evidência qualitativa dentro deste
+modelo, não estimativa convergida de acreção. Alpha=1 é
+extremo, não calibrado. Nenhuma terceira malha, nenhum
+MHD/autogravidade, nenhuma inferência observacional.
+Próximo D: convergência alpha=.1 e duração de vários tempos
+viscosos, estudar stress tensor completo, física central e limites
+de sink; não calibrar alpha para obter sinal desejado.
+
+## E1 — solver Euler axisimétrico
+
+02_hydro/axisym_hydro.py, axisym_validation.py. Volumes 3D
+do hemisfério, HLL/MC/SSP-RK2, energia total gas+Phi, fluxo
+de massa e energia nas fronteiras, sem piso; equador refletor,
+eixo com área zero. Não representa precessão nem rotação.
+Uniforme estático, Sedov esférico e atmosfera logarítmica.
+Sedov referência R=1.15*t^.4; Rosswog 2020,
+https://academic.oup.com/mnras/article/498/3/4230/5897370 .
+Energia depositada .5 hemisférica, total esférica 1.
+
+| malha | expoente | erro RMS raio | máximo desvio angular RMS |
+|---|---:|---:|---:|
+| 80x80 | .384469 | 4,833% | 1,405% |
+| 160x160 | .391032 | 2,831% | .740% |
+
+Fechamento máximo M/E 8,88e-16 (Sedov); todos os gates
+passam. Atmosfera t=1.2, Mach RMS .00108151 (80) e .00031849
+(160), com fechamento máx. 1,65e-16. Não há pisos.
+Após fallback E2 descrito abaixo, ambos E1 repetidos:
+todos os campos numéricos idênticos (excluindo tempos e
+campo extra fallback_steps=0). E1 aprovado para os testes,
+não validado para jatos frios de alto Mach.
+
+## E2 — tentativa fatorial e bloqueio de positividade
+
+04_feedback_geometry/axisym_feedback.py: 2x2 térmico/cinético
+e esfera/cilindro, mais controle em cada malha, potência e
+massa iguais, normalização de energia potencial de massa
+adicionada explícita. Controle e iso térmico concluídos
+nas duas resoluções. Resultados parciais e logs e2_80/e2_160,
+não há pares completos para contraste. Iso térmico R=.5
+retenção corrigida pode ser consultada nos respectivos JSONs
+mas não comparada com jato não executado. Iso cinético
+falha nas duas malhas por colapso de passo. Diagnóstico
+80: t=.031887859, pressão 3,2078e-13, 281 rejeições.
+Hipótese MUSCL de alto Mach: fallback de passo inteiro
+para HLL de primeira ordem quando estágio inválido sem
+piso, pré-registrado em E2a. Reexecutado 80: avança até
+t=.253846997, 563 passos, 66 fallback, 266 rejeições,
+pressão 1,53e-16; volta a falhar. Não promover E2 nem
+completar por injeção de energia artificial. O fallback
+permanece como implementação experimental; E1 não o usa.
+Diagnóstico sem gravidade (mesmo perfil de densidade/pressão,
+que deixa de ser hidrostático): iso cinético 80 completa
+1,2, 8159 passos, 256 fallback/rejeições, pressão mínima
+final .00012650, fechamento M/E <5e-15. Isso indica
+dependência do potencial/estado gerado por ele, não prova
+que o acoplamento gravitacional discreto é a única causa.
+Arquivos e2_diagnostic_log e e2_fallback_diagnostic_log
+documentam falhas; e2_nogravity_diagnostic.json e e2_audit.json
+consolidam. Prefixos locais de traceback removidos na
+publicação, mantendo mensagens de erro e valores.
+E2 bloqueado. Próxima intervenção: investigar o trabalho
+gravitacional discreto em escoamento frio e teste
+gravitacional de queda livre com energia interna conservada
+e positividade; derivar acoplamento consistente de força e
+trabalho, validar em alta Mach sem adição de energia artificial,
+repetir E1 e E2 completos. C e B não resolvidos, F bloqueado.

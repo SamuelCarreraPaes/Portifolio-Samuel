@@ -1,0 +1,11 @@
+98x64 am=0.04 alpha=1.0 0.5/5.0 periods 4.5s
+98x64 am=0.04 alpha=1.0 1.0/5.0 periods 8.4s
+98x64 am=0.04 alpha=1.0 1.5/5.0 periods 11.1s
+98x64 am=0.04 alpha=1.0 2.0/5.0 periods 14.3s
+98x64 am=0.04 alpha=1.0 2.5/5.0 periods 17.4s
+98x64 am=0.04 alpha=1.0 3.0/5.0 periods 20.4s
+98x64 am=0.04 alpha=1.0 3.5/5.0 periods 24.4s
+98x64 am=0.04 alpha=1.0 4.0/5.0 periods 28.0s
+98x64 am=0.04 alpha=1.0 4.5/5.0 periods 31.1s
+98x64 am=0.04 alpha=1.0 5.0/5.0 periods 34.2s
+{"nr": 98, "nphi": 64, "am": 0.04, "alpha": 1.0, "cfl": 0.35, "source_sha256": "a293490d1731a0988727af26a82d83837e14c195d190296526fe36337d12ab93", "sink_face": 0.06, "cut_face": 0.3, "sink_cells": 1, "cut_cells": 13, "complete": true, "target_periods": 5.0, "periods_reached": 5.0, "steps": 22110, "elapsed_seconds": 34.21114784300016, "min_density_chunk_ends": 0.004259515350812434, "radial_edges": [0.04, 0.06, 0.1, 0.14, 0.2, 0.3, 0.5, 1.0, 2.0], "windows": {"1.5-2.5": {"complete": true, "window_start": 1.5, "window_end": 2.5, "window_time": 7.5398223686155035, "initial_mass": 0.5620549529920417, "initial_J": 0.11497421432059646, "delta_M": 0.22243536109064277, "delta_J": 0.03786487003347622, "outer_M": -0.34135097559223165, "outer_J": -0.08287510545472324, "inner_M": 0.0, "inner_J": 0.0, "gravity_torque": -0.004104276328985303, "sink_M": 0.11891561450158888, "sink_J": 0.00548423080933449, "floor_M": 0.0, "viscous_J": 0.03542172828292723, "dissipation_global": 0.42249880516848526, "mass_closure_rel": 0.0, "J_closure_rel": 1.5087935031586026e-17}, "4-5": {"complete": true, "window_start": 4.0, "window_end": 5.0, "window_time": 7.5398223686155035, "initial_mass": 0.9577044117426211, "initial_J": 0.18101401409750578, "delta_M": 0.027872184229121744, "delta_J": 0.0032804081761391712, "outer_M": -0.27167784607825524, "outer_J": -0.057900317311425184, "inner_M": 0.0, "inner_J": 0.0, "gravity_torque": -0.004501857293727091, "sink_M": 0.24380566184913308, "sink_J": 0.011233995023065345, "floor_M": 0.0, "viscous_J": 0.038884056818493516, "dissipation_global": 0.3952098703781951, "mass_closure_rel": -4.3472038880648024e-16, "J_closure_rel": -3.3541779603032875e-16}}}

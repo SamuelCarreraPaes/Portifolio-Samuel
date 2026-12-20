@@ -1,0 +1,80 @@
+{
+  "n": 160,
+  "control": {
+    "n": 160,
+    "mode": "control",
+    "steps": 1175,
+    "rejected_steps": 0,
+    "elapsed_seconds": 7.663627512999938,
+    "injected_mass_hemi": 0.0,
+    "injected_energy_hemi": 0.0,
+    "injected_potential_energy_hemi": 0.0,
+    "injection_volume_hemi": 0.0,
+    "boundary_mass": 0.0,
+    "boundary_energy_total": 0.0,
+    "closure": [
+      0.0,
+      1.6468292208650314e-16
+    ]
+  },
+  "runs": {
+    "iso_thermal": {
+      "n": 160,
+      "mode": "iso_thermal",
+      "steps": 5040,
+      "rejected_steps": 0,
+      "elapsed_seconds": 28.576754503999837,
+      "injected_mass_hemi": 0.004,
+      "injected_energy_hemi": 0.05,
+      "injected_potential_energy_hemi": -0.008926060988849922,
+      "injection_volume_hemi": 0.0002761165418194155,
+      "boundary_mass": 0.01838433907864747,
+      "boundary_energy_total": 0.03407633841699188,
+      "closure": [
+        2.8063030837441394e-16,
+        0.0
+      ],
+      "diagnostics": {
+        "radii": {
+          "0.3": {
+            "raw_retention": 0.19240982992613584,
+            "corrected_retention": 0.3709310497031343,
+            "thermal_excess": -0.1254443564974748,
+            "kinetic_excess": 0.004140205466420339,
+            "potential_excess": 0.3137139809571903
+          },
+          "0.5": {
+            "raw_retention": 0.25514219293827506,
+            "corrected_retention": 0.4336634127152735,
+            "thermal_excess": -0.22858811758264838,
+            "kinetic_excess": 0.014669939190878336,
+            "potential_excess": 0.4690603713300452
+          },
+          "0.9": {
+            "raw_retention": 0.14349604648038378,
+            "corrected_retention": 0.32201726625738225,
+            "thermal_excess": -0.3608817752659833,
+            "kinetic_excess": 0.02673160192709648,
+            "potential_excess": 0.47764621981927063
+          },
+          "10.0": {
+            "raw_retention": 0.13995201188316403,
+            "corrected_retention": 0.31847323166016245,
+            "thermal_excess": -0.37396949339841007,
+            "kinetic_excess": 0.02897737659463379,
+            "potential_excess": 0.4849441286869405
+          }
+        },
+        "excess_escape": 0.6815267683398376,
+        "energy_closure_injected_scale": 1.0,
+        "mass_core_frac_removed": 0.985354310125637,
+        "entropy_core_excess": 4.991735246199187,
+        "velocity_rms_R0p5": 0.5850767691088187,
+        "control_velocity_rms_R0p5": 0.0002527086397762946,
+        "anis_heating_contrast": 0.40013456912660705,
+        "polar_temp_excess": 1.7209457224207378,
+        "equatorial_temp_excess": 0.737311877053076
+      }
+    }
+  }
+}

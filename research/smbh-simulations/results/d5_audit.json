@@ -1,0 +1,241 @@
+{
+  "validation_pass": true,
+  "order": 2.0000183841821526,
+  "coarse": {
+    "0": {
+      "1.5-2.5": {
+        "complete": true,
+        "control_sink": 0.005207646236051137,
+        "bar_sink": 0.002949642611700897,
+        "excess": {
+          "sink_M": -0.0022580036243502397,
+          "inner_M": -0.0004581620767198504,
+          "viscous_J": 0.0,
+          "delta_M": 0.12011101995990542,
+          "delta_J": 0.017949936105191966,
+          "gravity_torque": -0.003248291070843623,
+          "removed_M": -0.00271616570107009,
+          "inward_M": 0.11739475452978135,
+          "inward_J": 0.021024726686617964
+        },
+        "control_viscous_J": 0.0,
+        "bar_viscous_J": 0.0,
+        "floor_fraction_max": 2.4581026413253223e-07,
+        "closure_max": 3.7576642207837046e-15
+      },
+      "4-5": {
+        "complete": true,
+        "control_sink": 0.00017057046202840524,
+        "bar_sink": 9.636281253674927e-05,
+        "excess": {
+          "sink_M": -7.420764949165598e-05,
+          "inner_M": -1.2633599950182285e-06,
+          "viscous_J": 0.0,
+          "delta_M": 0.04813157869401291,
+          "delta_J": 0.005989105523673703,
+          "gravity_torque": -0.0027027766562736787,
+          "removed_M": -7.54710094866742e-05,
+          "inward_M": 0.048056071450333436,
+          "inward_J": 0.008686384642831288
+        },
+        "control_viscous_J": 0.0,
+        "bar_viscous_J": 0.0,
+        "floor_fraction_max": 8.777332154904692e-08,
+        "closure_max": 1.3416046104036687e-15
+      }
+    },
+    "0p1": {
+      "1.5-2.5": {
+        "complete": true,
+        "control_sink": 0.006448754820993837,
+        "bar_sink": 0.005021294754584506,
+        "excess": {
+          "sink_M": -0.0014274600664093313,
+          "inner_M": 0.0012081160006313834,
+          "viscous_J": -0.0008966213833432766,
+          "delta_M": 0.11765595216067248,
+          "delta_J": 0.017692143363137555,
+          "gravity_torque": -0.0033289732085772517,
+          "removed_M": -0.00021934406577794798,
+          "inward_M": 0.11743659779252688,
+          "inward_J": 0.020116673210687677
+        },
+        "control_viscous_J": 0.0028320396830473155,
+        "bar_viscous_J": 0.0019354182997040389,
+        "floor_fraction_max": 2.5028047175369443e-08,
+        "closure_max": 1.957931647141385e-15,
+        "interaction_vs_alpha0": {
+          "sink_M": 0.0008305435579409083,
+          "removed_M": 0.002496821635292142,
+          "inward_M": 4.1843262745533405e-05,
+          "delta_M": -0.002455067799232935
+        }
+      },
+      "4-5": {
+        "complete": true,
+        "control_sink": 0.0076831812028497,
+        "bar_sink": 0.013715857596358011,
+        "excess": {
+          "sink_M": 0.006032676393508312,
+          "inner_M": 0.0059781909705799285,
+          "viscous_J": -0.0017533006194189597,
+          "delta_M": 0.045034315129372116,
+          "delta_J": 0.004964489265122912,
+          "gravity_torque": -0.002727139388556439,
+          "removed_M": 0.01201086736408824,
+          "inward_M": 0.0570451824934602,
+          "inward_J": 0.006594032991237456
+        },
+        "control_viscous_J": 0.003046968399803217,
+        "bar_viscous_J": 0.0012936677803842575,
+        "floor_fraction_max": 0.0,
+        "closure_max": 6.262013397986141e-16,
+        "interaction_vs_alpha0": {
+          "sink_M": 0.006106884042999968,
+          "removed_M": 0.012086338373574914,
+          "inward_M": 0.008989111043126767,
+          "delta_M": -0.0030972635646407953
+        }
+      }
+    },
+    "1": {
+      "1.5-2.5": {
+        "complete": true,
+        "control_sink": 0.1222691684652987,
+        "bar_sink": 0.11891561450158888,
+        "excess": {
+          "sink_M": -0.0033535539637098155,
+          "inner_M": 0.0,
+          "viscous_J": -0.007026323862683419,
+          "delta_M": 0.11705053147112238,
+          "delta_J": 0.018672618186761095,
+          "gravity_torque": -0.004104276328985303,
+          "removed_M": -0.0033535539637098155,
+          "inward_M": 0.11369697750740976,
+          "inward_J": 0.015597351866254883
+        },
+        "control_viscous_J": 0.04244805214561065,
+        "bar_viscous_J": 0.03542172828292723,
+        "floor_fraction_max": 0.0,
+        "closure_max": 6.1830216731714975e-15,
+        "interaction_vs_alpha0": {
+          "sink_M": -0.0010955503393595759,
+          "removed_M": -0.0006373882626397255,
+          "inward_M": -0.00369777702237159,
+          "delta_M": -0.003060488488783042
+        }
+      },
+      "4-5": {
+        "complete": true,
+        "control_sink": 0.18703028483691314,
+        "bar_sink": 0.24380566184913308,
+        "excess": {
+          "sink_M": 0.056775377012219935,
+          "inner_M": 0.0,
+          "viscous_J": -0.011878128669605213,
+          "delta_M": -0.002531785314780932,
+          "delta_J": -0.0015214684135930467,
+          "gravity_torque": -0.004501857293727091,
+          "removed_M": 0.056775377012219935,
+          "inward_M": 0.054243591697439975,
+          "inward_J": -0.00628580487402676
+        },
+        "control_viscous_J": 0.05076218548809873,
+        "bar_viscous_J": 0.038884056818493516,
+        "floor_fraction_max": 0.0,
+        "closure_max": 8.373688483713088e-16,
+        "interaction_vs_alpha0": {
+          "sink_M": 0.05684958466171159,
+          "removed_M": 0.05685084802170661,
+          "inward_M": 0.0061875202471065385,
+          "delta_M": -0.05066336400879384
+        }
+      }
+    }
+  },
+  "fine": {
+    "1.5-2.5": {
+      "complete": true,
+      "control_sink": 0.12112629357091474,
+      "bar_sink": 0.08921054518790393,
+      "excess": {
+        "sink_M": -0.03191574838301081,
+        "inner_M": 2.8280141279361703e-09,
+        "viscous_J": -0.012298903372401762,
+        "delta_M": 0.16947789987048562,
+        "delta_J": 0.029104620356356303,
+        "gravity_torque": -0.005286710058516955,
+        "removed_M": -0.03191574555499668,
+        "inward_M": 0.13756215431548222,
+        "inward_J": 0.020688533123991076
+      },
+      "control_viscous_J": 0.0424420330027896,
+      "bar_viscous_J": 0.030143129630387837,
+      "floor_fraction_max": 0.0,
+      "closure_max": 1.2924542908083643e-14,
+      "interaction_vs_alpha0": {
+        "sink_M": -0.029971985182539743,
+        "removed_M": -0.02969023777005701,
+        "inward_M": 0.06912356702952643,
+        "delta_M": 0.09881366284893678
+      }
+    },
+    "4-5": {
+      "complete": true,
+      "control_sink": 0.18579969177651337,
+      "bar_sink": 0.2260861918222514,
+      "excess": {
+        "sink_M": 0.04028650004573803,
+        "inner_M": 1.235561278486742e-09,
+        "viscous_J": -0.015603270009264508,
+        "delta_M": 0.02443227252711022,
+        "delta_J": 0.0030010698772276467,
+        "gravity_torque": -0.005668735812817823,
+        "removed_M": 0.040286501281299306,
+        "inward_M": 0.06471877380841726,
+        "inward_J": -0.005094477454233012
+      },
+      "control_viscous_J": 0.05083900499510982,
+      "bar_viscous_J": 0.03523573498584531,
+      "floor_fraction_max": 0.0,
+      "closure_max": 9.835361732630753e-15
+    }
+  },
+  "D4_full_window_regression": {
+    "control": true,
+    "bar": true
+  },
+  "alpha1_promotion_gates": {
+    "1.5-2.5": {
+      "relative_changes": {
+        "sink_M": 0.8949247899981891,
+        "removed_M": 0.8949247806876068,
+        "inward_M": 0.1734865008971912,
+        "gravity_torque": 0.22366154308514363
+      },
+      "gates": {
+        "positive_sink_and_total_removed": false,
+        "positive_influx_negative_torque": true,
+        "convergence": false,
+        "floor": true
+      },
+      "pass": false
+    },
+    "4-5": {
+      "relative_changes": {
+        "sink_M": 0.40929038133771295,
+        "removed_M": 0.40929033811567656,
+        "inward_M": 0.16185693106588017,
+        "gravity_torque": 0.20584457586685423
+      },
+      "gates": {
+        "positive_sink_and_total_removed": true,
+        "positive_influx_negative_torque": true,
+        "convergence": false,
+        "floor": true
+      },
+      "pass": false
+    }
+  },
+  "alpha0p1_convergence_demonstrated": false
+}

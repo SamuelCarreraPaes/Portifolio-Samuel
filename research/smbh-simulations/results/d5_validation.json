@@ -1,0 +1,89 @@
+{
+  "runs": [
+    {
+      "n": 32,
+      "factor": 0.4,
+      "steps": 674,
+      "relative_l1": 0.0006042455397945443,
+      "J_closure_abs_scale": 2.229702312210907e-16,
+      "energy_initial": 0.04822442649236132,
+      "energy_final": 0.011704965055451018,
+      "max_relative_energy_increase": 0.0,
+      "integrated_dissipation": 0.036519461442207586
+    },
+    {
+      "n": 64,
+      "factor": 0.4,
+      "steps": 2695,
+      "relative_l1": 0.0001510476603299917,
+      "J_closure_abs_scale": -6.298122223965688e-16,
+      "energy_initial": 0.048222599618881645,
+      "energy_final": 0.011694453606669764,
+      "max_relative_energy_increase": 0.0,
+      "integrated_dissipation": 0.03652814601229494
+    },
+    {
+      "n": 128,
+      "factor": 0.4,
+      "steps": 10780,
+      "relative_l1": 3.776143388759364e-05,
+      "J_closure_abs_scale": 4.15215745125389e-16,
+      "energy_initial": 0.048222143404845444,
+      "energy_final": 0.011691827150018113,
+      "max_relative_energy_increase": 0.0,
+      "integrated_dissipation": 0.03653031625482821
+    },
+    {
+      "n": 128,
+      "factor": 0.2,
+      "steps": 21559,
+      "relative_l1": 3.7761054533270145e-05,
+      "J_closure_abs_scale": -1.6148827134239121e-15,
+      "energy_initial": 0.048222143404845444,
+      "energy_final": 0.01169182714107222,
+      "max_relative_energy_increase": 0.0,
+      "integrated_dissipation": 0.03653031626377372
+    }
+  ],
+  "regression": [
+    {
+      "n": 24,
+      "p": 32,
+      "mode": 0,
+      "bitwise_equal": true,
+      "steps": 10
+    },
+    {
+      "n": 24,
+      "p": 32,
+      "mode": 1,
+      "bitwise_equal": true,
+      "steps": 9
+    },
+    {
+      "n": 64,
+      "p": 96,
+      "mode": 0,
+      "bitwise_equal": true,
+      "steps": 47
+    },
+    {
+      "n": 64,
+      "p": 96,
+      "mode": 1,
+      "bitwise_equal": true,
+      "steps": 34
+    }
+  ],
+  "order": 2.0000183841821526,
+  "cfl_sensitivity": 3.825683101984442e-10,
+  "gates": {
+    "solid_rotation": true,
+    "outward_shear_flux": true,
+    "inviscid_bitwise": true,
+    "analytic_diffusion": true,
+    "cfl_sensitivity": true,
+    "conservation_and_dissipation": true
+  },
+  "pass": true
+}

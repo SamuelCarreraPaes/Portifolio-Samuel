@@ -1,0 +1,68 @@
+{
+  "uniform_rhs_max": 3.1086244689504383e-15,
+  "runs": [
+    {
+      "n": 80,
+      "mode": "atmosphere",
+      "rows": [
+        {
+          "t": 0.4,
+          "closure": [
+            1.122433684722064e-16,
+            0.0
+          ],
+          "steps": 198,
+          "rejected_steps": 0,
+          "min_density": 0.0050788032189889865,
+          "min_pressure": 0.0025185742207042686,
+          "Mach_rms": 0.0008880981106590089
+        },
+        {
+          "t": 1.2,
+          "closure": [
+            0.0,
+            0.0
+          ],
+          "steps": 597,
+          "rejected_steps": 0,
+          "min_density": 0.005095318948778559,
+          "min_pressure": 0.002517752200680454,
+          "Mach_rms": 0.0010815107255338094
+        }
+      ],
+      "elapsed_seconds": 1.1215513710003506
+    },
+    {
+      "n": 160,
+      "mode": "atmosphere",
+      "rows": [
+        {
+          "t": 0.4,
+          "closure": [
+            0.0,
+            0.0
+          ],
+          "steps": 391,
+          "rejected_steps": 0,
+          "min_density": 0.005031791703506284,
+          "min_pressure": 0.0025030200963986524,
+          "Mach_rms": 0.00028919015363644237
+        },
+        {
+          "t": 1.2,
+          "closure": [
+            0.0,
+            1.6468292208650314e-16
+          ],
+          "steps": 1175,
+          "rejected_steps": 0,
+          "min_density": 0.0050417731557111265,
+          "min_pressure": 0.002502789177977565,
+          "Mach_rms": 0.0003184923335350569
+        }
+      ],
+      "elapsed_seconds": 8.665489384000011
+    }
+  ],
+  "pass": true
+}

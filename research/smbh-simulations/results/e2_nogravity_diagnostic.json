@@ -1,0 +1,15 @@
+{
+  "gravity": false,
+  "mode": "iso_kinetic",
+  "n": 80,
+  "complete": true,
+  "steps": 8159,
+  "fallback_steps": 256,
+  "rejected_steps": 256,
+  "closure": [
+    -1.0663120004859606e-15,
+    -4.163336342344337e-15
+  ],
+  "min_pressure": 0.00012650219931742527,
+  "elapsed": 12.50604814799999
+}
