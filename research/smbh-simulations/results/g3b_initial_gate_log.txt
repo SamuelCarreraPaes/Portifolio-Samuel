@@ -1,0 +1,12 @@
+spin 0.0 positive times [22.393141330386694, 63.247956446085865, 95.91075960351898] proper increments [38.21618019073487, 30.55325467668821] limiting period dev 0.0004415103426123057
+spin 0.0 negative times [46.5907003478904, 79.58596989847229, 112.23497960775069] proper increments [30.864248510633008, 30.540352087393916] limiting period dev 1.902553510135796e-05
+spin 0.5 positive times [22.24626595947845, 58.49133633350722, 84.29186861348819] proper increments [33.904158824781526, 24.13418804702258] limiting period dev 0.0024450527471904238
+spin 0.5 negative times [48.327097117957024, 87.08479455860981, 125.65208634077631] proper increments [36.254506230791996, 36.07639804615229] limiting period dev 3.1612237698652734e-06
+Traceback (most recent call last):
+  File "smbh-simulations/07_relativistic_geometry/kerr_arrival_delay.py", line 86, in <module>
+    Path(a.output).write_text(json.dumps(run(json.loads(Path(a.baseline).read_text())),indent=2,allow_nan=False)+'\n')
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "smbh-simulations/07_relativistic_geometry/kerr_arrival_delay.py", line 74, in run
+    if a<=.9:assert dev<.02,(a,s,dev)
+                    ^^^^^^^
+AssertionError: (0.9, 1, 0.02911739282196435)

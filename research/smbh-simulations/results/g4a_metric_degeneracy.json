@@ -1,0 +1,214 @@
+{
+  "units": "G=c=M=1 for shape; mass scaling for absolute observables",
+  "numerical_checks_pass": true,
+  "identifiability_gates": {
+    "shadow_period_rank1": true,
+    "full_rank3": true
+  },
+  "grid": [
+    {
+      "p2": 0.0,
+      "p3": -0.2,
+      "horizon": 2.0476977916105934,
+      "photon_r": 3.0536215758789735,
+      "b_c": 5.252264485963682,
+      "coordinate_period": 33.00095104762815,
+      "lambda_time": 0.19370853641268113,
+      "gamma_dimensionless": 1.0174084664283278,
+      "isco_r": 6.1030668379661,
+      "isco_omega": 0.06659164798912841,
+      "isco_omega_times_b": 0.349756947795094,
+      "isco_L2_fd_scaled": 3.2957953618019267e-09,
+      "mass_scale_shadow_matched": 0.9893165960307205,
+      "matched_b": 5.196152422706632,
+      "matched_period": 32.64838855621592
+    },
+    {
+      "p2": 0.0,
+      "p3": 0.0,
+      "horizon": 2.0,
+      "photon_r": 3.0,
+      "b_c": 5.196152422706631,
+      "coordinate_period": 32.64838855621591,
+      "lambda_time": 0.1924500897298753,
+      "gamma_dimensionless": 1.0,
+      "isco_r": 6.000000000000019,
+      "isco_omega": 0.06804138174397685,
+      "isco_omega_times_b": 0.35355339059327207,
+      "isco_L2_fd_scaled": 3.3333829523800977e-09,
+      "mass_scale_shadow_matched": 1.0000000000000002,
+      "matched_b": 5.196152422706632,
+      "matched_period": 32.64838855621592
+    },
+    {
+      "p2": 0.0,
+      "p3": 0.2,
+      "horizon": 1.9472546091711398,
+      "photon_r": 2.942241850969667,
+      "b_c": 5.136605972275003,
+      "coordinate_period": 32.27424717376921,
+      "lambda_time": 0.19082109589693386,
+      "gamma_dimensionless": 0.9801727808202515,
+      "isco_r": 5.891713517591014,
+      "isco_omega": 0.0696229983329475,
+      "isco_omega_times_b": 0.3576259090447107,
+      "isco_L2_fd_scaled": 3.369862464050603e-09,
+      "mass_scale_shadow_matched": 1.011592567300866,
+      "matched_b": 5.196152422706632,
+      "matched_period": 32.64838855621592
+    },
+    {
+      "p2": 0.2,
+      "p3": -0.2,
+      "horizon": 1.9500328288511342,
+      "photon_r": 2.921666351596107,
+      "b_c": 5.079280231832007,
+      "coordinate_period": 31.914058923694586,
+      "lambda_time": 0.1962114189107706,
+      "gamma_dimensionless": 0.9966127813331859,
+      "isco_r": 5.803789641331678,
+      "isco_omega": 0.07060109056795794,
+      "isco_omega_times_b": 0.35860272366760987,
+      "isco_L2_fd_scaled": 3.5312459917438182e-09,
+      "mass_scale_shadow_matched": 1.0230095969389883,
+      "matched_b": 5.196152422706632,
+      "matched_period": 32.64838855621592
+    },
+    {
+      "p2": 0.2,
+      "p3": 0.0,
+      "horizon": 1.8944271909999157,
+      "photon_r": 2.860147050873544,
+      "b_c": 5.015611649697401,
+      "coordinate_period": 31.514017423897474,
+      "lambda_time": 0.19444189558215122,
+      "gamma_dimensionless": 0.9752450366710832,
+      "isco_r": 5.6885175907479795,
+      "isco_omega": 0.0723984585128458,
+      "isco_omega_times_b": 0.36312255193716336,
+      "isco_L2_fd_scaled": 3.574013748688056e-09,
+      "mass_scale_shadow_matched": 1.0359957639503696,
+      "matched_b": 5.196152422706632,
+      "matched_period": 32.64838855621592
+    },
+    {
+      "p2": 0.2,
+      "p3": 0.2,
+      "horizon": 1.8311304672457713,
+      "photon_r": 2.7926557771119045,
+      "b_c": 4.947108339060049,
+      "coordinate_period": 31.083598429007708,
+      "lambda_time": 0.19206292482378468,
+      "gamma_dimensionless": 0.9501560970200086,
+      "isco_r": 5.566071327263826,
+      "isco_omega": 0.07439411548139195,
+      "isco_omega_times_b": 0.3680357490749904,
+      "isco_L2_fd_scaled": 3.6143449067516062e-09,
+      "mass_scale_shadow_matched": 1.0503413441909584,
+      "matched_b": 5.196152422706632,
+      "matched_period": 32.64838855621592
+    },
+    {
+      "p2": 0.5,
+      "p3": -0.2,
+      "horizon": 1.782435937433493,
+      "photon_r": 2.698048062388118,
+      "b_c": 4.790323789082872,
+      "coordinate_period": 30.098492048198345,
+      "lambda_time": 0.19952604369111734,
+      "gamma_dimensionless": 0.9557943536351479,
+      "isco_r": 5.3086495158713065,
+      "isco_omega": 0.07826732736843145,
+      "isco_omega_times_b": 0.3749258402009341,
+      "isco_L2_fd_scaled": 3.971291649539194e-09,
+      "mass_scale_shadow_matched": 1.0847184139303154,
+      "matched_b": 5.196152422706631,
+      "matched_period": 32.64838855621592
+    },
+    {
+      "p2": 0.5,
+      "p3": 0.0,
+      "horizon": 1.7071067811865475,
+      "photon_r": 2.618033988749895,
+      "b_c": 4.7096008203985775,
+      "coordinate_period": 29.591294677409266,
+      "lambda_time": 0.1962324211911087,
+      "gamma_dimensionless": 0.9241763718304448,
+      "isco_r": 5.166461646935223,
+      "isco_omega": 0.08092960689180861,
+      "isco_omega_times_b": 0.38114614301219624,
+      "isco_L2_fd_scaled": 4.022478864377158e-09,
+      "mass_scale_shadow_matched": 1.1033105821199678,
+      "matched_b": 5.196152422706633,
+      "matched_period": 32.64838855621592
+    },
+    {
+      "p2": 0.5,
+      "p3": 0.2,
+      "horizon": 1.613207456619698,
+      "photon_r": 2.5256871208655163,
+      "b_c": 4.619492631902862,
+      "coordinate_period": 29.02512823139642,
+      "lambda_time": 0.19132809313643126,
+      "gamma_dimensionless": 0.8838387165197686,
+      "isco_r": 5.011129504235192,
+      "isco_omega": 0.0840176176692441,
+      "isco_omega_times_b": 0.3881187657731048,
+      "isco_L2_fd_scaled": 4.060260864419043e-09,
+      "mass_scale_shadow_matched": 1.124831845562709,
+      "matched_b": 5.196152422706632,
+      "matched_period": 32.64838855621593
+    }
+  ],
+  "jacobian": [
+    [
+      0.9999999999998899,
+      -0.1666666667143879,
+      -0.05555555556258085
+    ],
+    [
+      1.0000000000021103,
+      -0.16666666671660835,
+      -0.05555555556924219
+    ],
+    [
+      0.0,
+      -0.11111111121279119,
+      -0.09259259263078275
+    ],
+    [
+      0.0,
+      0.12500000005299938,
+      0.05555555555591951
+    ]
+  ],
+  "jacobian_refinement_max_abs": 3.0063605771513124e-10,
+  "identifiability": {
+    "shadow_and_period": {
+      "singular_values": [
+        1.4358719981602066,
+        4.78181509414524e-12
+      ],
+      "rank": 1,
+      "condition_nonzero": 1.0
+    },
+    "all_observables": {
+      "singular_values": [
+        1.4362614790276873,
+        0.19432663623801052,
+        0.027367945147774526
+      ],
+      "rank": 3,
+      "condition_nonzero": 52.479697371232106
+    },
+    "independent_rows": {
+      "singular_values": [
+        1.0158760046502557,
+        0.1942720355917446,
+        0.027367936013030034
+      ],
+      "rank": 3,
+      "condition_nonzero": 37.11920417259786
+    }
+  }
+}
