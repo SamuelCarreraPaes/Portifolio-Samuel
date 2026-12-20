@@ -1,0 +1,36 @@
+== Validacao: precessao nodal medida x analitica
+a= 15.0 e=0.0 i=  10 a*=0.3 num=1.7870e-04 ana=1.7778e-04 erro=+5.20e-03 dE=2.0e-11
+a= 15.0 e=0.0 i=  45 a*=0.3 num=1.7845e-04 ana=1.7778e-04 erro=+3.78e-03 dE=2.0e-11
+a= 15.0 e=0.0 i=  80 a*=0.3 num=1.7796e-04 ana=1.7778e-04 erro=+1.04e-03 dE=2.3e-11
+a= 15.0 e=0.0 i=  10 a*=0.9 num=5.4188e-04 ana=5.3333e-04 erro=+1.60e-02 dE=1.9e-11
+a= 15.0 e=0.0 i=  45 a*=0.9 num=5.3961e-04 ana=5.3333e-04 erro=+1.18e-02 dE=1.9e-11
+a= 15.0 e=0.0 i=  80 a*=0.9 num=5.3527e-04 ana=5.3333e-04 erro=+3.63e-03 dE=2.3e-11
+a= 30.0 e=0.0 i=  10 a*=0.3 num=2.2262e-05 ana=2.2222e-05 erro=+1.81e-03 dE=2.3e-11
+a= 30.0 e=0.0 i=  45 a*=0.3 num=2.2252e-05 ana=2.2222e-05 erro=+1.32e-03 dE=2.1e-11
+a= 30.0 e=0.0 i=  80 a*=0.3 num=2.2231e-05 ana=2.2222e-05 erro=+3.77e-04 dE=2.2e-11
+a= 30.0 e=0.0 i=  10 a*=0.9 num=6.7034e-05 ana=6.6667e-05 erro=+5.51e-03 dE=1.8e-11
+a= 30.0 e=0.0 i=  45 a*=0.9 num=6.6935e-05 ana=6.6667e-05 erro=+4.02e-03 dE=1.9e-11
+a= 30.0 e=0.0 i=  80 a*=0.9 num=6.6740e-05 ana=6.6667e-05 erro=+1.10e-03 dE=2.3e-11
+a= 60.0 e=0.0 i=  10 a*=0.3 num=2.7797e-06 ana=2.7778e-06 erro=+6.77e-04 dE=2.1e-11
+a= 60.0 e=0.0 i=  45 a*=0.3 num=2.7792e-06 ana=2.7778e-06 erro=+5.02e-04 dE=2.4e-11
+a= 60.0 e=0.0 i=  80 a*=0.3 num=2.7782e-06 ana=2.7778e-06 erro=+1.61e-04 dE=2.4e-11
+a= 60.0 e=0.0 i=  10 a*=0.9 num=8.3493e-06 ana=8.3333e-06 erro=+1.92e-03 dE=2.3e-11
+a= 60.0 e=0.0 i=  45 a*=0.9 num=8.3450e-06 ana=8.3333e-06 erro=+1.40e-03 dE=2.2e-11
+a= 60.0 e=0.0 i=  80 a*=0.9 num=8.3366e-06 ana=8.3333e-06 erro=+3.97e-04 dE=2.1e-11
+a= 30.0 e=0.2 i=  30 a*=0.9 num=6.9533e-05 ana=7.0876e-05 erro=-1.90e-02 dE=2.8e-10
+a= 30.0 e=0.5 i=  30 a*=0.9 num=1.0075e-04 ana=1.0264e-04 erro=-1.84e-02 dE=8.7e-10
+maior erro relativo: 1.90e-02
+== Formula da Revisao 7 (dimensionalmente errada): {'revisao7_cgs': 1.03149484355135e-30, 'revisao7_SI': 1.03149484355135e-26, 'ratio_cgs_over_SI': 9.999999999999999e-05, 'correct_s_inv': 4.5672671812137897e-07, 'note': 'Se a formula tivesse dimensao de frequencia, a razao cgs/SI seria 1.'}
+== Periodo de precessao rigida do disco (a*=0.9, Sigma=const, r_in=6 Rg)
+logM=6 r_out=    50 Rg  P_prec = 7.184e-03 anos
+logM=6 r_out=   200 Rg  P_prec = 1.826e-01 anos
+logM=6 r_out=  1000 Rg  P_prec = 9.150e+00 anos
+logM=7 r_out=    50 Rg  P_prec = 7.184e-02 anos
+logM=7 r_out=   200 Rg  P_prec = 1.826e+00 anos
+logM=7 r_out=  1000 Rg  P_prec = 9.150e+01 anos
+logM=8 r_out=    50 Rg  P_prec = 7.184e-01 anos
+logM=8 r_out=   200 Rg  P_prec = 1.826e+01 anos
+logM=8 r_out=  1000 Rg  P_prec = 9.150e+02 anos
+logM=9 r_out=    50 Rg  P_prec = 7.184e+00 anos
+logM=9 r_out=   200 Rg  P_prec = 1.826e+02 anos
+logM=9 r_out=  1000 Rg  P_prec = 9.150e+03 anos

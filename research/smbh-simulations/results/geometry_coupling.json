@@ -1,0 +1,328 @@
+{
+  "protocol": "PREVISAO_GEOMETRIA.md",
+  "N": 600,
+  "population_seed": 2026,
+  "noise_seed": 7,
+  "mixture_seed": 1729,
+  "mixture_counts": [
+    153,
+    158,
+    146,
+    143
+  ],
+  "observed_scatter_dex_reference": 0.29,
+  "runs": {
+    "200000": {
+      "192": {
+        "modes": {
+          "iso": {
+            "slope_sigma": 4.006522769434501,
+            "dlogM_dlogeps": 0.23127849164105638,
+            "norm_at_200": 209709374.08698234,
+            "slope_sigma_only": 4.022413176518298,
+            "scatter_dex": 0.1739313551557599,
+            "scatter_after_eps_dex": 0.110841712836452,
+            "median_MBH_over_Mstar": 0.026672134059876472,
+            "scatter_MBH_over_Mstar_dex": 0.3977904315674498,
+            "coupling": 1.0,
+            "analytic_shift_dex": -0.0,
+            "measured_paired_shift_dex": 0.0,
+            "normalization_shift_dex": 0.0
+          },
+          "jet": {
+            "slope_sigma": 4.015961713793792,
+            "dlogM_dlogeps": 0.28954611170155276,
+            "norm_at_200": 289741393.0609698,
+            "slope_sigma_only": 4.035855503103043,
+            "scatter_dex": 0.20336554350332892,
+            "scatter_after_eps_dex": 0.11488358184781403,
+            "median_MBH_over_Mstar": 0.030889227004339482,
+            "scatter_MBH_over_Mstar_dex": 0.41500052177584856,
+            "coupling": 0.6409843293969133,
+            "analytic_shift_dex": 0.19315258785971512,
+            "measured_paired_shift_dex": 0.1385801352925761,
+            "normalization_shift_dex": 0.14039269982938762
+          },
+          "precess": {
+            "slope_sigma": 4.016413777190992,
+            "dlogM_dlogeps": 0.2934428630458916,
+            "norm_at_200": 295345654.56872994,
+            "slope_sigma_only": 4.0365752998494475,
+            "scatter_dex": 0.20537785713871706,
+            "scatter_after_eps_dex": 0.11514214433058935,
+            "median_MBH_over_Mstar": 0.03111970754616472,
+            "scatter_MBH_over_Mstar_dex": 0.41609795828057133,
+            "coupling": 0.6235489411651887,
+            "analytic_shift_dex": 0.20512945390343354,
+            "measured_paired_shift_dex": 0.14680311943096172,
+            "normalization_shift_dex": 0.14871274142639024
+          },
+          "sweep": {
+            "slope_sigma": 4.011874287950917,
+            "dlogM_dlogeps": 0.26007193514228,
+            "norm_at_200": 248355048.53168532,
+            "slope_sigma_only": 4.02974300064944,
+            "scatter_dex": 0.18830127275642705,
+            "scatter_after_eps_dex": 0.11286803373338149,
+            "median_MBH_over_Mstar": 0.02868683340465822,
+            "scatter_MBH_over_Mstar_dex": 0.4064938315808301,
+            "coupling": 0.7959732340755482,
+            "analytic_shift_dex": 0.09910153589139298,
+            "measured_paired_shift_dex": 0.07246679453200815,
+            "normalization_shift_dex": 0.07345514868315746
+          }
+        },
+        "mixed": {
+          "slope_sigma": 4.002508912000584,
+          "dlogM_dlogeps": 0.267346990759394,
+          "norm_at_200": 257479299.00168893,
+          "slope_sigma_only": 4.020877470553742,
+          "scatter_dex": 0.20197007425887747,
+          "scatter_after_eps_dex": 0.12955676525849824,
+          "median_MBH_over_Mstar": 0.028985181056054795,
+          "scatter_MBH_over_Mstar_dex": 0.40927139684067637
+        },
+        "geometry_only_conditional_scatter_dex": 0.06108635697913271,
+        "geometry_fraction_observed_variance": 0.0443703092625688
+      },
+      "288": {
+        "modes": {
+          "iso": {
+            "slope_sigma": 4.006522769434501,
+            "dlogM_dlogeps": 0.23127849164105638,
+            "norm_at_200": 209709374.08698234,
+            "slope_sigma_only": 4.022413176518298,
+            "scatter_dex": 0.1739313551557599,
+            "scatter_after_eps_dex": 0.110841712836452,
+            "median_MBH_over_Mstar": 0.026672134059876472,
+            "scatter_MBH_over_Mstar_dex": 0.3977904315674498,
+            "coupling": 1.0,
+            "analytic_shift_dex": -0.0,
+            "measured_paired_shift_dex": 0.0,
+            "normalization_shift_dex": 0.0
+          },
+          "jet": {
+            "slope_sigma": 4.015266745211283,
+            "dlogM_dlogeps": 0.2838560245542266,
+            "norm_at_200": 281612969.61465657,
+            "slope_sigma_only": 4.034769586791362,
+            "scatter_dex": 0.20043501077162618,
+            "scatter_after_eps_dex": 0.11450227487911022,
+            "median_MBH_over_Mstar": 0.030495056461041874,
+            "scatter_MBH_over_Mstar_dex": 0.4133877584343307,
+            "coupling": 0.6675959309092894,
+            "analytic_shift_dex": 0.1754863190704236,
+            "measured_paired_shift_dex": 0.12636866874725144,
+            "normalization_shift_dex": 0.12803480823002641
+          },
+          "precess": {
+            "slope_sigma": 4.015811568244567,
+            "dlogM_dlogeps": 0.2882882138765628,
+            "norm_at_200": 287938838.7131716,
+            "slope_sigma_only": 4.035618931408581,
+            "scatter_dex": 0.20271686247569212,
+            "scatter_after_eps_dex": 0.11479963988436423,
+            "median_MBH_over_Mstar": 0.030802313918115137,
+            "scatter_MBH_over_Mstar_dex": 0.41464514490572313,
+            "coupling": 0.6467469473384112,
+            "analytic_shift_dex": 0.18926561248727816,
+            "measured_paired_shift_dex": 0.13590173955338017,
+            "normalization_shift_dex": 0.13768240474143317
+          },
+          "sweep": {
+            "slope_sigma": 4.008947729258428,
+            "dlogM_dlogeps": 0.24334086431511748,
+            "norm_at_200": 225678563.78785083,
+            "slope_sigma_only": 4.025666903474124,
+            "scatter_dex": 0.17990198306860494,
+            "scatter_after_eps_dex": 0.11169403385498733,
+            "median_MBH_over_Mstar": 0.027587675576351653,
+            "scatter_MBH_over_Mstar_dex": 0.40148355635909744,
+            "coupling": 0.9067265185242932,
+            "analytic_shift_dex": 0.04252368251606663,
+            "measured_paired_shift_dex": 0.03143373245592264,
+            "normalization_shift_dex": 0.0318724652939757
+          }
+        },
+        "mixed": {
+          "slope_sigma": 3.9972120398375153,
+          "dlogM_dlogeps": 0.261243021547689,
+          "norm_at_200": 247987955.36976817,
+          "slope_sigma_only": 4.015161214145678,
+          "scatter_dex": 0.19848687980588542,
+          "scatter_after_eps_dex": 0.12835033188249861,
+          "median_MBH_over_Mstar": 0.028549030831304376,
+          "scatter_MBH_over_Mstar_dex": 0.40736706364266173
+        },
+        "geometry_only_conditional_scatter_dex": 0.06077126322527146,
+        "geometry_fraction_observed_variance": 0.04391375070148909
+      },
+      "control": {
+        "slope_sigma": 3.9092152662711444,
+        "dlogM_dlogeps": 0.936569833770477,
+        "norm_at_200": 1497749505.1686287,
+        "slope_sigma_only": 3.9735639906830826,
+        "scatter_dex": 0.5563506555135318,
+        "scatter_after_eps_dex": 0.12207758388093486,
+        "median_MBH_over_Mstar": 0.05603973788285731,
+        "scatter_MBH_over_Mstar_dex": 0.5628230814086226
+      }
+    },
+    "100000": {
+      "192": {
+        "modes": {
+          "iso": {
+            "slope_sigma": 4.004370251062681,
+            "dlogM_dlogeps": 0.22832730447351152,
+            "norm_at_200": 208419720.45270655,
+            "slope_sigma_only": 4.020057891494293,
+            "scatter_dex": 0.17264381844332613,
+            "scatter_after_eps_dex": 0.11088390925891195,
+            "median_MBH_over_Mstar": 0.0262649963170579,
+            "scatter_MBH_over_Mstar_dex": 0.39755137067167556,
+            "coupling": 1.0,
+            "analytic_shift_dex": -0.0,
+            "measured_paired_shift_dex": 0.0,
+            "normalization_shift_dex": 0.0
+          },
+          "jet": {
+            "slope_sigma": 4.013988533842137,
+            "dlogM_dlogeps": 0.2863385124360531,
+            "norm_at_200": 287866039.24672085,
+            "slope_sigma_only": 4.033661939242238,
+            "scatter_dex": 0.20168875646806317,
+            "scatter_after_eps_dex": 0.11462761816207431,
+            "median_MBH_over_Mstar": 0.030052637589236784,
+            "scatter_MBH_over_Mstar_dex": 0.4143718213319761,
+            "coupling": 0.6409843293969133,
+            "analytic_shift_dex": 0.19315258785971512,
+            "measured_paired_shift_dex": 0.13841725228705917,
+            "normalization_shift_dex": 0.1402516233201947
+          },
+          "precess": {
+            "slope_sigma": 4.014449276249453,
+            "dlogM_dlogeps": 0.29021844663221935,
+            "norm_at_200": 293430092.1246142,
+            "slope_sigma_only": 4.034389259546175,
+            "scatter_dex": 0.20367886724718345,
+            "scatter_after_eps_dex": 0.11486883251050141,
+            "median_MBH_over_Mstar": 0.030309434656875453,
+            "scatter_MBH_over_Mstar_dex": 0.415458481166917,
+            "coupling": 0.6235489411651887,
+            "analytic_shift_dex": 0.20512945390343354,
+            "measured_paired_shift_dex": 0.1466333979525088,
+            "normalization_shift_dex": 0.14856584092144415
+          },
+          "sweep": {
+            "slope_sigma": 4.009802031463042,
+            "dlogM_dlogeps": 0.2569918753912963,
+            "norm_at_200": 246781906.3842191,
+            "slope_sigma_only": 4.027459123085441,
+            "scatter_dex": 0.1868101872227292,
+            "scatter_after_eps_dex": 0.11275988169032865,
+            "median_MBH_over_Mstar": 0.02830292437881936,
+            "scatter_MBH_over_Mstar_dex": 0.40599752792940347,
+            "coupling": 0.7959732340755482,
+            "analytic_shift_dex": 0.09910153589139298,
+            "measured_paired_shift_dex": 0.07237652302600069,
+            "normalization_shift_dex": 0.07337450576554087
+          }
+        },
+        "mixed": {
+          "slope_sigma": 4.000390024326002,
+          "dlogM_dlogeps": 0.2643116652787474,
+          "norm_at_200": 255805236.309851,
+          "slope_sigma_only": 4.018550035351991,
+          "scatter_dex": 0.19984588206245454,
+          "scatter_after_eps_dex": 0.12834894916584996,
+          "median_MBH_over_Mstar": 0.028593720747299562,
+          "scatter_MBH_over_Mstar_dex": 0.40876634624260594
+        },
+        "geometry_only_conditional_scatter_dex": 0.06099953832837594,
+        "geometry_fraction_observed_variance": 0.04424427676902503
+      },
+      "288": {
+        "modes": {
+          "iso": {
+            "slope_sigma": 4.004370251062681,
+            "dlogM_dlogeps": 0.22832730447351152,
+            "norm_at_200": 208419720.45270655,
+            "slope_sigma_only": 4.020057891494293,
+            "scatter_dex": 0.17264381844332613,
+            "scatter_after_eps_dex": 0.11088390925891195,
+            "median_MBH_over_Mstar": 0.0262649963170579,
+            "scatter_MBH_over_Mstar_dex": 0.39755137067167556,
+            "coupling": 1.0,
+            "analytic_shift_dex": -0.0,
+            "measured_paired_shift_dex": 0.0,
+            "normalization_shift_dex": 0.0
+          },
+          "jet": {
+            "slope_sigma": 4.01327695377233,
+            "dlogM_dlogeps": 0.28067297880003234,
+            "norm_at_200": 279796051.1120111,
+            "slope_sigma_only": 4.032561098436663,
+            "scatter_dex": 0.19879164927684706,
+            "scatter_after_eps_dex": 0.11427270246951896,
+            "median_MBH_over_Mstar": 0.02971574753347584,
+            "scatter_MBH_over_Mstar_dex": 0.4127760756076957,
+            "coupling": 0.6675959309092894,
+            "analytic_shift_dex": 0.1754863190704236,
+            "measured_paired_shift_dex": 0.12621683819144103,
+            "normalization_shift_dex": 0.12790277175043135
+          },
+          "precess": {
+            "slope_sigma": 4.013835156722996,
+            "dlogM_dlogeps": 0.28508601791247745,
+            "norm_at_200": 286076431.6417324,
+            "slope_sigma_only": 4.033422507221455,
+            "scatter_dex": 0.20104737309544463,
+            "scatter_after_eps_dex": 0.11454944455611635,
+            "median_MBH_over_Mstar": 0.02996987512800465,
+            "scatter_MBH_over_Mstar_dex": 0.4140199041268513,
+            "coupling": 0.6467469473384112,
+            "analytic_shift_dex": 0.18926561248727816,
+            "measured_paired_shift_dex": 0.1357411849495772,
+            "normalization_shift_dex": 0.13754327094729749
+          },
+          "sweep": {
+            "slope_sigma": 4.00682653811761,
+            "dlogM_dlogeps": 0.24033532611705982,
+            "norm_at_200": 224272117.26911288,
+            "slope_sigma_only": 4.023339211395267,
+            "scatter_dex": 0.17852682006076068,
+            "scatter_after_eps_dex": 0.11167333163130468,
+            "median_MBH_over_Mstar": 0.02707170208495163,
+            "scatter_MBH_over_Mstar_dex": 0.4011219040666696,
+            "coupling": 0.9067265185242932,
+            "analytic_shift_dex": 0.04252368251606663,
+            "measured_paired_shift_dex": 0.031394020556344666,
+            "normalization_shift_dex": 0.031836474029628255
+          }
+        },
+        "mixed": {
+          "slope_sigma": 3.9949169138907257,
+          "dlogM_dlogeps": 0.25824661013839545,
+          "norm_at_200": 246384793.16213518,
+          "slope_sigma_only": 4.012660214333374,
+          "scatter_dex": 0.19647193613125816,
+          "scatter_after_eps_dex": 0.12728245409022584,
+          "median_MBH_over_Mstar": 0.02814036953310402,
+          "scatter_MBH_over_Mstar_dex": 0.40688218853384234
+        },
+        "geometry_only_conditional_scatter_dex": 0.06068357536445643,
+        "geometry_fraction_observed_variance": 0.043787114375905635
+      },
+      "control": {
+        "slope_sigma": 3.9092715797673554,
+        "dlogM_dlogeps": 0.9308695017195824,
+        "norm_at_200": 1487712126.7908173,
+        "slope_sigma_only": 3.97322865255549,
+        "scatter_dex": 0.5525820492149611,
+        "scatter_after_eps_dex": 0.11957957917189635,
+        "median_MBH_over_Mstar": 0.05608330790582565,
+        "scatter_MBH_over_Mstar_dex": 0.5617395127790641
+      }
+    }
+  }
+}

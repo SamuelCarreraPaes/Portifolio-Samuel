@@ -1,0 +1,40 @@
+{
+  "none": {
+    "slope_sigma": 3.9092152662711444,
+    "dlogM_dlogeps": 0.936569833770477,
+    "norm_at_200": 1497749505.1686287,
+    "slope_sigma_only": 3.9735639906830826,
+    "scatter_dex": 0.5563506555135318,
+    "scatter_after_eps_dex": 0.12207758388093486,
+    "median_MBH_over_Mstar": 0.05603973788285731,
+    "scatter_MBH_over_Mstar_dex": 0.5628230814086226,
+    "duty_cycle_lambda_gt_0.01": 0.08180256795064199
+  },
+  "momentum": {
+    "slope_sigma": 4.006522769434501,
+    "dlogM_dlogeps": 0.23127849164105638,
+    "norm_at_200": 209709374.08698234,
+    "slope_sigma_only": 4.022413176518298,
+    "scatter_dex": 0.1739313551557599,
+    "scatter_after_eps_dex": 0.110841712836452,
+    "median_MBH_over_Mstar": 0.026672134059876472,
+    "scatter_MBH_over_Mstar_dex": 0.3977904315674498,
+    "duty_cycle_lambda_gt_0.01": 0.06916708354177088
+  },
+  "energy": {
+    "slope_sigma": 3.5124361791555923,
+    "dlogM_dlogeps": 0.019163503188288276,
+    "norm_at_200": 2516802.9299234287,
+    "slope_sigma_only": 3.5137528423033517,
+    "scatter_dex": 0.23123738250954592,
+    "scatter_after_eps_dex": 0.23097051301475166,
+    "median_MBH_over_Mstar": 0.005936039797077993,
+    "scatter_MBH_over_Mstar_dex": 0.43920243997055874
+  },
+  "kormendy_ho_2013": {
+    "slope": 4.38,
+    "norm": 309000000.0,
+    "scatter": 0.29
+  },
+  "king_2003_norm_at_200": 365711994.51990986
+}

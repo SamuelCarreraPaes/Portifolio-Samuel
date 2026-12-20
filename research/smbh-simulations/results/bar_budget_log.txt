@@ -1,0 +1,7 @@
+{"n": 128, "a_m": 0.04, "w_phys": null, "window": 7.523883015829933, "mass_residual_rel": 0.0583334356942087, "J_residual_rel": -0.6245263447725834, "J_numerical_torque_over_grav_torque": 3.599887134972163}
+{"n": 256, "a_m": 0.04, "w_phys": null, "window": 7.525852500494832, "mass_residual_rel": 0.0855466692913689, "J_residual_rel": -0.4676338518487262, "J_numerical_torque_over_grav_torque": 1.803144123543734}
+{"n": 384, "a_m": 0.04, "w_phys": null, "window": 7.527596068999783, "mass_residual_rel": 0.15303592417746248, "J_residual_rel": -0.51327788805216, "J_numerical_torque_over_grav_torque": 1.471425221805051}
+{"n": 128, "a_m": 0.04, "w_phys": 0.06, "window": 7.523883015829933, "mass_residual_rel": 0.09725558786621333, "J_residual_rel": -0.5825658324028398, "J_numerical_torque_over_grav_torque": 3.0204705656047204}
+{"n": 256, "a_m": 0.04, "w_phys": 0.06, "window": 7.525852500494832, "mass_residual_rel": 0.14525167153430482, "J_residual_rel": -0.41574667052104075, "J_numerical_torque_over_grav_torque": 1.4607049959782918}
+{"n": 384, "a_m": 0.04, "w_phys": 0.06, "window": 7.527596068999783, "mass_residual_rel": 0.1574376451179978, "J_residual_rel": -0.494067468539841, "J_numerical_torque_over_grav_torque": 1.3625748581577046}
+{"n": 256, "a_m": 0.0, "w_phys": 0.06, "window": 7.529066029206266, "mass_residual_rel": 0.0007636926578138167, "J_residual_rel": -5.388827385931359, "J_numerical_torque_over_grav_torque": 2.967254970634767e+17}

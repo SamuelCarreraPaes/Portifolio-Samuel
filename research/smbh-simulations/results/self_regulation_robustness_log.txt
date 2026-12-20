@@ -1,0 +1,8 @@
+base      {}                     | sem feedback: incl 4.19, dlogeps +0.92 | momento: incl 4.04, dlogeps +0.22, disp 0.17, M200 2.1e+08, MBH/M* 2.5e-02
+V_SN      {'V_SN': 60.0}         | sem feedback: incl 3.65, dlogeps +0.91 | momento: incl 3.88, dlogeps +0.16, disp 0.14, M200 2.3e+08, MBH/M* 2.5e-02
+V_SN      {'V_SN': 240.0}        | sem feedback: incl 4.73, dlogeps +0.93 | momento: incl 4.34, dlogeps +0.34, disp 0.23, M200 1.6e+08, MBH/M* 2.6e-02
+F_BULGE   {'F_BULGE': 0.05}      | sem feedback: incl 4.17, dlogeps +0.91 | momento: incl 3.99, dlogeps +0.22, disp 0.16, M200 7.0e+07, MBH/M* 2.7e-02
+F_BULGE   {'F_BULGE': 0.4}       | sem feedback: incl 4.21, dlogeps +0.92 | momento: incl 4.06, dlogeps +0.22, disp 0.17, M200 5.5e+08, MBH/M* 2.4e-02
+EPS_STAR  {'EPS_STAR': 0.005}    | sem feedback: incl 4.09, dlogeps +0.83 | momento: incl 3.97, dlogeps +0.08, disp 0.11, M200 2.8e+08, MBH/M* 9.6e-02
+EPS_STAR  {'EPS_STAR': 0.08}     | sem feedback: incl 4.16, dlogeps +0.94 | momento: incl 4.09, dlogeps +0.42, disp 0.27, M200 1.1e+08, MBH/M* 6.4e-03
+seed      {'seed': 1000.0}       | sem feedback: incl 4.23, dlogeps +0.92 | momento: incl 4.08, dlogeps +0.22, disp 0.17, M200 2.0e+08, MBH/M* 2.0e-02

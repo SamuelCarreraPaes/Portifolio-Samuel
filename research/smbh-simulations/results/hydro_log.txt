@@ -1,0 +1,8 @@
+Sod nx= 100  L1(rho) = 4.968e-03
+Sod nx= 200  L1(rho) = 2.587e-03
+Sod nx= 400  L1(rho) = 1.446e-03
+Sod nx= 800  L1(rho) = 8.239e-04
+ordens de convergencia: [0.94 0.84 0.81]
+Sedov: expoente R~t^a, a = 0.5045 (teoria 0.5); xi0 = 1.136; dE/E = 8.88e-16; anisotropia eixo/diagonal = 0.021
+Hidrostatico: Mach maximo espurio (r<0.8) apos 5 t_cross = 8.600e-03, Mach rms ponderado = 2.241e-03
+tempo total 26.7 s

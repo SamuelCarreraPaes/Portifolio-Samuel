@@ -1,0 +1,26 @@
+[01] LT: erro max (circulares) = 1.60e-02; (excentricas) = 1.90e-02
+[02] Sod L1: [0.00497, 0.00259, 0.00145, 0.00082] ordens [0.94, 0.84, 0.81]; Sedov expoente 0.5045, dE/E 8.9e-16; hidrostatico Mach max 8.6e-03
+[03] Mdot ~ a_m^k: bruto 0.930, descontado 1.029
+     budget n=128 a_m=0.04 w=None: massa +0.058, torque numerico/gravitacional 3.60
+     budget n=256 a_m=0.04 w=None: massa +0.086, torque numerico/gravitacional 1.80
+     budget n=384 a_m=0.04 w=None: massa +0.153, torque numerico/gravitacional 1.47
+     budget n=128 a_m=0.04 w=0.06: massa +0.097, torque numerico/gravitacional 3.02
+     budget n=256 a_m=0.04 w=0.06: massa +0.145, torque numerico/gravitacional 1.46
+     budget n=384 a_m=0.04 w=0.06: massa +0.157, torque numerico/gravitacional 1.36
+     budget n=256 a_m=0.0 w=0.06: massa +0.001, torque numerico/gravitacional 296725497063476672.00
+[04] n=192 iso      f_couple(r<0.3)=0.811 f_couple(r<0.5)=0.738 f_escape=0.265 dlnK=1.094 sigma_v=0.460 fecho=0.9993
+[04] n=192 jet      f_couple(r<0.3)=0.520 f_couple(r<0.5)=0.477 f_escape=0.570 dlnK=0.488 sigma_v=0.391 fecho=1.0001
+[04] n=192 precess  f_couple(r<0.3)=0.506 f_couple(r<0.5)=0.459 f_escape=0.571 dlnK=0.566 sigma_v=0.379 fecho=1.0027
+[04] n=192 sweep    f_couple(r<0.3)=0.646 f_couple(r<0.5)=0.664 f_escape=0.343 dlnK=0.814 sigma_v=0.546 fecho=1.0052
+[04] n=288 iso      f_couple(r<0.3)=0.771 f_couple(r<0.5)=0.728 f_escape=0.271 dlnK=1.079 sigma_v=0.477 fecho=0.9995
+[04] n=288 jet      f_couple(r<0.3)=0.515 f_couple(r<0.5)=0.475 f_escape=0.577 dlnK=0.479 sigma_v=0.390 fecho=1.0005
+[04] n=288 precess  f_couple(r<0.3)=0.499 f_couple(r<0.5)=0.464 f_escape=0.564 dlnK=0.542 sigma_v=0.388 fecho=1.0025
+[04] n=288 sweep    f_couple(r<0.3)=0.699 f_couple(r<0.5)=0.676 f_escape=0.349 dlnK=0.917 sigma_v=0.463 fecho=1.0076
+[05a] isotropico: verdade {'alpha': 0.0, 'beta': 0.0} | corrigido a=-0.020 b=0.090 | ingenuo a=-0.007 b=0.424
+[05a] alinhado: verdade {'alpha': 0.8, 'beta': 0.0} | corrigido a=0.722 b=0.024 | ingenuo a=0.365 b=0.442
+      cobertura: {'isotropico': {'correct_alpha': 0.8, 'correct_beta': 0.66, 'naive_alpha': 0.76, 'naive_beta': 0.0, 'mean_beta_correct': -0.01651211972265928, 'mean_beta_naive': 0.3616471565721393, 'mean_alpha_correct': -0.006381927107903625, 'sd_alpha_correct': 0.06054521095695881, 'mean_alpha_naive': -0.0036478759489295544, 'n_rep': 100}, 'alinhado': {'correct_alpha': 0.7, 'correct_beta': 0.65, 'naive_alpha': 0.0, 'naive_beta': 0.0, 'mean_beta_correct': -0.031108401402572164, 'mean_beta_naive': 0.43603029899980966, 'mean_alpha_correct': 0.8428395760165107, 'sd_alpha_correct': 0.11538785227854276, 'mean_alpha_naive': 0.38261589862146667, 'n_rep': 100}}
+[05b] N400_S1_efeito_real: verdade -0.30 | ingenuo -0.193 | corrigido -0.285 [-0.305,-0.267]
+[05b] N400_S2_sem_efeito_confundido: verdade +0.00 | ingenuo +0.105 | corrigido -0.016 [-0.034,+0.003]
+[05b] N1500_S1_efeito_real: verdade -0.30 | ingenuo -0.202 | corrigido -0.292 [-0.303,-0.281]
+[05b] N1500_S2_sem_efeito_confundido: verdade +0.00 | ingenuo +0.117 | corrigido -0.004 [-0.013,+0.005]
+      cobertura: {'S1_efeito_real': {'coverage68_correct': 0.7, 'coverage68_naive': 0.0, 'mean_gamma_correct': -0.3013845022173797, 'sd_gamma_correct': 0.021575229250539465, 'mean_gamma_naive': -0.2075918272674599, 'sd_gamma_naive': 0.02203757612224168}, 'S2_sem_efeito_confundido': {'coverage68_correct': 0.65, 'coverage68_naive': 0.0, 'mean_gamma_correct': -0.0008705756762299977, 'sd_gamma_correct': 0.018549660121697197, 'mean_gamma_naive': 0.11474994435611338, 'sd_gamma_naive': 0.01258274449749366}}
