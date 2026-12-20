@@ -1,0 +1,76 @@
+{"rtol": 1e-08, "null_relative_error_max": [8.479547381057273e-07, 1.7160204951047404e-06], "tidal_relative_error_max": [4.295129918396867e-09, 5.640163891484917e-10], "proper_time_abs_error_max": 8.991918321044068e-12}
+{"rtol": 1e-11, "null_relative_error_max": [1.1225239404666355e-09, 2.2821085655027685e-09], "tidal_relative_error_max": [9.684142376897853e-12, 1.276534433714005e-12], "proper_time_abs_error_max": 1.4210854715202004e-14}
+{
+  "focal_gate": true,
+  "causal": [
+    {
+      "start_r": 1.9,
+      "end_r": 0.04999999999999358,
+      "v_end": 8.181657862765459,
+      "pass": true
+    },
+    {
+      "start_r": 2.0,
+      "end_r": 2.0,
+      "v_end": 10.0,
+      "pass": true
+    },
+    {
+      "start_r": 2.1,
+      "end_r": 2.84104649281711,
+      "v_end": 10.0,
+      "pass": true
+    }
+  ],
+  "flat_deflection": 4.440892098500626e-16,
+  "critical": [
+    {
+      "a_over_M": 0.0,
+      "sign": 1,
+      "horizon_r": 2.0,
+      "photon_orbit_r": 3.0,
+      "bcritical": 5.196152422706632,
+      "strong_deflection_slope": 0.9995797911422003
+    },
+    {
+      "a_over_M": 0.0,
+      "sign": -1,
+      "horizon_r": 2.0,
+      "photon_orbit_r": 3.0,
+      "bcritical": -5.196152422706632,
+      "strong_deflection_slope": 0.9995797911422003
+    },
+    {
+      "a_over_M": 0.5,
+      "sign": 1,
+      "horizon_r": 1.8660254037844386,
+      "photon_orbit_r": 2.3472963553338606,
+      "bcritical": 4.096266658713867,
+      "strong_deflection_slope": 1.3125948271480479
+    },
+    {
+      "a_over_M": 0.5,
+      "sign": -1,
+      "horizon_r": 1.8660254037844386,
+      "photon_orbit_r": 3.532088886237956,
+      "bcritical": -6.13815572471545,
+      "strong_deflection_slope": 0.85665226284449
+    },
+    {
+      "a_over_M": 0.9,
+      "sign": 1,
+      "horizon_r": 1.4358898943540672,
+      "photon_orbit_r": 1.5578546274233829,
+      "bcritical": 2.8444214034761695,
+      "strong_deflection_slope": 2.5826410850148327
+    },
+    {
+      "a_over_M": 0.9,
+      "sign": -1,
+      "horizon_r": 1.4358898943540672,
+      "photon_orbit_r": 3.910267939103037,
+      "bcritical": -6.832319230446666,
+      "strong_deflection_slope": 0.7841958826707439
+    }
+  ]
+}

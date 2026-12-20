@@ -1,0 +1,549 @@
+{
+  "units": "G=c=M=1; test particles, exact stationary background",
+  "radial_validation": [
+    {
+      "rtol": 1e-08,
+      "null_relative_error_max": [
+        8.479547381057273e-07,
+        1.7160204951047404e-06
+      ],
+      "tidal_relative_error_max": [
+        4.295129918396867e-09,
+        5.640163891484917e-10
+      ],
+      "proper_time_abs_error_max": 8.991918321044068e-12
+    },
+    {
+      "rtol": 1e-11,
+      "null_relative_error_max": [
+        1.1225239404666355e-09,
+        2.2821085655027685e-09
+      ],
+      "tidal_relative_error_max": [
+        9.684142376897853e-12,
+        1.276534433714005e-12
+      ],
+      "proper_time_abs_error_max": 1.4210854715202004e-14
+    }
+  ],
+  "focal_gate": true,
+  "radial_samples": [
+    {
+      "r_over_M": 10.0,
+      "null_area_fraction": 1.0,
+      "null_expansion_M": -0.2,
+      "flat_radial_null_area_fraction": 1.0,
+      "K_times_M4": 4.8e-05,
+      "tidal_radial_scale": 1.0,
+      "tidal_transverse_scale": 1.0,
+      "tidal_volume_scale": 1.0,
+      "proper_time_remaining_to_singularity_over_M": 14.907119849998596,
+      "static_clock_ratio": 0.8944271909999159
+    },
+    {
+      "r_over_M": 5.0,
+      "null_area_fraction": 0.25,
+      "null_expansion_M": -0.4,
+      "flat_radial_null_area_fraction": 0.25,
+      "K_times_M4": 0.003072,
+      "tidal_radial_scale": 1.181370849898476,
+      "tidal_transverse_scale": 0.9142135623730951,
+      "tidal_volume_scale": 0.9873737341529165,
+      "proper_time_remaining_to_singularity_over_M": 5.270462766947299,
+      "static_clock_ratio": 0.7745966692414834
+    },
+    {
+      "r_over_M": 3.0,
+      "null_area_fraction": 0.09,
+      "null_expansion_M": -0.6666666666666666,
+      "flat_radial_null_area_fraction": 0.09,
+      "K_times_M4": 0.06584362139917696,
+      "tidal_radial_scale": 1.478593486680443,
+      "tidal_transverse_scale": 0.7954451150103321,
+      "tidal_volume_scale": 0.9355547905756596,
+      "proper_time_remaining_to_singularity_over_M": 2.449489742783178,
+      "static_clock_ratio": 0.5773502691896258
+    },
+    {
+      "r_over_M": 2.1,
+      "null_area_fraction": 0.04410000000000001,
+      "null_expansion_M": -0.9523809523809523,
+      "flat_radial_null_area_fraction": 0.04410000000000001,
+      "K_times_M4": 0.5596615474774705,
+      "tidal_radial_scale": 1.754563121887939,
+      "tidal_transverse_scale": 0.7065151389911681,
+      "tidal_volume_scale": 0.8758141173802483,
+      "proper_time_remaining_to_singularity_over_M": 1.4345731072343437,
+      "static_clock_ratio": 0.2182178902359925
+    },
+    {
+      "r_over_M": 2.0,
+      "null_area_fraction": 0.04000000000000001,
+      "null_expansion_M": -1.0,
+      "flat_radial_null_area_fraction": 0.04000000000000001,
+      "K_times_M4": 0.75,
+      "tidal_radial_scale": 1.796854381999832,
+      "tidal_transverse_scale": 0.6944271909999158,
+      "tidal_volume_scale": 0.8664955138686588,
+      "proper_time_remaining_to_singularity_over_M": 1.3333333333333333,
+      "static_clock_ratio": null
+    },
+    {
+      "r_over_M": 1.9,
+      "null_area_fraction": 0.0361,
+      "null_expansion_M": -1.0526315789473684,
+      "flat_radial_null_area_fraction": 0.0361,
+      "K_times_M4": 1.020280606499855,
+      "tidal_radial_scale": 1.8425458709644944,
+      "tidal_transverse_scale": 0.6817797887081347,
+      "tidal_volume_scale": 0.8564589528465343,
+      "proper_time_remaining_to_singularity_over_M": 1.2345939503424685,
+      "static_clock_ratio": null
+    },
+    {
+      "r_over_M": 1.0,
+      "null_area_fraction": 0.010000000000000002,
+      "null_expansion_M": -2.0,
+      "flat_radial_null_area_fraction": 0.010000000000000002,
+      "K_times_M4": 48.0,
+      "tidal_radial_scale": 2.5318221281347033,
+      "tidal_transverse_scale": 0.5324555320336759,
+      "tidal_volume_scale": 0.717794090322415,
+      "proper_time_remaining_to_singularity_over_M": 0.4714045207910316,
+      "static_clock_ratio": null
+    },
+    {
+      "r_over_M": 0.5,
+      "null_area_fraction": 0.0025000000000000005,
+      "null_expansion_M": -4.0,
+      "flat_radial_null_area_fraction": 0.0025000000000000005,
+      "K_times_M4": 3072.0,
+      "tidal_radial_scale": 3.578208763999664,
+      "tidal_transverse_scale": 0.39721359549995794,
+      "tidal_volume_scale": 0.5645649140301569,
+      "proper_time_remaining_to_singularity_over_M": 0.16666666666666666,
+      "static_clock_ratio": null
+    },
+    {
+      "r_over_M": 0.1,
+      "null_area_fraction": 0.0001,
+      "null_expansion_M": -20.0,
+      "flat_radial_null_area_fraction": 0.0001,
+      "K_times_M4": 47999999.999999985,
+      "tidal_radial_scale": 8.00002,
+      "tidal_transverse_scale": 0.19,
+      "tidal_volume_scale": 0.28880072199999995,
+      "proper_time_remaining_to_singularity_over_M": 0.0149071198499986,
+      "static_clock_ratio": null
+    },
+    {
+      "r_over_M": 0.02,
+      "null_area_fraction": 4e-06,
+      "null_expansion_M": -100.0,
+      "flat_radial_null_area_fraction": 4e-06,
+      "K_times_M4": 749999999999.9999,
+      "tidal_radial_scale": 17.888544619998317,
+      "tidal_transverse_scale": 0.08744271909999159,
+      "tidal_volume_scale": 0.13677991085224983,
+      "proper_time_remaining_to_singularity_over_M": 0.001333333333333333,
+      "static_clock_ratio": null
+    }
+  ],
+  "causal": [
+    {
+      "start_r": 1.9,
+      "end_r": 0.04999999999999358,
+      "v_end": 8.181657862765459,
+      "pass": true
+    },
+    {
+      "start_r": 2.0,
+      "end_r": 2.0,
+      "v_end": 10.0,
+      "pass": true
+    },
+    {
+      "start_r": 2.1,
+      "end_r": 2.84104649281711,
+      "v_end": 10.0,
+      "pass": true
+    }
+  ],
+  "equatorial_rays": [
+    {
+      "a_over_M": 0.0,
+      "sign": 1,
+      "horizon_r": 2.0,
+      "photon_orbit_r": 3.0,
+      "bcritical": 5.196152422706632,
+      "double_root_residual": 0.0,
+      "omega_H_M": 0.0,
+      "strong_deflection_slope": 0.9995797911422003,
+      "rays": [
+        {
+          "eps": 0.01,
+          "scattering_b": 5.248113946933699,
+          "capture_b": 5.1441908984795655,
+          "turning_r": 3.272945516364779,
+          "deflection_rad": 4.229661811837525,
+          "total_orbit_angle_turns": 1.1731715849609643,
+          "capture_ingoing_azimuth_rad_from_r50": 5.9033577917203495,
+          "quadrature_abs_err_est": 1.7586407553086472e-10
+        },
+        {
+          "eps": 0.001,
+          "scattering_b": 5.201348575129338,
+          "capture_b": 5.190956270283926,
+          "turning_r": 3.0801685894705964,
+          "deflection_rad": 6.510644826601057,
+          "total_orbit_angle_turns": 1.536201306869234,
+          "capture_ingoing_azimuth_rad_from_r50": 8.225210662032811,
+          "quadrature_abs_err_est": 2.4595352918727744e-11
+        },
+        {
+          "eps": 0.0001,
+          "scattering_b": 5.196672037948902,
+          "capture_b": 5.195632807464362,
+          "turning_r": 3.0247629017140167,
+          "deflection_rad": 8.81048635499591,
+          "total_orbit_angle_turns": 1.9022324544412943,
+          "capture_ingoing_azimuth_rad_from_r50": 10.530291469623096,
+          "quadrature_abs_err_est": 2.2792311245821428e-10
+        },
+        {
+          "eps": 1e-05,
+          "scattering_b": 5.196204384230859,
+          "capture_b": 5.1961004611824055,
+          "turning_r": 3.0077726756700076,
+          "deflection_rad": 11.112739424833142,
+          "total_orbit_angle_turns": 2.2686474107543804,
+          "capture_ingoing_azimuth_rad_from_r50": 12.833183607428612,
+          "quadrature_abs_err_est": 1.9721288663265054e-10
+        },
+        {
+          "eps": 1e-06,
+          "scattering_b": 5.196157618859054,
+          "capture_b": 5.196147226554209,
+          "turning_r": 3.002452157747545,
+          "deflection_rad": 13.415285557795752,
+          "total_orbit_angle_turns": 2.6351090095125085,
+          "capture_ingoing_azimuth_rad_from_r50": 15.13580516015512,
+          "quadrature_abs_err_est": 2.9682831254200607e-10
+        }
+      ]
+    },
+    {
+      "a_over_M": 0.0,
+      "sign": -1,
+      "horizon_r": 2.0,
+      "photon_orbit_r": 3.0,
+      "bcritical": -5.196152422706632,
+      "double_root_residual": 0.0,
+      "omega_H_M": 0.0,
+      "strong_deflection_slope": 0.9995797911422003,
+      "rays": [
+        {
+          "eps": 0.01,
+          "scattering_b": -5.248113946933699,
+          "capture_b": -5.1441908984795655,
+          "turning_r": 3.272945516364779,
+          "deflection_rad": 4.229661811837525,
+          "total_orbit_angle_turns": 1.1731715849609643,
+          "capture_ingoing_azimuth_rad_from_r50": -5.9033577917203495,
+          "quadrature_abs_err_est": 1.7586407553086472e-10
+        },
+        {
+          "eps": 0.001,
+          "scattering_b": -5.201348575129338,
+          "capture_b": -5.190956270283926,
+          "turning_r": 3.0801685894705964,
+          "deflection_rad": 6.510644826601057,
+          "total_orbit_angle_turns": 1.536201306869234,
+          "capture_ingoing_azimuth_rad_from_r50": -8.225210662032811,
+          "quadrature_abs_err_est": 2.4595352918727744e-11
+        },
+        {
+          "eps": 0.0001,
+          "scattering_b": -5.196672037948902,
+          "capture_b": -5.195632807464362,
+          "turning_r": 3.0247629017140167,
+          "deflection_rad": 8.81048635499591,
+          "total_orbit_angle_turns": 1.9022324544412943,
+          "capture_ingoing_azimuth_rad_from_r50": -10.530291469623096,
+          "quadrature_abs_err_est": 2.2792311245821428e-10
+        },
+        {
+          "eps": 1e-05,
+          "scattering_b": -5.196204384230859,
+          "capture_b": -5.1961004611824055,
+          "turning_r": 3.0077726756700076,
+          "deflection_rad": 11.112739424833142,
+          "total_orbit_angle_turns": 2.2686474107543804,
+          "capture_ingoing_azimuth_rad_from_r50": -12.833183607428612,
+          "quadrature_abs_err_est": 1.9721288663265054e-10
+        },
+        {
+          "eps": 1e-06,
+          "scattering_b": -5.196157618859054,
+          "capture_b": -5.196147226554209,
+          "turning_r": 3.002452157747545,
+          "deflection_rad": 13.415285557795752,
+          "total_orbit_angle_turns": 2.6351090095125085,
+          "capture_ingoing_azimuth_rad_from_r50": -15.13580516015512,
+          "quadrature_abs_err_est": 2.9682831254200607e-10
+        }
+      ]
+    },
+    {
+      "a_over_M": 0.5,
+      "sign": 1,
+      "horizon_r": 1.8660254037844386,
+      "photon_orbit_r": 2.3472963553338606,
+      "bcritical": 4.096266658713867,
+      "double_root_residual": 3.552713678800501e-15,
+      "omega_H_M": 0.13397459621556135,
+      "strong_deflection_slope": 1.3125948271480479,
+      "rays": [
+        {
+          "eps": 0.01,
+          "scattering_b": 4.137229325301006,
+          "capture_b": 4.055303992126729,
+          "turning_r": 2.538138425831751,
+          "deflection_rad": 5.556509777976364,
+          "total_orbit_angle_turns": 1.3843459975033883,
+          "capture_ingoing_azimuth_rad_from_r50": 6.338872859245371,
+          "quadrature_abs_err_est": 6.792560603195368e-13
+        },
+        {
+          "eps": 0.001,
+          "scattering_b": 4.100362925372581,
+          "capture_b": 4.092170392055154,
+          "turning_r": 2.402604435940333,
+          "deflection_rad": 8.554298433843357,
+          "total_orbit_angle_turns": 1.861458880429429,
+          "capture_ingoing_azimuth_rad_from_r50": 9.3736545771809,
+          "quadrature_abs_err_est": 3.725695754919168e-10
+        },
+        {
+          "eps": 0.0001,
+          "scattering_b": 4.096676285379739,
+          "capture_b": 4.095857032047996,
+          "turning_r": 2.3643040789126215,
+          "deflection_rad": 11.574611029040195,
+          "total_orbit_angle_turns": 2.3421565596377163,
+          "capture_ingoing_azimuth_rad_from_r50": 12.398826994279736,
+          "quadrature_abs_err_est": 3.5200357643925903e-10
+        },
+        {
+          "eps": 1e-05,
+          "scattering_b": 4.096307621380455,
+          "capture_b": 4.096225696047281,
+          "turning_r": 2.3526271486892747,
+          "deflection_rad": 14.597708538738246,
+          "total_orbit_angle_turns": 2.82329747175496,
+          "capture_ingoing_azimuth_rad_from_r50": 15.422526488928685,
+          "quadrature_abs_err_est": 2.3293858066389395e-09
+        },
+        {
+          "eps": 1e-06,
+          "scattering_b": 4.096270754980526,
+          "capture_b": 4.096262562447208,
+          "turning_r": 2.348977370353533,
+          "deflection_rad": 17.62113687105131,
+          "total_orbit_angle_turns": 3.3044910359266697,
+          "capture_ingoing_azimuth_rad_from_r50": 18.44602661814238,
+          "quadrature_abs_err_est": 5.7711559048701426e-09
+        }
+      ]
+    },
+    {
+      "a_over_M": 0.5,
+      "sign": -1,
+      "horizon_r": 1.8660254037844386,
+      "photon_orbit_r": 3.532088886237956,
+      "bcritical": -6.13815572471545,
+      "double_root_residual": 0.0,
+      "omega_H_M": 0.13397459621556135,
+      "strong_deflection_slope": 0.85665226284449,
+      "rays": [
+        {
+          "eps": 0.01,
+          "scattering_b": -6.199537281962605,
+          "capture_b": -6.076774167468295,
+          "turning_r": 3.876579828365059,
+          "deflection_rad": 3.5957003336455147,
+          "total_orbit_angle_turns": 1.072273481976861,
+          "capture_ingoing_azimuth_rad_from_r50": -5.73651015587651,
+          "quadrature_abs_err_est": 5.818141649911067e-11
+        },
+        {
+          "eps": 0.001,
+          "scattering_b": -6.144293880440165,
+          "capture_b": -6.132017568990734,
+          "turning_r": 3.6339071205736104,
+          "deflection_rad": 5.549039474386397,
+          "total_orbit_angle_turns": 1.383157061760648,
+          "capture_ingoing_azimuth_rad_from_r50": -7.729949922931729,
+          "quadrature_abs_err_est": 7.22321472383311e-10
+        },
+        {
+          "eps": 0.0001,
+          "scattering_b": -6.138769540287921,
+          "capture_b": -6.137541909142978,
+          "turning_r": 3.5636036794744026,
+          "deflection_rad": 7.51987691718853,
+          "total_orbit_angle_turns": 1.6968255828131977,
+          "capture_ingoing_azimuth_rad_from_r50": -9.705951976813594,
+          "quadrature_abs_err_est": 5.765214267473557e-09
+        },
+        {
+          "eps": 1e-05,
+          "scattering_b": -6.138217106272697,
+          "capture_b": -6.138094343158203,
+          "turning_r": 3.5419873634785843,
+          "deflection_rad": 9.492990614997924,
+          "total_orbit_angle_turns": 2.010856381101891,
+          "capture_ingoing_azimuth_rad_from_r50": -11.679697643721772,
+          "quadrature_abs_err_est": 3.5443084170708183e-09
+        },
+        {
+          "eps": 1e-06,
+          "scattering_b": -6.138161862871174,
+          "capture_b": -6.138149586559725,
+          "turning_r": 3.535212351172255,
+          "deflection_rad": 11.46638400946773,
+          "total_orbit_angle_turns": 2.324931694496655,
+          "capture_ingoing_azimuth_rad_from_r50": -13.653165786424358,
+          "quadrature_abs_err_est": 5.395673022081152e-10
+        }
+      ]
+    },
+    {
+      "a_over_M": 0.9,
+      "sign": 1,
+      "horizon_r": 1.4358898943540672,
+      "photon_orbit_r": 1.5578546274233829,
+      "bcritical": 2.8444214034761695,
+      "double_root_residual": 8.881784197001252e-16,
+      "omega_H_M": 0.3133945031366293,
+      "strong_deflection_slope": 2.5826410850148327,
+      "rays": [
+        {
+          "eps": 0.01,
+          "scattering_b": 2.8728656175109313,
+          "capture_b": 2.8159771894414076,
+          "turning_r": 1.656626678308053,
+          "deflection_rad": 10.286075950810671,
+          "total_orbit_angle_turns": 2.1370798325901856,
+          "capture_ingoing_azimuth_rad_from_r50": 7.756297104677845,
+          "quadrature_abs_err_est": 5.598445642196208e-13
+        },
+        {
+          "eps": 0.001,
+          "scattering_b": 2.847265824879645,
+          "capture_b": 2.8415769820726933,
+          "turning_r": 1.58523842552362,
+          "deflection_rad": 16.183120366954004,
+          "total_orbit_angle_turns": 3.075623601051857,
+          "capture_ingoing_azimuth_rad_from_r50": 13.575767989781275,
+          "quadrature_abs_err_est": 1.843914055054156e-09
+        },
+        {
+          "eps": 0.0001,
+          "scattering_b": 2.844705845616517,
+          "capture_b": 2.844136961335822,
+          "turning_r": 1.5661467145808048,
+          "deflection_rad": 22.126077605186804,
+          "total_orbit_angle_turns": 4.021474622100365,
+          "capture_ingoing_azimuth_rad_from_r50": 19.511627146842415,
+          "quadrature_abs_err_est": 3.0489779193186453e-10
+        },
+        {
+          "eps": 1e-05,
+          "scattering_b": 2.8444498476902043,
+          "capture_b": 2.8443929592621346,
+          "turning_r": 1.560440643960718,
+          "deflection_rad": 28.07420898075016,
+          "total_orbit_angle_turns": 4.968149132681269,
+          "capture_ingoing_azimuth_rad_from_r50": 25.459164222807154,
+          "quadrature_abs_err_est": 1.0980798048115805e-09
+        },
+        {
+          "eps": 1e-06,
+          "scattering_b": 2.8444242478975728,
+          "capture_b": 2.8444185590547657,
+          "turning_r": 1.558668798675813,
+          "deflection_rad": 34.02291278479662,
+          "total_orbit_angle_turns": 5.914914748084825,
+          "capture_ingoing_azimuth_rad_from_r50": 31.40782067672876,
+          "quadrature_abs_err_est": 3.906486278492679e-09
+        }
+      ]
+    },
+    {
+      "a_over_M": 0.9,
+      "sign": -1,
+      "horizon_r": 1.4358898943540672,
+      "photon_orbit_r": 3.910267939103037,
+      "bcritical": -6.832319230446666,
+      "double_root_residual": 4.263256414560601e-14,
+      "omega_H_M": 0.3133945031366293,
+      "strong_deflection_slope": 0.7841958826707439,
+      "rays": [
+        {
+          "eps": 0.01,
+          "scattering_b": -6.900642422751133,
+          "capture_b": -6.763996038142199,
+          "turning_r": 4.3081086397641934,
+          "deflection_rad": 3.2671650671954797,
+          "total_orbit_angle_turns": 1.019985470341325,
+          "capture_ingoing_azimuth_rad_from_r50": -5.757526120555143,
+          "quadrature_abs_err_est": 3.478670115419219e-09
+        },
+        {
+          "eps": 0.001,
+          "scattering_b": -6.839151549677112,
+          "capture_b": -6.8254869112162195,
+          "turning_r": 4.028222678548621,
+          "deflection_rad": 5.054307722153258,
+          "total_orbit_angle_turns": 1.304418057888229,
+          "capture_ingoing_azimuth_rad_from_r50": -7.583909068509521,
+          "quadrature_abs_err_est": 2.5621477622904745e-11
+        },
+        {
+          "eps": 0.0001,
+          "scattering_b": -6.833002462369711,
+          "capture_b": -6.8316359985236215,
+          "turning_r": 3.946814368082363,
+          "deflection_rad": 6.858350042353351,
+          "total_orbit_angle_turns": 1.5915403106950456,
+          "capture_ingoing_azimuth_rad_from_r50": -9.393035655223946,
+          "quadrature_abs_err_est": 7.567533293058794e-09
+        },
+        {
+          "eps": 1e-05,
+          "scattering_b": -6.832387553638971,
+          "capture_b": -6.8322509072543625,
+          "turning_r": 3.921750511715403,
+          "deflection_rad": 8.664611162792738,
+          "total_orbit_angle_turns": 1.8790156965276794,
+          "capture_ingoing_azimuth_rad_from_r50": -11.199921332513894,
+          "quadrature_abs_err_est": 2.035799333743784e-09
+        },
+        {
+          "eps": 1e-06,
+          "scattering_b": -6.832326062765896,
+          "capture_b": -6.832312398127436,
+          "turning_r": 3.913891636423434,
+          "deflection_rad": 10.471146513423335,
+          "total_orbit_angle_turns": 2.1665347274507893,
+          "capture_ingoing_azimuth_rad_from_r50": -13.006530752327015,
+          "quadrature_abs_err_est": 1.6571134163896302e-09
+        }
+      ]
+    }
+  ],
+  "flat_deflection": 4.440892098500626e-16,
+  "horizon_proper_time_remaining_radial_E1": 1.3333333333333333,
+  "checks_pass": true
+}

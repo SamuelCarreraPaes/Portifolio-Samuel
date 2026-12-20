@@ -1,0 +1,11 @@
+98 alpha=0.1 am=0.04 0.5/5 periods 3.7s
+98 alpha=0.1 am=0.04 1.0/5 periods 6.2s
+98 alpha=0.1 am=0.04 1.5/5 periods 8.5s
+98 alpha=0.1 am=0.04 2.0/5 periods 10.8s
+98 alpha=0.1 am=0.04 2.5/5 periods 13.2s
+98 alpha=0.1 am=0.04 3.0/5 periods 15.9s
+98 alpha=0.1 am=0.04 3.5/5 periods 18.4s
+98 alpha=0.1 am=0.04 4.0/5 periods 20.8s
+98 alpha=0.1 am=0.04 4.5/5 periods 23.7s
+98 alpha=0.1 am=0.04 5.0/5 periods 25.9s
+{"nr": 98, "nphi": 64, "alpha": 0.1, "am": 0.04, "dt_periods": 0.1, "source_sha256": "18d2a4e2e101a1bf3454c9cc3387ea06f6a9e862e13dee8e82b78cd3963ce3ce", "complete": true, "periods_reached": 5.0, "elapsed_seconds": 25.900496674999886, "steps": 19621, "regression": {"1.5-2.5": {"max_absolute_difference": 5.421010862427522e-20, "pass": true}, "4-5": {"max_absolute_difference": 1.3877787807814457e-17, "pass": true}, "final_state_bitwise": true}}
