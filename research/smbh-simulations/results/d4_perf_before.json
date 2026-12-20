@@ -1,0 +1,90 @@
+{
+  "cases": [
+    {
+      "n": 24,
+      "p": 32,
+      "mode": 0,
+      "reflect": true,
+      "contact": false,
+      "diode": false,
+      "digest": "12562659394111dc0e5f04895d37075979975067e2debb79b17cdec9ebee057e",
+      "steps": 10
+    },
+    {
+      "n": 24,
+      "p": 32,
+      "mode": 0,
+      "reflect": true,
+      "contact": true,
+      "diode": false,
+      "digest": "e4bab2cc768188e31e9b97824e0cc29452291d322ab5b62058beaa6fa3fee996",
+      "steps": 10
+    },
+    {
+      "n": 24,
+      "p": 32,
+      "mode": 1,
+      "reflect": false,
+      "contact": false,
+      "diode": false,
+      "digest": "939bad00a959e765406db2907acd8bef9bd7b821d331d522f414f072b8b1908c",
+      "steps": 9
+    },
+    {
+      "n": 24,
+      "p": 32,
+      "mode": 1,
+      "reflect": false,
+      "contact": true,
+      "diode": true,
+      "digest": "e995f200a126c65e2bb7a13dd889c9e0fc422e42fbebb2b3202e61e3f3f92ec1",
+      "steps": 9
+    },
+    {
+      "n": 64,
+      "p": 96,
+      "mode": 0,
+      "reflect": true,
+      "contact": false,
+      "diode": false,
+      "digest": "4e9b40220c1a041f6158fe370200ec080d3a9be0e3661e8a5a16878e9d0f0b11",
+      "steps": 47
+    },
+    {
+      "n": 64,
+      "p": 96,
+      "mode": 0,
+      "reflect": true,
+      "contact": true,
+      "diode": false,
+      "digest": "45c94782804c5e46cdcca140d1479eb5d70d2930b5dd865b2596beb0d95cd0fb",
+      "steps": 47
+    },
+    {
+      "n": 64,
+      "p": 96,
+      "mode": 1,
+      "reflect": false,
+      "contact": false,
+      "diode": false,
+      "digest": "78d469140edc8945ba1d2184a5f9b8db4e682ffc64831fe8f04481ba76616145",
+      "steps": 34
+    },
+    {
+      "n": 64,
+      "p": 96,
+      "mode": 1,
+      "reflect": false,
+      "contact": true,
+      "diode": true,
+      "digest": "c8f003ab555d883e6d55d5a3bce5530c392bfe5776dca113390b5448c5761470",
+      "steps": 34
+    }
+  ],
+  "rhs_100_seconds": [
+    0.30628273899992564,
+    0.3089110169999003,
+    0.3341207830003441
+  ],
+  "median_seconds": 0.3089110169999003
+}

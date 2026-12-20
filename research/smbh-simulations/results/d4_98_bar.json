@@ -1,0 +1,159 @@
+{
+  "nr": 98,
+  "nphi": 64,
+  "am": 0.04,
+  "cfl": 0.35,
+  "source_sha256": "793c60472b33a855864a257db8f03691b16895f50c0b75b3fb96da60f03ee6cf",
+  "sink_face": 0.06,
+  "cut_face": 0.3,
+  "sink_cells": 1,
+  "cut_cells": 13,
+  "complete": true,
+  "periods_reached": 2.5,
+  "steps": 10743,
+  "elapsed_seconds": 11.234679213999698,
+  "min_density_at_chunk_ends": 1e-06,
+  "hist": [
+    {
+      "periods": 0.1,
+      "steps": 371,
+      "elapsed": 0.7482350860000224
+    },
+    {
+      "periods": 0.2,
+      "steps": 740,
+      "elapsed": 1.098574876999919
+    },
+    {
+      "periods": 0.3,
+      "steps": 1108,
+      "elapsed": 1.4315279499996905
+    },
+    {
+      "periods": 0.4,
+      "steps": 1477,
+      "elapsed": 1.8274738059999436
+    },
+    {
+      "periods": 0.5,
+      "steps": 1847,
+      "elapsed": 2.1835374180000144
+    },
+    {
+      "periods": 0.6,
+      "steps": 2216,
+      "elapsed": 2.6214807609999298
+    },
+    {
+      "periods": 0.7,
+      "steps": 2586,
+      "elapsed": 3.058117495999795
+    },
+    {
+      "periods": 0.8,
+      "steps": 2957,
+      "elapsed": 3.3887741710000228
+    },
+    {
+      "periods": 0.9,
+      "steps": 3356,
+      "elapsed": 3.7544659639997917
+    },
+    {
+      "periods": 1.0,
+      "steps": 3781,
+      "elapsed": 4.142921835999914
+    },
+    {
+      "periods": 1.1,
+      "steps": 4211,
+      "elapsed": 4.518788053999742
+    },
+    {
+      "periods": 1.2,
+      "steps": 4602,
+      "elapsed": 4.908578542999749
+    },
+    {
+      "periods": 1.3,
+      "steps": 4976,
+      "elapsed": 5.261174573999597
+    },
+    {
+      "periods": 1.4,
+      "steps": 5372,
+      "elapsed": 5.658229640999707
+    },
+    {
+      "periods": 1.5,
+      "steps": 5796,
+      "elapsed": 6.068751809999867
+    },
+    {
+      "periods": 1.6,
+      "steps": 6246,
+      "elapsed": 6.482193558999825
+    },
+    {
+      "periods": 1.7,
+      "steps": 6717,
+      "elapsed": 6.98469179499989
+    },
+    {
+      "periods": 1.8,
+      "steps": 7204,
+      "elapsed": 7.4812606689997665
+    },
+    {
+      "periods": 1.9,
+      "steps": 7699,
+      "elapsed": 7.994894687999931
+    },
+    {
+      "periods": 2.0,
+      "steps": 8173,
+      "elapsed": 8.507942657999592
+    },
+    {
+      "periods": 2.1,
+      "steps": 8674,
+      "elapsed": 9.035348615999737
+    },
+    {
+      "periods": 2.2,
+      "steps": 9196,
+      "elapsed": 9.610449137999694
+    },
+    {
+      "periods": 2.3,
+      "steps": 9704,
+      "elapsed": 10.210552271999859
+    },
+    {
+      "periods": 2.4,
+      "steps": 10205,
+      "elapsed": 10.710589546999927
+    },
+    {
+      "periods": 2.5,
+      "steps": 10743,
+      "elapsed": 11.234607948999837
+    }
+  ],
+  "window_periods": 1.0,
+  "window_time": 7.5398223686155035,
+  "initial_mass": 0.40571558168443245,
+  "initial_J": 0.08702707579441203,
+  "delta_M": 0.11437883734036913,
+  "delta_J": 0.017614752883160695,
+  "outer_M": -0.11739482652900185,
+  "outer_J": -0.02102474797695577,
+  "inner_M": 6.644630598609442e-05,
+  "inner_J": 2.8077781166057173e-06,
+  "gravity_torque": -0.003248291070843623,
+  "sink_M": 0.002949642611700897,
+  "sink_J": 0.0001588962448348606,
+  "floor_M": 9.97290542965343e-08,
+  "mass_closure_rel": -5.46826571865532e-17,
+  "J_closure_rel": 1.644484609665305e-16
+}

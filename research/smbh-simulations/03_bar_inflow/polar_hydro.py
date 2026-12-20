@@ -32,6 +32,19 @@ def primitive(U,r,floor):
             q[0,i,j]=rho; q[1,i,j]=u; q[2,i,j]=v
     return q
 
+@njit(cache=True,inline="always")
+def reconstruct_radial(q,k,left,right,j,i,nr):
+    ql=q[k,left,j]; qr=q[k,right,j]
+    a=ql; b=qr
+    if i>1 and i<nr: a+=.5*mc(ql-q[k,left-1,j],q[k,left+1,j]-ql)
+    if i>0 and i<nr-1: b-=.5*mc(qr-q[k,right-1,j],q[k,right+1,j]-qr)
+    return a,b
+
+@njit(cache=True,inline="always")
+def reconstruct_azimuth(q,k,i,j,jp,jm,jpp):
+    ql=q[k,i,j]; qr=q[k,i,jp]
+    return ql+.5*mc(ql-q[k,i,jm],qr-ql),qr-.5*mc(qr-ql,q[k,i,jpp]-qr)
+
 @njit(cache=True)
 def rhs(U,r,rf,phi,dr,dp,c,floor,t,am,mode,reflect,cut,contact=False,diode=False):
     nr,np_=U.shape[1:]
@@ -41,38 +54,33 @@ def rhs(U,r,rf,phi,dr,dp,c,floor,t,am,mode,reflect,cut,contact=False,diode=False
     for j in range(np_):
         for i in range(nr+1):
             left=max(0,i-1); right=min(nr-1,i)
-            a=np.empty(3); b=np.empty(3)
-            for k in range(3):
-                ql=q[k,left,j]; qr=q[k,right,j]
-                a[k]=ql; b[k]=qr
-                if i>1 and i<nr: a[k]+=.5*mc(ql-q[k,left-1,j],q[k,left+1,j]-ql)
-                if i>0 and i<nr-1: b[k]-=.5*mc(qr-q[k,right-1,j],q[k,right+1,j]-qr)
+            a0,b0=reconstruct_radial(q,0,left,right,j,i,nr)
+            a1,b1=reconstruct_radial(q,1,left,right,j,i,nr)
+            a2,b2=reconstruct_radial(q,2,left,right,j,i,nr)
             if i==0:
-                a[1]=-b[1] if reflect else min(b[1],0.)
+                a1=-b1 if reflect else min(b1,0.)
             elif i==nr:
-                b[1]=-a[1] if reflect else max(a[1],0.)
-            if a[0]<=0 or b[0]<=0:
-                a[0]=q[0,left,j]; b[0]=q[0,right,j]
-            f0,f1,f2=hll(a[0],a[1],a[2],b[0],b[1],b[2],c,contact)
+                b1=-a1 if reflect else max(a1,0.)
+            if a0<=0 or b0<=0:
+                a0=q[0,left,j]; b0=q[0,right,j]
+            f0,f1,f2=hll(a0,a1,a2,b0,b1,b2,c,contact)
             if diode and not reflect:
                 if i==0 and f0>0.:
-                    f0,f1,f2=hll(b[0],-b[1],b[2],b[0],b[1],b[2],c,contact)
+                    f0,f1,f2=hll(b0,-b1,b2,b0,b1,b2,c,contact)
                 elif i==nr and f0<0.:
-                    f0,f1,f2=hll(a[0],a[1],a[2],a[0],-a[1],a[2],c,contact)
+                    f0,f1,f2=hll(a0,a1,a2,a0,-a1,a2,c,contact)
                 if (i==0 and f0>1e-13) or (i==nr and f0<-1e-13):
                     raise ValueError("fluxo entrando na fronteira diodo")
             Fx[0,i,j]=rf[i]*f0; Fx[1,i,j]=rf[i]*f1; Fx[2,i,j]=rf[i]**2*f2
     for i in range(nr):
         for j in range(np_):
             jp=(j+1)%np_; jm=(j-1)%np_; jpp=(j+2)%np_
-            a=np.empty(3); b=np.empty(3)
-            for k in range(3):
-                ql=q[k,i,j]; qr=q[k,i,jp]
-                a[k]=ql+.5*mc(ql-q[k,i,jm],qr-ql)
-                b[k]=qr-.5*mc(qr-ql,q[k,i,jpp]-qr)
-            if a[0]<=0 or b[0]<=0:
-                a[0]=q[0,i,j]; b[0]=q[0,i,jp]
-            f0,f1,f2=hll(a[0],a[2],a[1],b[0],b[2],b[1],c,contact)
+            a0,b0=reconstruct_azimuth(q,0,i,j,jp,jm,jpp)
+            a1,b1=reconstruct_azimuth(q,1,i,j,jp,jm,jpp)
+            a2,b2=reconstruct_azimuth(q,2,i,j,jp,jm,jpp)
+            if a0<=0 or b0<=0:
+                a0=q[0,i,j]; b0=q[0,i,jp]
+            f0,f1,f2=hll(a0,a2,a1,b0,b2,b1,c,contact)
             Fy[0,i,j]=f0; Fy[1,i,j]=f2; Fy[2,i,j]=r[i]*f1
     L=np.empty_like(U); torque=0.
     omega=1/1.2; ramp=2*np.pi/omega

@@ -1,0 +1,81 @@
+{
+  "D3_pass": true,
+  "D3_flux_runs": 43,
+  "D3_disk_runs": 3,
+  "D3_regression_bitwise_metrics": true,
+  "performance_fixture_bitwise": true,
+  "rhs_median_speedup": 1.3077659974517102,
+  "aligned_98": {
+    "complete": true,
+    "excess": {
+      "sink_M": -0.0022580036243502397,
+      "inner_M": -0.0004581620767198504,
+      "delta_M": 0.12011101995990542,
+      "delta_J": 0.017949936105191966,
+      "gravity_torque": -0.003248291070843623,
+      "inward_M": 0.11739475452978135,
+      "inward_J": 0.021024726686617964,
+      "total_removed_M": -0.00271616570107009
+    },
+    "control_sink": 0.005207646236051137,
+    "bar_sink": 0.002949642611700897,
+    "floor_fraction_max": 2.4581026413253223e-07,
+    "closure_max": 3.7576642207837046e-15
+  },
+  "aligned_196": {
+    "complete": true,
+    "excess": {
+      "sink_M": -0.0019437632004710675,
+      "inner_M": -0.0002817445844686062,
+      "delta_M": 0.07066423702154884,
+      "delta_J": 0.0030751230531617935,
+      "gravity_torque": -0.004449202009952488,
+      "inward_M": 0.06843858728595578,
+      "inward_J": 0.007416905879203603,
+      "total_removed_M": -0.002225507784939674
+    },
+    "control_sink": 0.002494390740931969,
+    "bar_sink": 0.0005506275404609015,
+    "floor_fraction_max": 4.004037921869015e-07,
+    "closure_max": 1.5040690574427448e-15
+  },
+  "boundary_99": {
+    "complete": true,
+    "excess": {
+      "sink_M": -0.0015237256544291503,
+      "inner_M": -1.132376597671945e-05,
+      "delta_M": 0.11765921119298334,
+      "delta_J": 0.017822101931324517,
+      "gravity_torque": -0.003084813319417659,
+      "inward_M": 0.11612412231257223,
+      "inward_J": 0.020816358239093006,
+      "total_removed_M": -0.0015350494204058698
+    },
+    "control_sink": 0.004137275587102076,
+    "bar_sink": 0.002613549932672926,
+    "floor_fraction_max": 3.172244156750054e-07,
+    "closure_max": 1.9886336607168902e-15
+  },
+  "D4_relative_changes": {
+    "sink_M": 0.1616660011893509,
+    "inward_M": 0.7153298918820876,
+    "gravity_torque": 0.26991602908173845,
+    "inward_J": 1.834703180684762
+  },
+  "D4_gates": {
+    "positive_sink_excess": false,
+    "positive_inward_M": true,
+    "negative_torque": true,
+    "convergence_10pct": false,
+    "floor": true
+  },
+  "D4_pass": false,
+  "D4b_relative_changes": {
+    "sink_M": 0.3251890129859222,
+    "total_removed_M": 0.43484691681324705,
+    "inward_M": 0.010823585962580453,
+    "gravity_torque": 0.050327309917921455,
+    "inward_J": 0.009910637633048662
+  },
+  "D4b_center_dependence": true
+}

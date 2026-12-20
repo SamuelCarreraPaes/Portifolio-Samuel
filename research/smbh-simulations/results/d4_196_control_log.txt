@@ -1,0 +1,26 @@
+196x128 am=0.0 0.1/2.5 periods, 3.5s
+196x128 am=0.0 0.2/2.5 periods, 6.7s
+196x128 am=0.0 0.3/2.5 periods, 10.2s
+196x128 am=0.0 0.4/2.5 periods, 13.2s
+196x128 am=0.0 0.5/2.5 periods, 16.0s
+196x128 am=0.0 0.6/2.5 periods, 19.4s
+196x128 am=0.0 0.7/2.5 periods, 22.6s
+196x128 am=0.0 0.8/2.5 periods, 25.7s
+196x128 am=0.0 0.9/2.5 periods, 29.0s
+196x128 am=0.0 1.0/2.5 periods, 32.1s
+196x128 am=0.0 1.1/2.5 periods, 35.3s
+196x128 am=0.0 1.2/2.5 periods, 39.4s
+196x128 am=0.0 1.3/2.5 periods, 42.7s
+196x128 am=0.0 1.4/2.5 periods, 47.1s
+196x128 am=0.0 1.5/2.5 periods, 51.6s
+196x128 am=0.0 1.6/2.5 periods, 55.1s
+196x128 am=0.0 1.7/2.5 periods, 59.1s
+196x128 am=0.0 1.8/2.5 periods, 62.8s
+196x128 am=0.0 1.9/2.5 periods, 67.0s
+196x128 am=0.0 2.0/2.5 periods, 70.9s
+196x128 am=0.0 2.1/2.5 periods, 74.3s
+196x128 am=0.0 2.2/2.5 periods, 77.7s
+196x128 am=0.0 2.3/2.5 periods, 81.0s
+196x128 am=0.0 2.4/2.5 periods, 84.3s
+196x128 am=0.0 2.5/2.5 periods, 88.2s
+{"nr": 196, "nphi": 128, "am": 0.0, "cfl": 0.35, "source_sha256": "793c60472b33a855864a257db8f03691b16895f50c0b75b3fb96da60f03ee6cf", "sink_face": 0.06, "cut_face": 0.3, "sink_cells": 2, "cut_cells": 26, "complete": true, "periods_reached": 2.5, "steps": 19426, "elapsed_seconds": 88.23030271200014, "min_density_at_chunk_ends": 1e-06, "window_periods": 1.0, "window_time": 7.5398223686155035, "initial_mass": 0.2647618886492535, "initial_J": 0.05406345043402919, "delta_M": -0.002786091615575248, "delta_J": -0.0001362487116748079, "outer_M": -8.50823456925304e-09, "outer_J": -2.517520303721042e-09, "inner_M": 0.00029172659554842776, "inner_J": 1.097992187951946e-05, "gravity_torque": 0.0, "sink_M": 0.002494390740931969, "sink_J": 0.00012527130731551084, "floor_M": 1.7212670474416246e-08, "mass_closure_rel": 3.974915658324852e-16, "J_closure_rel": -1.5040690574427448e-15}

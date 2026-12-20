@@ -1,0 +1,321 @@
+{
+  "note": "Final snapshots at 2.5 periods, not late-time averages.",
+  "profiles": [
+    {
+      "nr": 98,
+      "nphi": 64,
+      "mode": "control",
+      "bins": [
+        {
+          "r_inner": 0.04,
+          "r_outer": 0.06,
+          "mass": 5.7243634416684454e-08,
+          "J": 1.4075743039686774e-09,
+          "specific_j": 0.024589184776821583,
+          "mean_density": 9.110607377960675e-06,
+          "mass_weighted_radial_velocity": -0.6458236379876937
+        },
+        {
+          "r_inner": 0.06,
+          "r_outer": 0.1,
+          "mass": 0.0007308888859547791,
+          "J": 3.787357894747734e-05,
+          "specific_j": 0.051818518074744156,
+          "mean_density": 0.03635143095332238,
+          "mass_weighted_radial_velocity": -0.31439166381041306
+        },
+        {
+          "r_inner": 0.1,
+          "r_outer": 0.14,
+          "mass": 0.03217775625723086,
+          "J": 0.0036775018419724493,
+          "specific_j": 0.11428708119280552,
+          "mean_density": 1.0669268679050952,
+          "mass_weighted_radial_velocity": 0.02771765891132846
+        },
+        {
+          "r_inner": 0.14,
+          "r_outer": 0.2,
+          "mass": 0.06559807864599841,
+          "J": 0.010742353721386374,
+          "specific_j": 0.1637601884554842,
+          "mean_density": 1.0235547523374067,
+          "mass_weighted_radial_velocity": -0.0018598778550346915
+        },
+        {
+          "r_inner": 0.2,
+          "r_outer": 0.3,
+          "mass": 0.15729605625091236,
+          "J": 0.03906137538333722,
+          "specific_j": 0.24833029075457605,
+          "mean_density": 1.0013777952477412,
+          "mass_weighted_radial_velocity": 2.684969521083028e-05
+        },
+        {
+          "r_inner": 0.3,
+          "r_outer": 0.5,
+          "mass": 0.503147135364302,
+          "J": 0.20385635932992385,
+          "specific_j": 0.40516251609446674,
+          "mean_density": 1.0009794211969456,
+          "mass_weighted_radial_velocity": -8.941453659204313e-07
+        },
+        {
+          "r_inner": 0.5,
+          "r_outer": 1.0,
+          "mass": 2.344128178513361,
+          "J": 1.8169904813708837,
+          "specific_j": 0.7751242009825647,
+          "mean_density": 0.994878898270406,
+          "mass_weighted_radial_velocity": -3.6430194883449757e-07
+        },
+        {
+          "r_inner": 1.0,
+          "r_outer": 2.0,
+          "mass": 4.170879924110173,
+          "J": 5.479016872263312,
+          "specific_j": 1.3136357248242339,
+          "mean_density": 0.44254410464325544,
+          "mass_weighted_radial_velocity": 1.3024440236940699e-05
+        }
+      ]
+    },
+    {
+      "nr": 98,
+      "nphi": 64,
+      "mode": "bar",
+      "bins": [
+        {
+          "r_inner": 0.04,
+          "r_outer": 0.06,
+          "mass": 3.903378074514605e-06,
+          "J": 2.211985721354258e-07,
+          "specific_j": 0.05666849787870789,
+          "mean_density": 0.0006212419153155239,
+          "mass_weighted_radial_velocity": 0.11767144207142079
+        },
+        {
+          "r_inner": 0.06,
+          "r_outer": 0.1,
+          "mass": 0.005069133823457279,
+          "J": 0.0003680396210841035,
+          "specific_j": 0.07260404516862627,
+          "mean_density": 0.25211803287423273,
+          "mass_weighted_radial_velocity": -0.004496219924614925
+        },
+        {
+          "r_inner": 0.1,
+          "r_outer": 0.14,
+          "mass": 0.010677946520300071,
+          "J": 0.0012753943080096599,
+          "specific_j": 0.11944190819695348,
+          "mean_density": 0.3540516605784707,
+          "mass_weighted_radial_velocity": 0.019766832427601837
+        },
+        {
+          "r_inner": 0.14,
+          "r_outer": 0.2,
+          "mass": 0.2351059342846895,
+          "J": 0.04085552017386593,
+          "specific_j": 0.17377494233894591,
+          "mean_density": 3.6684579991810424,
+          "mass_weighted_radial_velocity": 0.004836556707031415
+        },
+        {
+          "r_inner": 0.2,
+          "r_outer": 0.3,
+          "mass": 0.26923750101828015,
+          "J": 0.0621426533760409,
+          "specific_j": 0.23080979856450853,
+          "mean_density": 1.71401916611074,
+          "mass_weighted_radial_velocity": -0.0008205934572849512
+        },
+        {
+          "r_inner": 0.3,
+          "r_outer": 0.5,
+          "mass": 0.2974674782910018,
+          "J": 0.11838964466920981,
+          "specific_j": 0.3979918925906699,
+          "mean_density": 0.5917927447386749,
+          "mass_weighted_radial_velocity": -0.004228458665312634
+        },
+        {
+          "r_inner": 0.5,
+          "r_outer": 1.0,
+          "mass": 2.291256065268448,
+          "J": 1.7506665402290993,
+          "specific_j": 0.7640641160829781,
+          "mean_density": 0.9724392764713597,
+          "mass_weighted_radial_velocity": -0.0007944063727226825
+        },
+        {
+          "r_inner": 1.0,
+          "r_outer": 2.0,
+          "mass": 3.6313363378327335,
+          "J": 4.76542168345985,
+          "specific_j": 1.312305234249925,
+          "mean_density": 0.38529675213020015,
+          "mass_weighted_radial_velocity": 0.006845285876962967
+        }
+      ]
+    },
+    {
+      "nr": 196,
+      "nphi": 128,
+      "mode": "control",
+      "bins": [
+        {
+          "r_inner": 0.04,
+          "r_outer": 0.06,
+          "mass": 1.8942567718895995e-05,
+          "J": 9.996612432708293e-07,
+          "specific_j": 0.05277327013452489,
+          "mean_density": 0.003014803287315266,
+          "mass_weighted_radial_velocity": -0.03259600678197681
+        },
+        {
+          "r_inner": 0.06,
+          "r_outer": 0.1,
+          "mass": 0.005580919777270327,
+          "J": 0.00046045845313112373,
+          "specific_j": 0.08250583622550074,
+          "mean_density": 0.2775721779849662,
+          "mass_weighted_radial_velocity": -0.05983594053717752
+        },
+        {
+          "r_inner": 0.1,
+          "r_outer": 0.14,
+          "mass": 0.03518455207909884,
+          "J": 0.003852204053339151,
+          "specific_j": 0.10948566418236509,
+          "mean_density": 1.1666240383047506,
+          "mass_weighted_radial_velocity": 0.00303778353168929
+        },
+        {
+          "r_inner": 0.14,
+          "r_outer": 0.2,
+          "mass": 0.06395103007058792,
+          "J": 0.010547270052960418,
+          "specific_j": 0.16492728954199087,
+          "mean_density": 0.9978551521129908,
+          "mass_weighted_radial_velocity": -0.00010301454423063445
+        },
+        {
+          "r_inner": 0.2,
+          "r_outer": 0.3,
+          "mass": 0.1572403525390022,
+          "J": 0.03906626950168042,
+          "specific_j": 0.24844938891872775,
+          "mean_density": 1.0010231744037785,
+          "mass_weighted_radial_velocity": 2.2667925088937904e-06
+        },
+        {
+          "r_inner": 0.3,
+          "r_outer": 0.5,
+          "mass": 0.5031405016836297,
+          "J": 0.20388450341671865,
+          "specific_j": 0.40522379481371873,
+          "mean_density": 1.000966223908572,
+          "mass_weighted_radial_velocity": 4.852829403536907e-07
+        },
+        {
+          "r_inner": 0.5,
+          "r_outer": 1.0,
+          "mass": 2.3440578408732695,
+          "J": 1.8169932927416172,
+          "specific_j": 0.7751486593286041,
+          "mean_density": 0.9948490460487899,
+          "mass_weighted_radial_velocity": -3.4439101084401325e-08
+        },
+        {
+          "r_inner": 1.0,
+          "r_outer": 2.0,
+          "mass": 4.170868985116067,
+          "J": 5.478923156731023,
+          "specific_j": 1.3136167010478643,
+          "mean_density": 0.44254294397993266,
+          "mass_weighted_radial_velocity": 3.6426315450155575e-06
+        }
+      ]
+    },
+    {
+      "nr": 196,
+      "nphi": 128,
+      "mode": "bar",
+      "bins": [
+        {
+          "r_inner": 0.04,
+          "r_outer": 0.06,
+          "mass": 3.2600372439139327e-07,
+          "J": 1.5372992529093534e-08,
+          "specific_j": 0.04715588006791309,
+          "mean_density": 5.188510420325813e-05,
+          "mass_weighted_radial_velocity": 0.2230392728425417
+        },
+        {
+          "r_inner": 0.06,
+          "r_outer": 0.1,
+          "mass": 0.003960940782055198,
+          "J": 0.00029407925629770944,
+          "specific_j": 0.07424480003084562,
+          "mean_density": 0.1970010327369882,
+          "mass_weighted_radial_velocity": 0.008471366837888543
+        },
+        {
+          "r_inner": 0.1,
+          "r_outer": 0.14,
+          "mass": 0.061783040662219735,
+          "J": 0.007747566837847758,
+          "specific_j": 0.12539957170779695,
+          "mean_density": 2.048557566799966,
+          "mass_weighted_radial_velocity": 0.005890293057653127
+        },
+        {
+          "r_inner": 0.14,
+          "r_outer": 0.2,
+          "mass": 0.24580420170874812,
+          "J": 0.03968617248553381,
+          "specific_j": 0.16145441050091452,
+          "mean_density": 3.8353876210494673,
+          "mass_weighted_radial_velocity": -0.0001209976406374374
+        },
+        {
+          "r_inner": 0.2,
+          "r_outer": 0.3,
+          "mass": 0.1538366706599499,
+          "J": 0.035492432140394194,
+          "specific_j": 0.23071503035091587,
+          "mean_density": 0.9793546625732391,
+          "mass_weighted_radial_velocity": -0.00419271827432496
+        },
+        {
+          "r_inner": 0.3,
+          "r_outer": 0.5,
+          "mass": 0.32546459202443156,
+          "J": 0.13155904081292447,
+          "specific_j": 0.4042192116648092,
+          "mean_density": 0.6474912327759417,
+          "mass_weighted_radial_velocity": -0.0022925293610827724
+        },
+        {
+          "r_inner": 0.5,
+          "r_outer": 1.0,
+          "mass": 2.297292523053237,
+          "J": 1.7456388318891598,
+          "specific_j": 0.7598678942153624,
+          "mean_density": 0.9750012287252654,
+          "mass_weighted_radial_velocity": -0.0005183186015944418
+        },
+        {
+          "r_inner": 1.0,
+          "r_outer": 2.0,
+          "mass": 3.656739126489698,
+          "J": 4.7997269782271905,
+          "specific_j": 1.3125702469332858,
+          "mean_density": 0.38799207171891664,
+          "mass_weighted_radial_velocity": 0.00735218240825913
+        }
+      ]
+    }
+  ]
+}

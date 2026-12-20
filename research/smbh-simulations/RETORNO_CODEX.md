@@ -265,3 +265,146 @@ C permanece com viés de bojo; B inconclusiva; F bloqueada. Não promover
 o solver nem editar/publicar manuscritos como se as hipóteses estivessem
 validadas. A regressão desta etapa é restrita aos fluxos e 15 passos,
 não uma reexecução completa da antiga suíte hidrodinâmica.
+
+# Continuação D3/D4 — 20/12/2026
+
+Base: 08650c55d5571f056352a28ef440535c0e54eb32. Protocolos antes
+de cada subexperimento em PROTOCOLO_D3.md e PROTOCOLO_D4.md,
+incluindo o teste adicional D4b registrado depois de observar a
+primeira malha D4. Separar diagnóstico exploratório de validação cega.
+
+## D3 — validação por soluções independentes
+
+polar_validation.py: 43 rodadas de fluxo (24 contatos, 3 ondas
+lisas não lineares, 16 Riemann incluindo quatro CFL alternativos)
+e 3 discos estratificados. Contatos: harness 1D compartilha HLL/MC
+com o solver e usa SSP-RK2; ondas/choques: P.rhs polar real num
+anel r=1 com movimento radial explicitamente restringido (força
+radial externa). Solução analítica isoterma, incluindo curvas de
+choque/rarefação (referência:
+https://cu-numpde.github.io/fall23/slides/2023-12-06-systems.html).
+Comparação com médias de célula de referência; positividade em
+todos os estágios dos testes 1D/anel sem uso de piso. A ordem é
+estimada entre 128 e 256 pontos. Não é teste de choques radiais
+em disco 2D, nem uma demonstração de estabilidade geral.
+
+| Experimento na malha 256, CFL=.35 | L1 rho normalizado | L1 velocidade normalizado |
+|---|---:|---:|
+| contato liso (ambos sinais, velocidade tangencial / 0,3) | 0 | 5,9e-5 |
+| contato descontínuo (ambos sinais, velocidade tangencial / 0,3) | 0 | 0,014981 |
+| onda lisa não linear (escala 0,05) | 9,7e-5 | 9,6e-5 |
+| tubo isotérmico (densidade 8:1) | 0,003832 | 0,006620 |
+| tubo forte (densidade 1000:1) | 0,003383 | 0,073815 |
+| colisão | 0,016187 | 0,017428 |
+| expansão | 0,008354 | 0,008007 |
+
+A ordem de convergência na onda lisa é 2,036 (rho) e 2,029 (u).
+Contato liso upwind: 2,069; descontínuo: 0,851 (não presumir 2ª
+ordem em descontinuidades). A maior sensibilidade CFL dos quatro
+Riemann é 0,002684 na velocidade do tubo forte. Gates D3a/b passam.
+
+Disco 2D Kepler, rho=r^-1, v_phi=sqrt(1/r-c²), sem piso,
+um período orbital. RMS:
+
+| Malha / CFL | Mach radial | erro v_phi | erro rho |
+|---|---:|---:|---:|
+| 48x64 / .35 | 0,02411285 | 1,41197e-4 | 0,00262695 |
+| 96x128 / .35 | 0,00643199 | 3,78564e-5 | 0,00052684 |
+| 96x128 / .2 | 0,00643204 | 3,78573e-5 | 0,00052685 |
+
+D3c passa equilíbrio, conservação (resíduos <2e-15), piso nulo e
+sensibilidade CFL. A velocidade radial espúria cai 73,3%. O estado
+é equilíbrio contínuo com erro de discretização, não um esquema
+bem balanceado geral.
+
+## Otimização sem mudança numérica
+
+Eliminar alocação de vetores temporários em cada face no RHS,
+mesma aritmética de reconstrução. perf_regression.py: os oito
+casos de RHS e trajetória curta são idênticos bit a bit pelos
+hashes, incluindo modos, fronteiras e fluxo tangencial. Mediana de
+100 RHS em 196x128: 0,30891 s -> 0,23621 s (1,308x); benchmark
+local, não garantia para máquinas/execuções diferentes. Reexecutados
+os 46 testes D3 após patch; métricas e número de passos idênticos
+(excluindo elapsed). Resultados originais e regressão separados.
+
+## D4 — janela tardia completa, duas malhas alinhadas
+
+Quatro rodadas completaram 2,5 períodos, janela analisada
+1,5–2,5. Malhas 98x64 e 196x128, faces do sink r=.06 e diagnóstico
+r=.30 alinhadas em ambas; domínio r=.04..2. Diodo sem ingresso,
+a_m=.04 e controle 0. Taxas/integrais em unidades de código.
+O piso de densidade na região central contribui <4,01e-7 da
+massa inicial da janela (meta <1e-5); fechamento máximo M/J
+3,76e-15. Os controles também capturam massa via sink; não
+interpretar captura como taxa de acreção de SMBH observada.
+
+| Malha | Barra | M_sink | M_face inward | T_grav | Delta M (<.30) | Delta J (<.30) |
+|---|---|---:|---:|---:|---:|---:|
+| 98x64 | não | 0,00520765 | 7,20e-8 | 0 | -0,00573218 | -0,00033518 |
+| 98x64 | sim | 0,00294964 | 0,11739483 | -0,00324829 | 0,11437884 | 0,01761475 |
+| 196x128 | não | 0,00249439 | 8,51e-9 | 0 | -0,00278609 | -0,00013625 |
+| 196x128 | sim | 0,00055063 | 0,06843860 | -0,00444920 | 0,06787815 | 0,00293887 |
+
+Torque físico negativo com barra e influxo positivo na fronteira
+r=.30 em ambas as resoluções. No entanto, excesso de sink
+(barra menos controle) é -0,00225800 e -0,00194376,
+respectivamente. Mesmo incluindo saída pelo raio interno,
+excesso de remoção é negativo (-0,00271617 e -0,00222551).
+Portanto, os resultados não sustentam aumento de acreção pelo
+sink neste intervalo e neste modelo. O gás acumula dentro de
+r=.30, junto com J advectado, apesar do torque gravitacional
+negativo. No estado final, perfis anulares mostram massa
+em .14..20 de 0,235106 (barra) vs 0,065598 (controle) na
+98x64 e 0,245804 vs 0,063951 na 196x128: fatores 3,584 e 3,844.
+Perfis são instantâneos, não médias. A hipótese de acumulação/
+gargalo merece teste de duração, torques locais, instabilidades,
+viscosidade física, autogravidade e sensibilidade ao sink.
+
+Critério D4 (diferença absoluta coarse/fine normalizada pela
+magnitude fina): excesso sink 16,17%; influxo massa 71,53%;
+torque gravitacional 26,99%; influxo angular 183,47%.
+Nenhum atinge 10%. O sinal do excesso de sink também reprova.
+Não declarar convergência física. A malha 392x256 foi adiada
+por custo (e necessidade de diagnosticar primeiro o gargalo).
+
+## D4b — sensibilidade ao centro
+
+Domínio .02..2, 99x64, dr=.02, as mesmas faces .06/.30;
+duas células do sink. Par completo barra/controle. Varia
+conjuntamente a fronteira e área efetiva do sink, não isola
+um parâmetro. Excesso (barra - controle):
+
+| Métrica | D4 base 98x64 | D4b 99x64 | diferença / abs(base) |
+|---|---:|---:|---:|
+| massa pelo raio .30 | 0,11739475 | 0,11612412 | 1,08% |
+| torque gravitacional | -0,00324829 | -0,00308481 | 5,03% |
+| influxo J | 0,02102473 | 0,02081636 | 0,99% |
+| massa sink | -0,00225800 | -0,00152373 | 32,52% |
+| sink + saída interna | -0,00271617 | -0,00153505 | 43,48% |
+
+O sinal negativo do excesso de remoção persiste, mas sua
+magnitude depende do centro; nesta comparação em resolução
+radial fixa o influxo a .30 é muito mais estável. Não confundir
+a pequena diferença D4b com convergência em resolução (D4 falha).
+Fechamento de massa/J <2e-15. Não reajustar a fronteira/sink
+com o propósito de forçar a hipótese.
+
+## Veredito e continuidade
+
+D3 aprovado para testes especificados, com 46 reexecuções
+idênticas nas métricas após otimização; D4 completo nas duas
+malhas, REPROVADO no gate científico e sem base para promover
+a hipótese de acreção. D4b comprova sensibilidade numérica/
+de modelagem central nas condições testadas. A próxima fase
+deverá separar transporte em escalas galácticas, armazenamento
+em anel e transferência para escalas não resolvidas, com
+uma lei física de transporte angular e testes de convergência
+em resolução/duração. Testes de Riemann radiais/2D continuam
+úteis. E (r-z e Sedov esférica) pode avançar de forma independente,
+sem tratar este diagnóstico como validação da acreção. C ainda
+enviesada, B inconclusiva, F bloqueada.
+Checkpoints binários D4 foram guardados localmente em data/
+para verificação/reinício e não enviados ao repositório. Os
+perfis derivados, resultados JSON, logs, protocolos e código
+permitem reproduzir as rodadas. Não editar nem publicar manuscritos.

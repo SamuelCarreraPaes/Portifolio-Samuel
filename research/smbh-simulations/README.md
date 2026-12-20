@@ -266,3 +266,35 @@ Os resultados D1 e D2 não tornam as taxas físicas de acreção publicáveis
 como validadas. Ver `RETORNO_CODEX.md` para o veredito, limites e próximos testes.
 
 Verificação dos artefatos D: `python 03_bar_inflow/audit_d.py` (resultados em `results/d_audit.json`).
+
+## D3/D4 — validação e convergência polar alinhada
+
+Protocolos: `03_bar_inflow/PROTOCOLO_D3.md`,
+`03_bar_inflow/PROTOCOLO_D4.md`. D3 usa referências analíticas
+independentes e não as taxas de alimentação da própria simulação.
+Reproduzir:
+
+```sh
+python 03_bar_inflow/polar_validation.py --suite flux --output results/d3_flux_repro.json
+python 03_bar_inflow/polar_validation.py --suite disk --output results/d3_disk_repro.json
+python 03_bar_inflow/perf_regression.py --output results/d4_perf_repro.json --compare results/d4_perf_before.json
+# D4: checkpoints locais não publicados; usar novo caminho ou --resume
+for n in 98 196; do
+  for a in 0 .04; do
+    python 03_bar_inflow/polar_convergence.py --nr "$n" --nphi "$((n*64/98))" --am "$a" \
+      --checkpoint "data/d4_${n}_${a}.npz" --output "results/d4_${n}_${a}_repro.json"
+  done
+done
+```
+
+O benchmark de desempenho é sensível à máquina e à concorrência.
+A conformidade numérica, não o tempo, é o requisito de regressão.
+A condição de diodo e o raio efetivo do sink não são modelos físicos
+validados da região SMBH. Ver o retorno técnico.
+
+Teste adicional de sensibilidade do centro:
+`python 03_bar_inflow/polar_boundary.py --am .04 --output results/d4b_99_bar_repro.json`
+e repetir com `--am 0`. Ele altera o domínio interno e a área do sink,
+não isola uma única condição física. `audit_d34.py` verifica os
+artefatos registrados e os critérios; `polar_radial_profiles.py` gera
+perfis instantâneos dos checkpoints D4 locais, não médias temporais.
