@@ -1,0 +1,1685 @@
+{
+  "checks_pass": true,
+  "scope": "l=2 finite-cutoff spectral-projector matching; rectangle Re(s)=[.025,1], Im(s)=[-.6,.6]; sampled winding, not rigorous root enclosure",
+  "manufactured_control": {
+    "model": "two shifted P\u00f6schl-Teller channels, exact growing pair .4\u00b1.23i",
+    "roots": [
+      {
+        "expected": [
+          0.4,
+          0.23
+        ],
+        "found": [
+          0.3999999999888651,
+          0.23000000001357845
+        ],
+        "residual": 1.51784041307913e-13
+      },
+      {
+        "expected": [
+          0.4,
+          -0.23
+        ],
+        "found": [
+          0.3999999999888709,
+          -0.23000000001358928
+        ],
+        "residual": 2.7805337062327628e-15
+      }
+    ],
+    "contour": {
+      "points": 512,
+      "winding_raw": 2.0000000000000018,
+      "winding": 2,
+      "min_abs_det": 0.0590388566493044,
+      "max_phase_step": 0.304534922327222,
+      "initial_uniform": {
+        "points": 256,
+        "winding_raw": 1.9999999999999998,
+        "winding": 2,
+        "min_abs_det": 0.0590388566493044,
+        "max_phase_step": 0.5684691981227672
+      },
+      "doubled_uniform": {
+        "points": 512,
+        "winding_raw": 2.0000000000000018,
+        "winding": 2,
+        "min_abs_det": 0.0590388566493044,
+        "max_phase_step": 0.304534922327222
+      },
+      "direct_evaluations": 257,
+      "min_endpoint_gap": 0.024999999062283125,
+      "min_seed_angle": 0.9999999999999997,
+      "min_seed_wedge_norm": 0.2633812500117981,
+      "max_projector_error": 2.5709746394360633e-16
+    }
+  },
+  "controls": [
+    {
+      "alpha": 0.7256128492623541,
+      "scalar_reference_rates": [],
+      "runs": [
+        {
+          "points": 522,
+          "winding_raw": 3.224729052039399e-16,
+          "winding": 0,
+          "min_abs_det": 0.11845440798840459,
+          "max_phase_step": 0.6306999525860167,
+          "initial_uniform": {
+            "points": 256,
+            "winding_raw": 6.228586251199387e-16,
+            "winding": 0,
+            "min_abs_det": 0.11845440798840459,
+            "max_phase_step": 1.8755999948523678
+          },
+          "doubled_uniform": {
+            "points": 512,
+            "winding_raw": 3.224729052039399e-16,
+            "winding": 0,
+            "min_abs_det": 0.11845440798840459,
+            "max_phase_step": 0.9559099223418456
+          },
+          "direct_evaluations": 262,
+          "min_endpoint_gap": 0.02499997875585304,
+          "min_seed_angle": 0.9999999999999997,
+          "min_seed_wedge_norm": 0.2666776405592407,
+          "max_projector_error": 4.635403538595764e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.02499997875585304,
+            "min_seed_angle": 0.9999999999999996,
+            "min_seed_wedge_norm": 0.2667327209819113,
+            "max_projector_error": 4.0305262120756405e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.1336674999892303e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 2.9829579839181576e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.4839727259410447e-06
+            }
+          ],
+          "profile": {
+            "join_error": 5.58497496624169e-11,
+            "affine_interpolation_error": 1.967333805174509e-07,
+            "horizon_exponent_relative_error": 5.3110485743676494e-06,
+            "horizon_tortoise_ratio": 1.0,
+            "q_start": 2e-06,
+            "z_start": -24.24471875483563,
+            "z_outer_max": 400.0,
+            "complex_affine_error": 1.967333806786832e-07,
+            "fixed_outer_z": 100.0
+          }
+        },
+        {
+          "points": 776,
+          "winding_raw": 3.9646497591854257e-16,
+          "winding": 0,
+          "min_abs_det": 0.11836932308702797,
+          "max_phase_step": 0.6436008209907387,
+          "initial_uniform": {
+            "points": 384,
+            "winding_raw": 1.7493050748049341e-15,
+            "winding": 0,
+            "min_abs_det": 0.11836932308702797,
+            "max_phase_step": 1.6958401955065974
+          },
+          "doubled_uniform": {
+            "points": 768,
+            "winding_raw": 5.378229617613655e-16,
+            "winding": 0,
+            "min_abs_det": 0.11836932308702797,
+            "max_phase_step": 0.8604312134441011
+          },
+          "direct_evaluations": 389,
+          "min_endpoint_gap": 0.02499999998964402,
+          "min_seed_angle": 0.9999999999999996,
+          "min_seed_wedge_norm": 0.26066596944333553,
+          "max_projector_error": 4.857684519409596e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.02499999998964402,
+            "min_seed_angle": 0.9999999999999997,
+            "min_seed_wedge_norm": 0.2608726780953297,
+            "max_projector_error": 3.520427394394335e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.2679492701953387e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.0673265518689797e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.5036060753441588e-06
+            }
+          ],
+          "profile": {
+            "join_error": 1.1368873353576456e-14,
+            "affine_interpolation_error": 2.8596421633442226e-08,
+            "horizon_exponent_relative_error": 2.588992215057928e-09,
+            "horizon_tortoise_ratio": 1.0,
+            "q_start": 1e-07,
+            "z_start": -30.23619090090875,
+            "z_outer_max": 800.0,
+            "complex_affine_error": 2.8596421355886483e-08,
+            "fixed_outer_z": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "alpha": 20.0,
+      "scalar_reference_rates": [
+        0.36196618551682663,
+        0.6822763465926674
+      ],
+      "runs": [
+        {
+          "points": 522,
+          "winding_raw": 2.0000000000000013,
+          "winding": 2,
+          "min_abs_det": 0.1178903827794666,
+          "max_phase_step": 0.5881739692628531,
+          "initial_uniform": {
+            "points": 256,
+            "winding_raw": 2.0000000000000004,
+            "winding": 2,
+            "min_abs_det": 0.1178903827794666,
+            "max_phase_step": 1.6954908892393303
+          },
+          "doubled_uniform": {
+            "points": 512,
+            "winding_raw": 2.000000000000001,
+            "winding": 2,
+            "min_abs_det": 0.1178903827794666,
+            "max_phase_step": 0.8633054713402095
+          },
+          "direct_evaluations": 262,
+          "min_endpoint_gap": 0.024999414442946715,
+          "min_seed_angle": 0.9999999999999996,
+          "min_seed_wedge_norm": 0.26667764087126233,
+          "max_projector_error": 5.431873496634553e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.024999414442946715,
+            "min_seed_angle": 0.9999999999999997,
+            "min_seed_wedge_norm": 0.2667327213158148,
+            "max_projector_error": 3.7304723610791794e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.2768000813920384e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.263769592222729e-06
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 2.3235986966517415e-06
+            }
+          ],
+          "profile": {
+            "join_error": 1.5393823249346761e-09,
+            "affine_interpolation_error": 7.343338049953993e-07,
+            "horizon_exponent_relative_error": 0.0001463982651481177,
+            "horizon_tortoise_ratio": 1.0,
+            "q_start": 2e-06,
+            "z_start": -24.24471875483563,
+            "z_outer_max": 400.0,
+            "complex_affine_error": 7.343338050491434e-07,
+            "fixed_outer_z": 100.0
+          }
+        },
+        {
+          "points": 776,
+          "winding_raw": 1.9999999999999987,
+          "winding": 2,
+          "min_abs_det": 0.11786715074662593,
+          "max_phase_step": 0.5949909091158367,
+          "initial_uniform": {
+            "points": 384,
+            "winding_raw": 2.0,
+            "winding": 2,
+            "min_abs_det": 0.11786715074662593,
+            "max_phase_step": 1.572967309952134
+          },
+          "doubled_uniform": {
+            "points": 768,
+            "winding_raw": 1.999999999999999,
+            "winding": 2,
+            "min_abs_det": 0.11786715074662593,
+            "max_phase_step": 0.7982082593457508
+          },
+          "direct_evaluations": 389,
+          "min_endpoint_gap": 0.02499999971458034,
+          "min_seed_angle": 0.9999999999999997,
+          "min_seed_wedge_norm": 0.2606659694518575,
+          "max_projector_error": 5.819506190075707e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.02499999971458034,
+            "min_seed_angle": 0.9999999999999997,
+            "min_seed_wedge_norm": 0.2608726781060562,
+            "max_projector_error": 3.6668121405213876e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.482219775033174e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.3797052468225131e-06
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 2.301541612546567e-06
+            }
+          ],
+          "profile": {
+            "join_error": 1.0025347328029088e-13,
+            "affine_interpolation_error": 7.070983634681603e-08,
+            "horizon_exponent_relative_error": 7.135491711385278e-08,
+            "horizon_tortoise_ratio": 1.0,
+            "q_start": 1e-07,
+            "z_start": -30.23619090090875,
+            "z_outer_max": 800.0,
+            "complex_affine_error": 6.174459115247584e-08,
+            "fixed_outer_z": 180.0
+          }
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "alpha": 0.7258209938631932,
+      "beta": 1.0,
+      "epsilon": 0.02,
+      "runs": [
+        {
+          "points": 522,
+          "winding_raw": -1.7890620083232283e-16,
+          "winding": 0,
+          "min_abs_det": 0.11846611241066464,
+          "max_phase_step": 0.630696829891878,
+          "initial_uniform": {
+            "points": 256,
+            "winding_raw": 4.859180763347039e-16,
+            "winding": 0,
+            "min_abs_det": 0.11846611241066464,
+            "max_phase_step": 1.875596682433556
+          },
+          "doubled_uniform": {
+            "points": 512,
+            "winding_raw": -1.7890620083232283e-16,
+            "winding": 0,
+            "min_abs_det": 0.11846611241066464,
+            "max_phase_step": 0.9559082203569546
+          },
+          "direct_evaluations": 262,
+          "min_endpoint_gap": 0.0250002038155739,
+          "min_seed_angle": 0.9972142733294285,
+          "min_seed_wedge_norm": 0.2666774992992601,
+          "max_projector_error": 6.262867474772813e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.0250002038155739,
+            "min_seed_angle": 0.9972142733294285,
+            "min_seed_wedge_norm": 0.2667325804249021,
+            "max_projector_error": 5.436239024750263e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 9.362068667088514e-08
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 2.995659976801151e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.4816655594105016e-06
+            }
+          ],
+          "profile": {
+            "join_error": 5.827461103432101e-09,
+            "affine_interpolation_error": 1.9682706158785582e-07,
+            "horizon_exponent_relative_error": 7.048025585346969e-06,
+            "horizon_tortoise_ratio": 1.0000092791905044,
+            "q_start": 2e-06,
+            "z_start": -24.24471875483563,
+            "z_outer_max": 400.0,
+            "complex_affine_error": 1.9682660284735565e-07,
+            "fixed_outer_z": 100.0
+          }
+        },
+        {
+          "points": 776,
+          "winding_raw": 9.099920338631728e-16,
+          "winding": 0,
+          "min_abs_det": 0.11838129171878994,
+          "max_phase_step": 0.6435980616796766,
+          "initial_uniform": {
+            "points": 384,
+            "winding_raw": 3.754821498949985e-16,
+            "winding": 0,
+            "min_abs_det": 0.11838129171878994,
+            "max_phase_step": 1.695835981615639
+          },
+          "doubled_uniform": {
+            "points": 768,
+            "winding_raw": 1.0513500197059959e-15,
+            "winding": 0,
+            "min_abs_det": 0.11838129171878994,
+            "max_phase_step": 0.8604291218861969
+          },
+          "direct_evaluations": 389,
+          "min_endpoint_gap": 0.025000231589383817,
+          "min_seed_angle": 0.9972138565048261,
+          "min_seed_wedge_norm": 0.26066610766399995,
+          "max_projector_error": 5.189118205815073e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.025000231589383817,
+            "min_seed_angle": 0.9972138565048261,
+            "min_seed_wedge_norm": 0.2608728181397547,
+            "max_projector_error": 6.223627621613263e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.3152045600805218e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.082354286822416e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.5037949810535827e-06
+            }
+          ],
+          "profile": {
+            "join_error": 3.5806958033557735e-09,
+            "affine_interpolation_error": 2.8596760799637355e-08,
+            "horizon_exponent_relative_error": 9.82643899843559e-08,
+            "horizon_tortoise_ratio": 1.0000092791905044,
+            "q_start": 1e-07,
+            "z_start": -30.23619090090875,
+            "z_outer_max": 800.0,
+            "complex_affine_error": 2.8596760480479275e-08,
+            "fixed_outer_z": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "alpha": 0.7264454971407843,
+      "beta": 1.0,
+      "epsilon": 0.04,
+      "runs": [
+        {
+          "points": 522,
+          "winding_raw": 9.099920338631728e-16,
+          "winding": 0,
+          "min_abs_det": 0.11850122485502823,
+          "max_phase_step": 0.6306869132935173,
+          "initial_uniform": {
+            "points": 256,
+            "winding_raw": -6.184411880623505e-17,
+            "winding": 0,
+            "min_abs_det": 0.11850122485502823,
+            "max_phase_step": 1.875586711224865
+          },
+          "doubled_uniform": {
+            "points": 512,
+            "winding_raw": 9.099920338631728e-16,
+            "winding": 0,
+            "min_abs_det": 0.11850122485502823,
+            "max_phase_step": 0.9559033049375774
+          },
+          "direct_evaluations": 262,
+          "min_endpoint_gap": 0.025000885713849046,
+          "min_seed_angle": 0.9890125024989898,
+          "min_seed_wedge_norm": 0.2666770758722418,
+          "max_projector_error": 5.599603975853944e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.025000885713849046,
+            "min_seed_angle": 0.9890125024989898,
+            "min_seed_wedge_norm": 0.2667321590877657,
+            "max_projector_error": 5.599603975853944e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 9.901962310780416e-08
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.1844891508281217e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.4822271467805148e-06
+            }
+          ],
+          "profile": {
+            "join_error": 1.156837087273266e-08,
+            "affine_interpolation_error": 1.9710763761926169e-07,
+            "horizon_exponent_relative_error": 1.0409312851820782e-05,
+            "horizon_tortoise_ratio": 1.000037092182383,
+            "q_start": 2e-06,
+            "z_start": -24.24471875483563,
+            "z_outer_max": 400.0,
+            "complex_affine_error": 1.9710583614895813e-07,
+            "fixed_outer_z": 100.0
+          }
+        },
+        {
+          "points": 776,
+          "winding_raw": 9.387053747374963e-17,
+          "winding": 0,
+          "min_abs_det": 0.11841721500833267,
+          "max_phase_step": 0.6435900533415269,
+          "initial_uniform": {
+            "points": 384,
+            "winding_raw": -8.304781668265849e-16,
+            "winding": 0,
+            "min_abs_det": 0.11841721500833267,
+            "max_phase_step": 1.695823387563108
+          },
+          "doubled_uniform": {
+            "points": 768,
+            "winding_raw": -4.748744836907334e-17,
+            "winding": 0,
+            "min_abs_det": 0.11841721500833267,
+            "max_phase_step": 0.8604229049306188
+          },
+          "direct_evaluations": 389,
+          "min_endpoint_gap": 0.0250009263654522,
+          "min_seed_angle": 0.9890108781087961,
+          "min_seed_wedge_norm": 0.26066652239810156,
+          "max_projector_error": 5.989674194795154e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.0250009263654522,
+            "min_seed_angle": 0.9890108781087961,
+            "min_seed_wedge_norm": 0.26087323831118675,
+            "max_projector_error": 4.862603769955273e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.4224601314795766e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.131369257263383e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.5031807455344913e-06
+            }
+          ],
+          "profile": {
+            "join_error": 7.687248352043563e-09,
+            "affine_interpolation_error": 2.8597779637429266e-08,
+            "horizon_exponent_relative_error": 2.3516076160755183e-07,
+            "horizon_tortoise_ratio": 1.000037092182383,
+            "q_start": 1e-07,
+            "z_start": -30.23619090090875,
+            "z_outer_max": 800.0,
+            "complex_affine_error": 2.859777744520942e-08,
+            "fixed_outer_z": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "alpha": 0.7289445595647396,
+      "beta": 1.0,
+      "epsilon": 0.08,
+      "runs": [
+        {
+          "points": 522,
+          "winding_raw": 6.559894030518504e-16,
+          "winding": 0,
+          "min_abs_det": 0.11864191913143791,
+          "max_phase_step": 0.6306466214792872,
+          "initial_uniform": {
+            "points": 256,
+            "winding_raw": 7.995561074234674e-16,
+            "winding": 0,
+            "min_abs_det": 0.11864191913143791,
+            "max_phase_step": 1.875548534951267
+          },
+          "doubled_uniform": {
+            "points": 512,
+            "winding_raw": 6.559894030518504e-16,
+            "winding": 0,
+            "min_abs_det": 0.11864191913143791,
+            "max_phase_step": 0.9558844918929832
+          },
+          "direct_evaluations": 262,
+          "min_endpoint_gap": 0.025003622090829368,
+          "min_seed_angle": 0.9583609824529135,
+          "min_seed_wedge_norm": 0.266675387448326,
+          "max_projector_error": 5.426322601291722e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.025003622090829368,
+            "min_seed_angle": 0.9583609824529135,
+            "min_seed_wedge_norm": 0.26673047873836025,
+            "max_projector_error": 5.969715407576044e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.1345272762823864e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 2.9242617302760525e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.4818146593000386e-06
+            }
+          ],
+          "profile": {
+            "join_error": 2.34346784655681e-08,
+            "affine_interpolation_error": 1.9822291223946083e-07,
+            "horizon_exponent_relative_error": 1.9303613954330044e-05,
+            "horizon_tortoise_ratio": 1.0001479736776095,
+            "q_start": 2e-06,
+            "z_start": -24.24471875483563,
+            "z_outer_max": 400.0,
+            "complex_affine_error": 1.9821624261434602e-07,
+            "fixed_outer_z": 100.0
+          }
+        },
+        {
+          "points": 776,
+          "winding_raw": 6.294847807063211e-17,
+          "winding": 0,
+          "min_abs_det": 0.11856122446320862,
+          "max_phase_step": 0.6435583530360575,
+          "initial_uniform": {
+            "points": 384,
+            "winding_raw": 1.8994979347629337e-16,
+            "winding": 0,
+            "min_abs_det": 0.11856122446320862,
+            "max_phase_step": 1.6957741729550944
+          },
+          "doubled_uniform": {
+            "points": 768,
+            "winding_raw": -7.840950777219086e-17,
+            "winding": 0,
+            "min_abs_det": 0.11856122446320862,
+            "max_phase_step": 0.8603985620410461
+          },
+          "direct_evaluations": 389,
+          "min_endpoint_gap": 0.02500369649770541,
+          "min_seed_angle": 0.9583552054768065,
+          "min_seed_wedge_norm": 0.2606681824142998,
+          "max_projector_error": 6.84523656917581e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.02500369649770541,
+            "min_seed_angle": 0.9583552054768065,
+            "min_seed_wedge_norm": 0.26087491956832487,
+            "max_projector_error": 4.559698640740813e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.2924542987760468e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.1354108863676233e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.5037912024981983e-06
+            }
+          ],
+          "profile": {
+            "join_error": 1.5095398552296082e-08,
+            "affine_interpolation_error": 2.860185906172763e-08,
+            "horizon_exponent_relative_error": 7.107560907574028e-07,
+            "horizon_tortoise_ratio": 1.0001479736776095,
+            "q_start": 1e-07,
+            "z_start": -30.23619090090875,
+            "z_outer_max": 800.0,
+            "complex_affine_error": 2.8601848577724104e-08,
+            "fixed_outer_z": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "alpha": 0.7331134508585121,
+      "beta": 1.0,
+      "epsilon": 0.12,
+      "runs": [
+        {
+          "points": 522,
+          "winding_raw": -3.335164978479104e-16,
+          "winding": 0,
+          "min_abs_det": 0.11887725711591397,
+          "max_phase_step": 0.6305837069570345,
+          "initial_uniform": {
+            "points": 256,
+            "winding_raw": 2.694636605128813e-16,
+            "winding": 0,
+            "min_abs_det": 0.11887725711591397,
+            "max_phase_step": 1.8754909893847325
+          },
+          "doubled_uniform": {
+            "points": 512,
+            "winding_raw": -3.335164978479104e-16,
+            "winding": 0,
+            "min_abs_det": 0.11887725711591397,
+            "max_phase_step": 0.9558558173544817
+          },
+          "direct_evaluations": 262,
+          "min_endpoint_gap": 0.025008161069360105,
+          "min_seed_angle": 0.9137931781292199,
+          "min_seed_wedge_norm": 0.2666725921208869,
+          "max_projector_error": 5.850684465211569e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.025008161069360105,
+            "min_seed_angle": 0.9137931781292199,
+            "min_seed_wedge_norm": 0.26672769585905876,
+            "max_projector_error": 8.755652728102488e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.299344608204919e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 2.830564090325578e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.480423538134391e-06
+            }
+          ],
+          "profile": {
+            "join_error": 3.555184694943196e-08,
+            "affine_interpolation_error": 2.0005711827136713e-07,
+            "horizon_exponent_relative_error": 3.1181871909127436e-05,
+            "horizon_tortoise_ratio": 1.0003314449342111,
+            "q_start": 2e-06,
+            "z_start": -24.24471875483563,
+            "z_outer_max": 400.0,
+            "complex_affine_error": 2.0004398120369938e-07,
+            "fixed_outer_z": 100.0
+          }
+        },
+        {
+          "points": 776,
+          "winding_raw": -1.5118678329595675e-15,
+          "winding": 0,
+          "min_abs_det": 0.11880236938659317,
+          "max_phase_step": 0.6435077074071937,
+          "initial_uniform": {
+            "points": 384,
+            "winding_raw": -3.092205940311753e-17,
+            "winding": 0,
+            "min_abs_det": 0.11880236938659317,
+            "max_phase_step": 1.6956960633983413
+          },
+          "doubled_uniform": {
+            "points": 768,
+            "winding_raw": -1.5118678329595675e-15,
+            "winding": 0,
+            "min_abs_det": 0.11880236938659317,
+            "max_phase_step": 0.8603599517570709
+          },
+          "direct_evaluations": 389,
+          "min_endpoint_gap": 0.02500406418045341,
+          "min_seed_angle": 0.9137822306047879,
+          "min_seed_wedge_norm": 0.26067095293375275,
+          "max_projector_error": 6.494572416720529e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.02500406418045341,
+            "min_seed_angle": 0.9137822306047879,
+            "min_seed_wedge_norm": 0.2608777236889339,
+            "max_projector_error": 5.706026347699926e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.376565292742365e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.1068333421607535e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.5022384848007473e-06
+            }
+          ],
+          "profile": {
+            "join_error": 2.3097697318185814e-08,
+            "affine_interpolation_error": 2.8608654979722647e-08,
+            "horizon_exponent_relative_error": 1.5158352022429119e-06,
+            "horizon_tortoise_ratio": 1.0003314449342111,
+            "q_start": 1e-07,
+            "z_start": -30.23619090090875,
+            "z_outer_max": 800.0,
+            "complex_affine_error": 2.8608632050871317e-08,
+            "fixed_outer_z": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "alpha": 0.7464870486360882,
+      "beta": 1.0,
+      "epsilon": 0.2,
+      "runs": [
+        {
+          "points": 522,
+          "winding_raw": -1.1927080055488187e-16,
+          "winding": 0,
+          "min_abs_det": 0.11963808452204859,
+          "max_phase_step": 0.6304108201073225,
+          "initial_uniform": {
+            "points": 256,
+            "winding_raw": 6.935376180413502e-16,
+            "winding": 0,
+            "min_abs_det": 0.11963808452204859,
+            "max_phase_step": 1.8753574296459767
+          },
+          "doubled_uniform": {
+            "points": 512,
+            "winding_raw": -1.1927080055488187e-16,
+            "winding": 0,
+            "min_abs_det": 0.11963808452204859,
+            "max_phase_step": 0.9557892925226249
+          },
+          "direct_evaluations": 262,
+          "min_endpoint_gap": 0.02501407117704971,
+          "min_seed_angle": 0.8085285878406436,
+          "min_seed_wedge_norm": 0.2666638025198697,
+          "max_projector_error": 5.245920808419086e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.02501407117704971,
+            "min_seed_angle": 0.8085285878406436,
+            "min_seed_wedge_norm": 0.2667189377041865,
+            "max_projector_error": 6.787061297673134e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.416265078421107e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.1612572523437456e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.4750310363886907e-06
+            }
+          ],
+          "profile": {
+            "join_error": 6.379386035584572e-08,
+            "affine_interpolation_error": 2.060444509585276e-07,
+            "horizon_exponent_relative_error": 7.185917109117227e-05,
+            "horizon_tortoise_ratio": 1.0009070367901582,
+            "q_start": 2e-06,
+            "z_start": -24.24471875483563,
+            "z_outer_max": 400.0,
+            "complex_affine_error": 2.057061849576432e-07,
+            "fixed_outer_z": 100.0
+          }
+        },
+        {
+          "points": 776,
+          "winding_raw": 6.4052837335029155e-16,
+          "winding": 0,
+          "min_abs_det": 0.11958393640700041,
+          "max_phase_step": 0.6433636827364457,
+          "initial_uniform": {
+            "points": 384,
+            "winding_raw": -4.815006392771157e-16,
+            "winding": 0,
+            "min_abs_det": 0.11958393640700041,
+            "max_phase_step": 1.6954807674403274
+          },
+          "doubled_uniform": {
+            "points": 768,
+            "winding_raw": 6.4052837335029155e-16,
+            "winding": 0,
+            "min_abs_det": 0.11958393640700041,
+            "max_phase_step": 0.8602536074426002
+          },
+          "direct_evaluations": 389,
+          "min_endpoint_gap": 0.025005151419055783,
+          "min_seed_angle": 0.8085101101450965,
+          "min_seed_wedge_norm": 0.26067985044665276,
+          "max_projector_error": 7.07623251130465e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.025005151419055783,
+            "min_seed_angle": 0.8085101101450965,
+            "min_seed_wedge_norm": 0.260886713764839,
+            "max_projector_error": 6.469088109984771e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.3363812621656716e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.148581590139019e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.497588769476311e-06
+            }
+          ],
+          "profile": {
+            "join_error": 3.9645726818585235e-08,
+            "affine_interpolation_error": 2.863038293249298e-08,
+            "horizon_exponent_relative_error": 4.4410372721481884e-06,
+            "horizon_tortoise_ratio": 1.0009070367901582,
+            "q_start": 1e-07,
+            "z_start": -30.23619090090875,
+            "z_outer_max": 800.0,
+            "complex_affine_error": 2.8630317668995434e-08,
+            "fixed_outer_z": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "alpha": 0.7727665402333203,
+      "beta": 1.0,
+      "epsilon": 0.3,
+      "runs": [
+        {
+          "points": 522,
+          "winding_raw": -1.5902773407317583e-16,
+          "winding": 0,
+          "min_abs_det": 0.12116300572707771,
+          "max_phase_step": 0.6302085116810906,
+          "initial_uniform": {
+            "points": 256,
+            "winding_raw": -7.951386703658792e-17,
+            "winding": 0,
+            "min_abs_det": 0.12116300572707771,
+            "max_phase_step": 1.8753309233606492
+          },
+          "doubled_uniform": {
+            "points": 512,
+            "winding_raw": -1.5902773407317583e-16,
+            "winding": 0,
+            "min_abs_det": 0.12116300572707771,
+            "max_phase_step": 0.9557747083431367
+          },
+          "direct_evaluations": 262,
+          "min_endpoint_gap": 0.025017186966405185,
+          "min_seed_angle": 0.6882951808899804,
+          "min_seed_wedge_norm": 0.2666473019477979,
+          "max_projector_error": 6.176425326059563e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.025017186966405185,
+            "min_seed_angle": 0.6882951808899804,
+            "min_seed_wedge_norm": 0.2667024625306714,
+            "max_projector_error": 6.238439077517369e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.028766897685966e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.033276036126138e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.461201655498798e-06
+            }
+          ],
+          "profile": {
+            "join_error": 1.0295837958803318e-07,
+            "affine_interpolation_error": 2.3224722408862217e-07,
+            "horizon_exponent_relative_error": 0.00023360458094507893,
+            "horizon_tortoise_ratio": 1.0019771882115371,
+            "q_start": 2e-06,
+            "z_start": -24.24471875483563,
+            "z_outer_max": 400.0,
+            "complex_affine_error": 2.1600729392138864e-07,
+            "fixed_outer_z": 100.0
+          }
+        },
+        {
+          "points": 776,
+          "winding_raw": -6.891201809837619e-16,
+          "winding": 0,
+          "min_abs_det": 0.12115712385193632,
+          "max_phase_step": 0.6431666912817886,
+          "initial_uniform": {
+            "points": 384,
+            "winding_raw": 4.859180763347039e-16,
+            "winding": 0,
+            "min_abs_det": 0.12115712385193632,
+            "max_phase_step": 1.6952206886038543
+          },
+          "doubled_uniform": {
+            "points": 768,
+            "winding_raw": -8.304781668265849e-16,
+            "winding": 0,
+            "min_abs_det": 0.12115712385193632,
+            "max_phase_step": 0.8601258226924124
+          },
+          "direct_evaluations": 389,
+          "min_endpoint_gap": 0.025007253869750813,
+          "min_seed_angle": 0.6882781245872533,
+          "min_seed_wedge_norm": 0.26069736619119616,
+          "max_projector_error": 6.823311075746859e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.025007253869750813,
+            "min_seed_angle": 0.6882781245872533,
+            "min_seed_wedge_norm": 0.26090434605879076,
+            "max_projector_error": 6.0994066339941245e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.4587993459330826e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.143048514493329e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.4816142697264772e-06
+            }
+          ],
+          "profile": {
+            "join_error": 6.77029928234666e-08,
+            "affine_interpolation_error": 2.8672725131684285e-08,
+            "horizon_exponent_relative_error": 1.1763499436754795e-05,
+            "horizon_tortoise_ratio": 1.0019771882115371,
+            "q_start": 1e-07,
+            "z_start": -30.23619090090875,
+            "z_outer_max": 800.0,
+            "complex_affine_error": 2.867257544282712e-08,
+            "fixed_outer_z": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "alpha": 0.7256344741767065,
+      "beta": 0.25,
+      "epsilon": 0.02,
+      "runs": [
+        {
+          "points": 522,
+          "winding_raw": 8.614002262297024e-16,
+          "winding": 0,
+          "min_abs_det": 0.11846690536695563,
+          "max_phase_step": 0.630690557459306,
+          "initial_uniform": {
+            "points": 256,
+            "winding_raw": 3.666472757798221e-16,
+            "winding": 0,
+            "min_abs_det": 0.11846690536695563,
+            "max_phase_step": 1.875583906214303
+          },
+          "doubled_uniform": {
+            "points": 512,
+            "winding_raw": 2.959682828584106e-16,
+            "winding": 0,
+            "min_abs_det": 0.11846690536695563,
+            "max_phase_step": 0.9559018291068688
+          },
+          "direct_evaluations": 262,
+          "min_endpoint_gap": 0.02500020375343924,
+          "min_seed_angle": 0.9972134052812808,
+          "min_seed_wedge_norm": 0.2666774992983332,
+          "max_projector_error": 6.48570124607662e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.02500020375343924,
+            "min_seed_angle": 0.9972134052812808,
+            "min_seed_wedge_norm": 0.26673258042397985,
+            "max_projector_error": 5.31493083863253e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 9.36891287339519e-08
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 2.969956243546403e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.4815568757087147e-06
+            }
+          ],
+          "profile": {
+            "join_error": 5.888853682015052e-09,
+            "affine_interpolation_error": 1.9682705674662125e-07,
+            "horizon_exponent_relative_error": 7.088573036580177e-06,
+            "horizon_tortoise_ratio": 1.000009283195656,
+            "q_start": 2e-06,
+            "z_start": -24.24471875483563,
+            "z_outer_max": 400.0,
+            "complex_affine_error": 1.968265976897644e-07,
+            "fixed_outer_z": 100.0
+          }
+        },
+        {
+          "points": 776,
+          "winding_raw": -1.5648770776506261e-15,
+          "winding": 0,
+          "min_abs_det": 0.11838217759931968,
+          "max_phase_step": 0.6435938231730566,
+          "initial_uniform": {
+            "points": 384,
+            "winding_raw": 7.3108583303085e-16,
+            "winding": 0,
+            "min_abs_det": 0.11838217759931968,
+            "max_phase_step": 1.6958274574744527
+          },
+          "doubled_uniform": {
+            "points": 768,
+            "winding_raw": -1.2821611059649801e-15,
+            "winding": 0,
+            "min_abs_det": 0.11838217759931968,
+            "max_phase_step": 0.8604248567617376
+          },
+          "direct_evaluations": 389,
+          "min_endpoint_gap": 0.0250002316794135,
+          "min_seed_angle": 0.9972129878085538,
+          "min_seed_wedge_norm": 0.2606661076648511,
+          "max_projector_error": 5.711939985729028e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.0250002316794135,
+            "min_seed_angle": 0.9972129878085538,
+            "min_seed_wedge_norm": 0.2608728181406176,
+            "max_projector_error": 4.629276390663111e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.3157102012354587e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.178892985560843e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.504075310930428e-06
+            }
+          ],
+          "profile": {
+            "join_error": 3.636340038588093e-09,
+            "affine_interpolation_error": 2.859675979349774e-08,
+            "horizon_exponent_relative_error": 9.959211067462986e-08,
+            "horizon_tortoise_ratio": 1.000009283195656,
+            "q_start": 1e-07,
+            "z_start": -30.23619090090875,
+            "z_outer_max": 800.0,
+            "complex_affine_error": 2.8596759425765026e-08,
+            "fixed_outer_z": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "alpha": 0.725699347150583,
+      "beta": 0.25,
+      "epsilon": 0.04,
+      "runs": [
+        {
+          "points": 522,
+          "winding_raw": -4.417437057588218e-17,
+          "winding": 0,
+          "min_abs_det": 0.11850434432995141,
+          "max_phase_step": 0.6306618910093819,
+          "initial_uniform": {
+            "points": 256,
+            "winding_raw": 4.505785798739982e-16,
+            "winding": 0,
+            "min_abs_det": 0.11850434432995141,
+            "max_phase_step": 1.8755354803254263
+          },
+          "doubled_uniform": {
+            "points": 512,
+            "winding_raw": 2.3854160110976374e-16,
+            "winding": 0,
+            "min_abs_det": 0.11850434432995141,
+            "max_phase_step": 0.955877670106793
+          },
+          "direct_evaluations": 262,
+          "min_endpoint_gap": 0.025000886720000046,
+          "min_seed_angle": 0.9889989675817853,
+          "min_seed_wedge_norm": 0.26667707585750766,
+          "max_projector_error": 4.978953861924386e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.025000886720000046,
+            "min_seed_angle": 0.9889989675817853,
+            "min_seed_wedge_norm": 0.26673215907311576,
+            "max_projector_error": 4.900187550339077e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.5212924666226832e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.1153350678637453e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.482055044640406e-06
+            }
+          ],
+          "profile": {
+            "join_error": 1.1279443637221141e-08,
+            "affine_interpolation_error": 1.9710753781219642e-07,
+            "horizon_exponent_relative_error": 1.0559776744999754e-05,
+            "horizon_tortoise_ratio": 1.0000371563317751,
+            "q_start": 2e-06,
+            "z_start": -24.24471875483563,
+            "z_outer_max": 400.0,
+            "complex_affine_error": 1.9710573322016359e-07,
+            "fixed_outer_z": 100.0
+          }
+        },
+        {
+          "points": 776,
+          "winding_raw": 1.3683011285879504e-15,
+          "winding": 0,
+          "min_abs_det": 0.11842070007002141,
+          "max_phase_step": 0.6435730710541687,
+          "initial_uniform": {
+            "points": 384,
+            "winding_raw": -3.092205940311753e-17,
+            "winding": 0,
+            "min_abs_det": 0.11842070007002141,
+            "max_phase_step": 1.6957891876298201
+          },
+          "doubled_uniform": {
+            "points": 768,
+            "winding_raw": 1.3683011285879504e-15,
+            "winding": 0,
+            "min_abs_det": 0.11842070007002141,
+            "max_phase_step": 0.8604057990086845
+          },
+          "direct_evaluations": 389,
+          "min_endpoint_gap": 0.02500092797556691,
+          "min_seed_angle": 0.9889973414626435,
+          "min_seed_wedge_norm": 0.260666522411684,
+          "max_projector_error": 6.7444606330710525e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.02500092797556691,
+            "min_seed_angle": 0.9889973414626435,
+            "min_seed_wedge_norm": 0.2608732383249522,
+            "max_projector_error": 6.791170068753805e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.421430559669966e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.0992128681591165e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.5042526902392208e-06
+            }
+          ],
+          "profile": {
+            "join_error": 8.0900967616445e-09,
+            "affine_interpolation_error": 2.859778046315764e-08,
+            "horizon_exponent_relative_error": 2.3400299345931898e-07,
+            "horizon_tortoise_ratio": 1.0000371563317751,
+            "q_start": 1e-07,
+            "z_start": -30.23619090090875,
+            "z_outer_max": 800.0,
+            "complex_affine_error": 2.859777849298889e-08,
+            "fixed_outer_z": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "alpha": 0.7259588121169113,
+      "beta": 0.25,
+      "epsilon": 0.08,
+      "runs": [
+        {
+          "points": 522,
+          "winding_raw": -7.70842766549144e-16,
+          "winding": 0,
+          "min_abs_det": 0.11865347448253888,
+          "max_phase_step": 0.6305454355423363,
+          "initial_uniform": {
+            "points": 256,
+            "winding_raw": 4.240739575284689e-16,
+            "winding": 0,
+            "min_abs_det": 0.11865347448253888,
+            "max_phase_step": 1.8753414789672807
+          },
+          "doubled_uniform": {
+            "points": 512,
+            "winding_raw": -3.467688090206751e-16,
+            "winding": 0,
+            "min_abs_det": 0.11865347448253888,
+            "max_phase_step": 0.9557808522435725
+          },
+          "direct_evaluations": 262,
+          "min_endpoint_gap": 0.025003644889967435,
+          "min_seed_angle": 0.9581646424186226,
+          "min_seed_wedge_norm": 0.26667538721655387,
+          "max_projector_error": 5.006312643920733e-16,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.025003644889967435,
+            "min_seed_angle": 0.9581646424186226,
+            "min_seed_wedge_norm": 0.2667304785078867,
+            "max_projector_error": 5.193408089051946e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.2221218746430977e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.0176971913753625e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.4812209573863845e-06
+            }
+          ],
+          "profile": {
+            "join_error": 2.4218577398633965e-08,
+            "affine_interpolation_error": 1.9822127259688143e-07,
+            "horizon_exponent_relative_error": 2.005245113141846e-05,
+            "horizon_tortoise_ratio": 1.0001490043813699,
+            "q_start": 2e-06,
+            "z_start": -24.24471875483563,
+            "z_outer_max": 400.0,
+            "complex_affine_error": 1.9821455185888483e-07,
+            "fixed_outer_z": 100.0
+          }
+        },
+        {
+          "points": 776,
+          "winding_raw": 1.1010461866038632e-15,
+          "winding": 0,
+          "min_abs_det": 0.11857423967970021,
+          "max_phase_step": 0.6434896630221967,
+          "initial_uniform": {
+            "points": 384,
+            "winding_raw": -2.5842006786891076e-16,
+            "winding": 0,
+            "min_abs_det": 0.11857423967970021,
+            "max_phase_step": 1.6956358987261395
+          },
+          "doubled_uniform": {
+            "points": 768,
+            "winding_raw": 9.596882007610403e-16,
+            "winding": 0,
+            "min_abs_det": 0.11857423967970021,
+            "max_phase_step": 0.860329392952677
+          },
+          "direct_evaluations": 389,
+          "min_endpoint_gap": 0.025003722248832363,
+          "min_seed_angle": 0.958158843644034,
+          "min_seed_wedge_norm": 0.26066818262918023,
+          "max_projector_error": 1.1456850139573075e-15,
+          "interior": {
+            "points": 225,
+            "min_endpoint_gap": 0.025003722248832363,
+            "min_seed_angle": 0.958158843644034,
+            "min_seed_wedge_norm": 0.2608749197860092,
+            "max_projector_error": 5.067171170906538e-16
+          },
+          "crosschecks": [
+            {
+              "s": [
+                0.025,
+                0.3
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.3069461441088083e-07
+            },
+            {
+              "s": [
+                0.4,
+                0.2
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 3.1765733821219417e-07
+            },
+            {
+              "s": [
+                0.9,
+                0.55
+              ],
+              "conjugation_error": 0.0,
+              "qr_error": 1.5037017479135523e-06
+            }
+          ],
+          "profile": {
+            "join_error": 1.4776642727296635e-08,
+            "affine_interpolation_error": 2.860186295444711e-08,
+            "horizon_exponent_relative_error": 7.163803015842959e-07,
+            "horizon_tortoise_ratio": 1.0001490043813699,
+            "q_start": 1e-07,
+            "z_start": -30.23619090090875,
+            "z_outer_max": 800.0,
+            "complex_affine_error": 2.860185276195863e-08,
+            "fixed_outer_z": 180.0
+          }
+        }
+      ]
+    }
+  ],
+  "lossless_archives": [
+    "g7c3_complex_modes_controls.json.gz",
+    "g7c3_complex_modes_cases_01_03.json.gz",
+    "g7c3_complex_modes_cases_04_06.json.gz",
+    "g7c3_complex_modes_cases_07_09.json.gz"
+  ]
+}

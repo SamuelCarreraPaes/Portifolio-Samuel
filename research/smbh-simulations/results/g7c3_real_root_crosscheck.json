@@ -1,0 +1,13 @@
+{
+  "scope": "supplementary localization of real growing roots, performed after main run started",
+  "alpha": 20.0,
+  "reference_source": "independent scalar finite differences from scalar_reference(20,2)",
+  "coarse": [
+    {"reference": 0.36196618551682663, "found": 0.36196189140531465, "absolute_error": 4.294111511982113e-06, "residual": 3.0139753736026264e-11},
+    {"reference": 0.6822763465926674, "found": 0.6822747299672651, "absolute_error": 1.616625402323102e-06, "residual": 1.0070787424954556e-06}
+  ],
+  "fine": [
+    {"reference": 0.36196618551682663, "found": 0.3619615356447053, "absolute_error": 4.649872121342824e-06, "residual": 1.8723292411623134e-08},
+    {"reference": 0.6822763465926674, "found": 0.6822752602810342, "absolute_error": 1.086311633202719e-06, "residual": 1.0582346483979052e-06}
+  ]
+}
